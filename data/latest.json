@@ -400,41 +400,6 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6994184",
-  "url": "https://www.storagetreasures.com/auctions/wa/mount%20vernon/6994184",
-  "facility": "Mount Vernon Self Stor...",
-  "city": "Mount Vernon",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 30",
-  "contents": "boxes, art, and furniture",
-  "current_bid": 2310.0,
-  "ends_at": "2026-11-29T17:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/1/9/thumb.jpg",
-  "lat": 48.3997,
-  "lon": -122.1743,
-  "distance_mi": 58.9,
-  "first_seen": "2026-11-22T17:47+00:00",
-  "tags": [
-   "furniture"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/1/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/2/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/3/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/3/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/3/4/3/6/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
   "source_id": "7009749",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7009749",
   "facility": "Public Storage 24213 -...",
@@ -469,7 +434,7 @@
   "address": null,
   "unit_size": "10 x 15",
   "contents": "Skis ! Coolers!, Boxes / Bags / Totes",
-  "current_bid": 410.0,
+  "current_bid": 460.0,
   "ends_at": "2026-11-29T18:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/5/0/8/9/thumb.jpg",
   "lat": 47.3148,
@@ -531,7 +496,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "Boxes / Bags / Totes",
-  "current_bid": 1150.0,
+  "current_bid": 1160.0,
   "ends_at": "2026-11-29T22:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/4/6/5/1/8/thumb.jpg",
   "lat": 47.6059,
@@ -611,27 +576,57 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6992231",
-  "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992231",
+  "source_id": "6992227",
+  "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992227",
   "facility": "Extra Space Storage #3...",
   "city": "Auburn",
   "state": "WA",
   "zip_code": null,
   "address": null,
   "unit_size": "5 x 10",
-  "contents": "snowboard, mattress, bedframe, cart, stools",
+  "contents": "tv, desk, chair, clothes",
   "current_bid": 10.0,
   "ends_at": "2026-11-30T19:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/9/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/1/thumb.jpg",
   "lat": 47.3046,
   "lon": -122.2379,
   "distance_mi": 24.4,
   "first_seen": "2026-11-21T21:47+00:00",
-  "tags": [],
+  "tags": [
+   "tv"
+  ],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/8/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/0/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/0/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "6992228",
+  "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992228",
+  "facility": "Extra Space Storage #3...",
+  "city": "Auburn",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "5 x 10",
+  "contents": "totes, clothes, ac, couch, fishing pole, microwave",
+  "current_bid": 80.0,
+  "ends_at": "2026-11-30T19:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/8/thumb.jpg",
+  "lat": 47.3046,
+  "lon": -122.2379,
+  "distance_mi": 24.4,
+  "first_seen": "2026-11-21T21:47+00:00",
+  "tags": [
+   "fishing"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/7/giant.jpg"
   ]
  },
  {
@@ -661,6 +656,31 @@
  },
  {
   "source": "storagetreasures",
+  "source_id": "6992231",
+  "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992231",
+  "facility": "Extra Space Storage #3...",
+  "city": "Auburn",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "5 x 10",
+  "contents": "snowboard, mattress, bedframe, cart, stools",
+  "current_bid": 10.0,
+  "ends_at": "2026-11-30T19:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/9/thumb.jpg",
+  "lat": 47.3046,
+  "lon": -122.2379,
+  "distance_mi": 24.4,
+  "first_seen": "2026-11-21T21:47+00:00",
+  "tags": [],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/2/8/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
   "source_id": "6992232",
   "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992232",
   "facility": "Extra Space Storage #3...",
@@ -682,33 +702,6 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/3/2/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/3/4/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/3/5/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
-  "source_id": "6992227",
-  "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992227",
-  "facility": "Extra Space Storage #3...",
-  "city": "Auburn",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "5 x 10",
-  "contents": "tv, desk, chair, clothes",
-  "current_bid": 10.0,
-  "ends_at": "2026-11-30T19:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/1/thumb.jpg",
-  "lat": 47.3046,
-  "lon": -122.2379,
-  "distance_mi": 24.4,
-  "first_seen": "2026-11-21T21:47+00:00",
-  "tags": [
-   "tv"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/0/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/0/giant.jpg"
   ]
  },
  {
@@ -738,34 +731,6 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/8/2/3/2/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/8/2/3/3/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/8/2/3/4/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
-  "source_id": "6992228",
-  "url": "https://www.storagetreasures.com/auctions/wa/auburn/6992228",
-  "facility": "Extra Space Storage #3...",
-  "city": "Auburn",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "5 x 10",
-  "contents": "totes, clothes, ac, couch, fishing pole, microwave",
-  "current_bid": 80.0,
-  "ends_at": "2026-11-30T19:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/8/thumb.jpg",
-  "lat": 47.3046,
-  "lon": -122.2379,
-  "distance_mi": 24.4,
-  "first_seen": "2026-11-21T21:47+00:00",
-  "tags": [
-   "fishing"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/0/7/1/7/giant.jpg"
   ]
  },
  {
@@ -836,7 +801,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "kids scooter, kids bikes, table, mirror, umbrellas, bags, totes, wall art, shelves, decorations, toy...",
-  "current_bid": 50.0,
+  "current_bid": 110.0,
   "ends_at": "2026-11-30T20:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/9/7/8/1/9/thumb.jpg",
   "lat": 47.1597,
@@ -1005,33 +970,6 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6965110",
-  "url": "https://www.storagetreasures.com/auctions/wa/goldendale/6965110",
-  "facility": "Affordable Self-Storag...",
-  "city": "Goldendale",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Tires, coffee table, front door, shelves, shop vac",
-  "current_bid": 10.0,
-  "ends_at": "2026-12-01T18:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/2/thumb.jpg",
-  "lat": 45.832,
-  "lon": -120.813,
-  "distance_mi": 130.4,
-  "first_seen": "2026-11-20T05:36+00:00",
-  "tags": [],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/5/0/0/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/5/0/0/3/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
   "source_id": "6989685",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/6989685",
   "facility": "Extra Space Storage #0...",
@@ -1083,32 +1021,29 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6956028",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6956028",
-  "facility": "Extra Space Storage #0...",
-  "city": "Vancouver",
+  "source_id": "6965110",
+  "url": "https://www.storagetreasures.com/auctions/wa/goldendale/6965110",
+  "facility": "Affordable Self-Storag...",
+  "city": "Goldendale",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "8 x 10",
-  "contents": "Totes, Bags, Tools, TV, Folding Chair, Mirror, Crystal Ware, Teacups, Vinyl's",
-  "current_bid": 130.0,
-  "ends_at": "2026-12-01T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/6/0/thumb.jpg",
-  "lat": 45.6544,
-  "lon": -122.6201,
-  "distance_mi": 136.7,
+  "unit_size": "10 x 10",
+  "contents": "Tires, coffee table, front door, shelves, shop vac",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-01T18:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/2/thumb.jpg",
+  "lat": 45.832,
+  "lon": -120.813,
+  "distance_mi": 130.4,
   "first_seen": "2026-11-20T05:36+00:00",
-  "tags": [
-   "tools",
-   "tv"
-  ],
+  "tags": [],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/6/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/5/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/5/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/5/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/6/1/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/4/9/9/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/5/0/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/5/0/0/3/giant.jpg"
   ]
  },
  {
@@ -1139,28 +1074,36 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6951990",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6951990",
-  "facility": "Extra Space Storage #8...",
+  "source_id": "6923114",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6923114",
+  "facility": "Extra Space Storage #0...",
   "city": "Vancouver",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "5 x 10",
-  "contents": "Clothing, clothing Racks, Totes, Boxes, Household",
-  "current_bid": 90.0,
+  "unit_size": "10 x 20",
+  "contents": "Rug doctor, AC unit, plastic totes, grandfather  clock, RC car, bedframe, brooms, bikes, kid toys, b...",
+  "current_bid": 400.0,
   "ends_at": "2026-12-01T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/0/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/0/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
   "distance_mi": 136.7,
   "first_seen": "2026-11-20T05:36+00:00",
   "tags": [],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/3/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/2/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/2/1/giant.jpg"
   ]
  },
  {
@@ -1229,36 +1172,58 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6923114",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6923114",
-  "facility": "Extra Space Storage #0...",
+  "source_id": "6951990",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6951990",
+  "facility": "Extra Space Storage #8...",
   "city": "Vancouver",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "10 x 20",
-  "contents": "Rug doctor, AC unit, plastic totes, grandfather  clock, RC car, bedframe, brooms, bikes, kid toys, b...",
-  "current_bid": 400.0,
+  "unit_size": "5 x 10",
+  "contents": "Clothing, clothing Racks, Totes, Boxes, Household",
+  "current_bid": 90.0,
   "ends_at": "2026-12-01T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/0/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/0/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
   "distance_mi": 136.7,
   "first_seen": "2026-11-20T05:36+00:00",
   "tags": [],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/1/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/2/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/4/3/2/9/2/1/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/4/0/1/0/3/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "6956028",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6956028",
+  "facility": "Extra Space Storage #0...",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "8 x 10",
+  "contents": "Totes, Bags, Tools, TV, Folding Chair, Mirror, Crystal Ware, Teacups, Vinyl's",
+  "current_bid": 130.0,
+  "ends_at": "2026-12-01T18:30:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/6/0/thumb.jpg",
+  "lat": 45.6544,
+  "lon": -122.6201,
+  "distance_mi": 136.7,
+  "first_seen": "2026-11-20T05:36+00:00",
+  "tags": [
+   "tools",
+   "tv"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/5/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/5/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/5/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/6/6/8/2/6/1/giant.jpg"
   ]
  },
  {
@@ -1520,7 +1485,7 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "Tool, electronics, amplifier, All Electronics turn on",
-  "current_bid": 30.0,
+  "current_bid": 50.0,
   "ends_at": "2026-12-01T19:20:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/8/0/9/9/4/thumb.jpg",
   "lat": 47.3813,
@@ -1582,7 +1547,7 @@
   "address": null,
   "unit_size": "8 x 16",
   "contents": "Tools & tool boxes, Wagen, Shop vacuums, Cleaning supplies, Storage bins, Carpet and upholstery clea...",
-  "current_bid": 210.0,
+  "current_bid": 270.0,
   "ends_at": "2026-12-01T20:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/2/5/6/thumb.jpg",
   "lat": 48.0811,
@@ -2023,6 +1988,35 @@
  },
  {
   "source": "storagetreasures",
+  "source_id": "6987990",
+  "url": "https://www.storagetreasures.com/auctions/wa/marysville/6987990",
+  "facility": "Freeway Storage",
+  "city": "Marysville",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 10",
+  "contents": "Office supplies, folding table, reading pillow, storage bins, file cabinets, TV, shelving.",
+  "current_bid": 210.0,
+  "ends_at": "2026-12-02T01:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/8/7/thumb.jpg",
+  "lat": 48.0811,
+  "lon": -122.1771,
+  "distance_mi": 37.9,
+  "first_seen": "2026-11-20T20:46+00:00",
+  "tags": [
+   "tv"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/8/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/8/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/9/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/9/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/9/4/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
   "source_id": "6988043",
   "url": "https://www.storagetreasures.com/auctions/wa/marysville/6988043",
   "facility": "Freeway Storage",
@@ -2049,35 +2043,6 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/0/0/3/4/4/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/0/0/3/4/5/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/0/0/3/4/6/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
-  "source_id": "6987990",
-  "url": "https://www.storagetreasures.com/auctions/wa/marysville/6987990",
-  "facility": "Freeway Storage",
-  "city": "Marysville",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Office supplies, folding table, reading pillow, storage bins, file cabinets, TV, shelving.",
-  "current_bid": 210.0,
-  "ends_at": "2026-12-02T01:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/8/7/thumb.jpg",
-  "lat": 48.0811,
-  "lon": -122.1771,
-  "distance_mi": 37.9,
-  "first_seen": "2026-11-20T20:46+00:00",
-  "tags": [
-   "tv"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/8/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/8/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/9/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/9/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/9/9/9/9/4/giant.jpg"
   ]
  },
  {
@@ -2150,18 +2115,18 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6992806",
-  "url": "https://www.storagetreasures.com/auctions/wa/seattle/6992806",
+  "source_id": "6992803",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/6992803",
   "facility": "Extra Space Storage #3...",
   "city": "Seattle",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "5 x 5",
-  "contents": "Bike, 7 or more Suitcases, Kitchenware, Blankets",
-  "current_bid": 60.0,
+  "unit_size": "10 x 10",
+  "contents": "Rolling Forklift, Jack, Backpack Leaf Blower (x2), Bike, Table Saw, Keyboard, Audio Equipment, Dog C...",
+  "current_bid": 80.0,
   "ends_at": "2026-12-02T18:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/3/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/9/thumb.jpg",
   "lat": 47.5991,
   "lon": -122.3322,
   "distance_mi": 20.7,
@@ -2170,43 +2135,15 @@
    "bike"
   ],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/2/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
-  "source_id": "6992805",
-  "url": "https://www.storagetreasures.com/auctions/wa/seattle/6992805",
-  "facility": "Extra Space Storage #3...",
-  "city": "Seattle",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "5 x 10",
-  "contents": "Furniture, Shoes, Bags, Stroller",
-  "current_bid": 10.0,
-  "ends_at": "2026-12-02T18:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/1/thumb.jpg",
-  "lat": 47.5991,
-  "lon": -122.3322,
-  "distance_mi": 20.7,
-  "first_seen": "2026-11-21T23:47+00:00",
-  "tags": [
-   "furniture"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/5/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/8/2/giant.jpg"
   ]
  },
  {
@@ -2244,18 +2181,47 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6992803",
-  "url": "https://www.storagetreasures.com/auctions/wa/seattle/6992803",
+  "source_id": "6992805",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/6992805",
   "facility": "Extra Space Storage #3...",
   "city": "Seattle",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Rolling Forklift, Jack, Backpack Leaf Blower (x2), Bike, Table Saw, Keyboard, Audio Equipment, Dog C...",
-  "current_bid": 80.0,
+  "unit_size": "5 x 10",
+  "contents": "Furniture, Shoes, Bags, Stroller",
+  "current_bid": 10.0,
   "ends_at": "2026-12-02T18:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/9/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/1/thumb.jpg",
+  "lat": 47.5991,
+  "lon": -122.3322,
+  "distance_mi": 20.7,
+  "first_seen": "2026-11-21T23:47+00:00",
+  "tags": [
+   "furniture"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/5/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "6992806",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/6992806",
+  "facility": "Extra Space Storage #3...",
+  "city": "Seattle",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "5 x 5",
+  "contents": "Bike, 7 or more Suitcases, Kitchenware, Blankets",
+  "current_bid": 60.0,
+  "ends_at": "2026-12-02T18:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/3/thumb.jpg",
   "lat": 47.5991,
   "lon": -122.3322,
   "distance_mi": 20.7,
@@ -2264,15 +2230,14 @@
    "bike"
   ],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/7/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/8/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/8/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/8/2/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/2/9/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/3/0/2/giant.jpg"
   ]
  },
  {
@@ -2436,59 +2401,6 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6944457",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6944457",
-  "facility": "Extra Space Storage #3...",
-  "city": "Vancouver",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Huge speakers, microwave, refrigerator, lawn mower, crib, laminate flooring, baby, bed, clothing, co...",
-  "current_bid": 150.0,
-  "ends_at": "2026-12-02T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/2/1/thumb.jpg",
-  "lat": 45.6544,
-  "lon": -122.6201,
-  "distance_mi": 136.7,
-  "first_seen": "2026-11-20T05:36+00:00",
-  "tags": [
-   "refrigerator"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/2/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/2/0/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
-  "source_id": "6944456",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6944456",
-  "facility": "Extra Space Storage #3...",
-  "city": "Vancouver",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 15",
-  "contents": "Bissell vacuum, totes, boxes, baby items, household items",
-  "current_bid": 70.0,
-  "ends_at": "2026-12-02T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/7/thumb.jpg",
-  "lat": 45.6544,
-  "lon": -122.6201,
-  "distance_mi": 136.7,
-  "first_seen": "2026-11-20T05:36+00:00",
-  "tags": [],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/6/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
   "source_id": "6978100",
   "url": "https://www.storagetreasures.com/auctions/wa/kent/6978100",
   "facility": "East Valley Storage",
@@ -2576,6 +2488,59 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/6/0/9/4/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/6/0/9/5/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/6/0/9/6/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "6944457",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6944457",
+  "facility": "Extra Space Storage #3...",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 10",
+  "contents": "Huge speakers, microwave, refrigerator, lawn mower, crib, laminate flooring, baby, bed, clothing, co...",
+  "current_bid": 150.0,
+  "ends_at": "2026-12-02T18:30:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/2/1/thumb.jpg",
+  "lat": 45.6544,
+  "lon": -122.6201,
+  "distance_mi": 136.7,
+  "first_seen": "2026-11-20T05:36+00:00",
+  "tags": [
+   "refrigerator"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/2/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/2/0/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "6944456",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6944456",
+  "facility": "Extra Space Storage #3...",
+  "city": "Vancouver",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 15",
+  "contents": "Bissell vacuum, totes, boxes, baby items, household items",
+  "current_bid": 70.0,
+  "ends_at": "2026-12-02T18:30:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/7/thumb.jpg",
+  "lat": 45.6544,
+  "lon": -122.6201,
+  "distance_mi": 136.7,
+  "first_seen": "2026-11-20T05:36+00:00",
+  "tags": [],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/5/8/5/8/1/6/giant.jpg"
   ]
  },
  {
@@ -4045,7 +4010,7 @@
   "address": null,
   "unit_size": "5 x 12",
   "contents": "boxes, furniture, briefcase, totes, chairs, electronics",
-  "current_bid": 300.0,
+  "current_bid": 310.0,
   "ends_at": "2026-12-04T19:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/2/9/9/6/6/thumb.jpg",
   "lat": 47.5991,
@@ -6770,18 +6735,18 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6992784",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6992784",
+  "source_id": "6992782",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6992782",
   "facility": "Extra Space Storage #3...",
   "city": "Vancouver",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Clothing, tires, TV, dog crate, shoes, car radio, stuffed animals, suitcase, AC, cleaning stuff",
+  "unit_size": "10 x 5",
+  "contents": "Couch, TV, shoe boxes, stuffed animals, clothing, boxes, side table, helmet, boot+crutches",
   "current_bid": 10.0,
   "ends_at": "2026-12-16T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/3/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/4/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
   "distance_mi": 136.7,
@@ -6790,11 +6755,9 @@
    "tv"
   ],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/2/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/3/giant.jpg"
   ]
  },
  {
@@ -6827,18 +6790,18 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "6992782",
-  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6992782",
+  "source_id": "6992784",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6992784",
   "facility": "Extra Space Storage #3...",
   "city": "Vancouver",
   "state": "WA",
   "zip_code": null,
   "address": null,
-  "unit_size": "10 x 5",
-  "contents": "Couch, TV, shoe boxes, stuffed animals, clothing, boxes, side table, helmet, boot+crutches",
+  "unit_size": "10 x 10",
+  "contents": "Clothing, tires, TV, dog crate, shoes, car radio, stuffed animals, suitcase, AC, cleaning stuff",
   "current_bid": 10.0,
   "ends_at": "2026-12-16T18:30:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/4/thumb.jpg",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/3/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
   "distance_mi": 136.7,
@@ -6847,9 +6810,11 @@
    "tv"
   ],
   "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/3/giant.jpg"
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/3/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/3/4/1/4/2/giant.jpg"
   ]
  },
  {
