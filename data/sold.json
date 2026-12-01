@@ -56211,5 +56211,47 @@
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/federal%20way/7009758",
   "zip_code": null
+ },
+ "storagetreasures:7010061": {
+  "address": null,
+  "bid1": 30.0,
+  "bid1_at": "2026-12-01T01:45+00:00",
+  "bid24": 20.0,
+  "bid24_at": "2026-11-30T02:45+00:00",
+  "bid3": 30.0,
+  "bid3_at": "2026-11-30T23:45+00:00",
+  "bid8": 30.0,
+  "bid8_at": "2026-11-30T18:45+00:00",
+  "checked": "2026-12-01T03:45+00:00",
+  "city": "Seattle",
+  "contents": "Antique mailbox, miscellaneous paper items, shoes, clothing, kitchen appliances",
+  "current_bid": 30.0,
+  "distance_mi": 20.7,
+  "ended": true,
+  "ends_at": "2026-12-01T03:00:00+00:00",
+  "facility": "Public Storage 08168 -...",
+  "final": 30.0,
+  "first_seen": "2026-11-28T03:45+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/7/1/8/3/thumb.jpg",
+  "lat": 47.5991,
+  "lon": -122.3322,
+  "nbids": 3,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/7/1/8/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/7/1/8/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/7/1/8/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/7/1/8/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/5/7/1/8/7/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7010061",
+  "state": "WA",
+  "tags": [
+   "antique"
+  ],
+  "tries": 1,
+  "unit_size": "5 x 15",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/7010061",
+  "zip_code": null
  }
 }
