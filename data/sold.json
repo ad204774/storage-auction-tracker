@@ -55951,7 +55951,7 @@
   "bid3_at": "2026-11-25T00:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-25T00:47+00:00",
-  "checked": "2026-12-01T23:46+00:00",
+  "checked": "2026-12-02T00:45+00:00",
   "city": "Tacoma",
   "contents": "Humidifier \nGym Equipment\nBoxes of items\nGolf Clubs\nDecorations\nHeaters\nSports Equipment\nBags of Clo...",
   "current_bid": 10.0,
@@ -55978,7 +55978,7 @@
   "source_id": "7000652",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7000652",
   "zip_code": null
