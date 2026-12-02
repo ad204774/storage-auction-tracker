@@ -16659,7 +16659,7 @@
   "bid3_at": "2026-11-23T20:48+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-23T20:48+00:00",
-  "checked": "2026-12-02T20:45+00:00",
+  "checked": "2026-12-02T21:45+00:00",
   "city": "Vancouver",
   "contents": "Boxes, TV, wall art, air conditioner, portable table, crib mattress, fishing poles",
   "current_bid": 10.0,
@@ -16684,7 +16684,7 @@
    "tv",
    "fishing"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6944459",
   "zip_code": null
@@ -27240,7 +27240,7 @@
   "bid3_at": "2026-11-23T22:47+00:00",
   "bid8": 60.0,
   "bid8_at": "2026-11-23T22:47+00:00",
-  "checked": "2026-12-02T20:45+00:00",
+  "checked": "2026-12-02T21:45+00:00",
   "city": "Vancouver",
   "contents": "Guitar, guitar case, yarn, yoga mat, art, stool, machetes, boxes, totes",
   "current_bid": 60.0,
@@ -27261,7 +27261,7 @@
   "source_id": "6957697",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/6957697",
   "zip_code": null
