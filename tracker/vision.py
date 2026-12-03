@@ -1,283 +1,216 @@
-"""A second set of eyes on auction photos.
+"""A second set of eyes on auction photos (no API key, no cost).
 
-Each new listing near home gets its photos looked at once by Claude, which flags
-anything that might be worth a closer look: items from our watch list in
-config.toml, plus anything else unusual or valuable it notices.
+Once a day, the morning GitHub run picks new listings near home that haven't
+been checked yet, downloads their photos, and saves them as numbered "photo
+sheets" (4 photos per image) on a separate branch called `photo-queue`.
 
-How it runs (cheaply):
-  * Results are saved in data/scans.json, so a listing's photos are only ever
-    looked at once, no matter how many times the hourly job runs.
-  * Requests go through the Message Batches API (half price). One run sends a
-    batch, the next run (about an hour later) collects the answers.
-  * A monthly spending cap in config.toml stops new scans once it's reached.
-  * Nothing happens until the ANTHROPIC_API_KEY secret is set, and any error
-    here is printed and skipped so the rest of the tracker keeps working.
+A daily scheduled Claude task (on Andrew's Claude plan) then looks at those
+sheets, decides what's worth a closer look, and saves its findings with:
+
+    python -m tracker.vision record findings.json
+
+which merges them into data/scans.json. The hourly site build reads that file
+and shows the 👀 badge, the reason and the photo links.
+
+Each listing is checked once; data/scans.json remembers what's been done.
+See extras/photo-check-guide.md for what the daily check looks for.
 """
 from __future__ import annotations
 
-import base64
 import io
 import json
-import os
+import re
+import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from .models import Auction
 
-# Price per million tokens (input, output) at standard rates. Batches cost half.
-PRICES = {
-    "claude-opus-5-5": (4.00, 20.00),
-    "claude-sonnet-5-5": (2.00, 10.00),
-    "claude-haiku-5-5": (0.10, 0.50),
-}
-DEFAULT_MODEL = "claude-opus-5-5"
-MAX_ATTEMPTS = 3
+ROOT = Path(__file__).resolve().parent.parent
+SCANS = ROOT / "data" / "scans.json"            # written only by the daily check
+QUEUE_STATE = ROOT / "data" / "photo_queue.json"  # written only by the GitHub run (keeps the two from clashing)
+PACIFIC = ZoneInfo("America/Los_Angeles")
+PER_SHEET = 4          # photos per sheet, in a 2 x 2 grid
+TILE = (780, 585)      # each photo's box on the sheet, in pixels
 
-SCHEMA = {
-    "type": "object",
-    "properties": {
-        "verdict": {"type": "string", "enum": ["look", "maybe", "skip"]},
-        "headline": {"type": "string"},
-        "finds": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "item": {"type": "string"},
-                    "why": {"type": "string"},
-                    "photo": {"type": "integer"},
-                    "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
-                },
-                "required": ["item", "why", "photo", "confidence"],
-                "additionalProperties": False,
-            },
-        },
-        "photo_quality": {"type": "string", "enum": ["good", "partial", "poor"]},
-        "concerns": {"type": "string"},
-    },
-    "required": ["verdict", "headline", "finds", "photo_quality", "concerns"],
-    "additionalProperties": False,
-}
-
-SYSTEM = """You are a sharp-eyed second opinion for two friends who buy storage units at online auctions and resell the contents (eBay, Facebook Marketplace, local pickup). They scroll dozens of listings a day and can't study every photo. Your job is to look carefully at one listing's photos and tell them whether anything is worth a closer look before they bid.
-
-What usually matters for resale:
-{watch}
-
-Also flag anything else you notice that could be worth real money, even if it isn't on that list. They specifically want help spotting things they wouldn't know to look for: brand names on boxes, sealed or new-in-box items, branded totes or cases, specialty equipment, art, vintage pieces, signs of a collector, a business's inventory, gun safes, quality furniture, musical gear, and so on.
-
-Be honest and specific:
-- Name what you actually see and which photo it's in (photos are numbered from 1 in the order given). Read any visible text: brands, model names, box labels.
-- Most units are household goods, bags and boxes with nothing special visible. Saying "skip" for those is the right answer and saves them time. Don't inflate.
-- A box with an electronics brand on it is a lead, not proof: people reuse boxes. Say so when it applies.
-- Photos are often dark, blurry, or only show the front of the unit. Say what you can't see.
-- Note red flags that cut value: obvious trash, mold or water damage, mostly mattresses or clothes bags, pest signs.
-
-verdict: "look" = at least one specific thing that could plausibly make this unit worth bidding on; "maybe" = some promising signs but nothing clear; "skip" = nothing notable visible.
-headline: one plain sentence (under 90 characters) a busy person can read at a glance, e.g. "Sealed boxes: looks like a KitchenAid mixer and a Ninja air fryer". For "skip", say briefly what's there.
-finds: the specific items worth a look (empty for "skip"), most promising first, at most 5.
-concerns: short note on red flags or what the photos don't show; empty string if none."""
+VERDICTS = {"look", "maybe", "skip"}
+QUALITY = {"good", "partial", "poor"}
+CONFIDENCE = {"high", "medium", "low"}
 
 
-def _watch_text(cfg: dict) -> str:
-    items = cfg.get("vision", {}).get("watch_for") or []
-    if not items:
-        items = ["new-in-box electronics", "power tools and tool chests", "collectibles", "quality furniture"]
-    return "\n".join(f"- {w}" for w in items)
+# ---------- remembering what's been checked ----------
 
-
-def _price(model: str) -> tuple[float, float]:
-    return PRICES.get(model, PRICES[DEFAULT_MODEL])
-
-
-def _cost(model: str, usage) -> float:
-    """Dollar cost of one batched request (half the standard rate)."""
-    pin, pout = _price(model)
-    tin = (getattr(usage, "input_tokens", 0) or 0) + (getattr(usage, "cache_creation_input_tokens", 0) or 0) \
-        + (getattr(usage, "cache_read_input_tokens", 0) or 0)
-    tout = getattr(usage, "output_tokens", 0) or 0
-    return (tin * pin + tout * pout) / 1e6 / 2
-
-
-def load(path: Path) -> dict:
+def load(path: Path = SCANS) -> dict:
     if path.exists():
         try:
-            return json.loads(path.read_text())
+            state = json.loads(path.read_text())
+            state.setdefault("scans", {})
+            return state
         except json.JSONDecodeError:
             pass
-    return {"scans": {}, "pending": None, "spend": {}}
+    return {"scans": {}}
 
 
-def save(path: Path, state: dict) -> None:
+def save(state: dict, path: Path = SCANS) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(state, indent=1, sort_keys=True))
 
+
+def prune(state: dict, now: datetime) -> None:
+    """Forget checks made over 60 days ago (those auctions are long over)."""
+    cutoff = (now - timedelta(days=60)).isoformat()
+    state["scans"] = {k: v for k, v in state["scans"].items() if (v.get("at") or "") > cutoff}
+
+
+def load_queue_state(path: Path = QUEUE_STATE) -> dict:
+    try:
+        return json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+# ---------- morning: build the photo queue ----------
 
 def photos_of(a: Auction, limit: int) -> list[str]:
     return [p for p in (a.photos or []) if p.startswith("http")][:limit]
 
 
-def _image_block(url: str, user_agent: str, max_px: int) -> dict:
-    """Download and shrink a photo (fewer tokens = cheaper). Falls back to letting the API fetch the URL."""
-    try:
-        from PIL import Image
-
-        req = urllib.request.Request(url, headers={"User-Agent": user_agent})
-        raw = urllib.request.urlopen(req, timeout=20).read()
-        im = Image.open(io.BytesIO(raw)).convert("RGB")
-        im.thumbnail((max_px, max_px))
-        buf = io.BytesIO()
-        im.save(buf, "JPEG", quality=82)
-        data = base64.standard_b64encode(buf.getvalue()).decode()
-        return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": data}}
-    except Exception as e:
-        print(f"vision: couldn't download {url} ({type(e).__name__}); sending the link instead")
-        return {"type": "image", "source": {"type": "url", "url": url}}
-
-
-def build_request(a: Auction, cfg: dict, user_agent: str) -> dict:
-    vc = cfg.get("vision", {})
-    model = vc.get("model", DEFAULT_MODEL)
-    pics = photos_of(a, int(vc.get("max_photos", 12)))
-    content: list[dict] = []
-    for i, url in enumerate(pics, 1):
-        content.append({"type": "text", "text": f"Photo {i}:"})
-        content.append(_image_block(url, user_agent, int(vc.get("max_image_px", 1100))))
-    content.append({"type": "text", "text": (
-        f"Listing: {a.facility}, {a.city}. Unit size: {a.unit_size or 'unknown'}. "
-        f"Seller's description: {a.contents or '(none)'}. Current bid: "
-        f"{'$' + format(a.current_bid, ',.0f') if a.current_bid is not None else 'unknown'}.\n"
-        "Is anything in these photos worth a closer look?"
-    )})
-    return {
-        "model": model,
-        "max_tokens": 8000,
-        "system": SYSTEM.format(watch=_watch_text(cfg)),
-        "output_config": {"effort": vc.get("effort", "low"), "format": {"type": "json_schema", "schema": SCHEMA}},
-        "messages": [{"role": "user", "content": content}],
-    }
-
-
 def candidates(auctions: list[Auction], state: dict, cfg: dict, now: datetime) -> list[Auction]:
     vc = cfg.get("vision", {})
     radius = float(vc.get("radius_miles", cfg.get("radius_miles", 50)))
-    scans = state.get("scans", {})
     out = []
     for a in auctions:
-        prev = scans.get(a.key)
-        if prev and (prev.get("verdict") or prev.get("attempts", 0) >= MAX_ATTEMPTS):
+        if a.key in state["scans"]:
             continue
         if a.distance_mi is None or a.distance_mi > radius:
             continue
         if not photos_of(a, 1):
             continue
-        if not a.ends_at or a.ends_at - now < timedelta(hours=2):
+        if not a.ends_at or a.ends_at - now < timedelta(hours=6):
             continue  # too late to matter
         out.append(a)
     out.sort(key=lambda a: a.ends_at)  # ending soonest first
-    return out
+    return out[: int(vc.get("per_day", 45))]
 
 
-def _parse(msg) -> dict:
-    if msg.stop_reason == "refusal":
-        return {"verdict": "skip", "headline": "", "finds": [], "photo_quality": "poor",
-                "concerns": "", "note": "declined"}
-    text = next((b.text for b in msg.content if b.type == "text"), "")
-    return json.loads(text)
+def should_build(qstate: dict, now: datetime, force: bool = False) -> bool:
+    """Build once a day, on the first run of the morning (before 9 AM Pacific)."""
+    local = now.astimezone(PACIFIC)
+    if force:
+        return True
+    return local.hour < 9 and qstate.get("built") != local.date().isoformat()
 
 
-def collect(client, state: dict, now: datetime) -> int:
-    """Pick up answers from the batch sent on an earlier run. Returns how many arrived."""
-    pend = state.get("pending")
-    if not pend:
-        return 0
-    batch = client.messages.batches.retrieve(pend["batch_id"])
-    if batch.processing_status != "ended":
-        print(f"vision: batch still working ({batch.request_counts.processing} left)")
-        return 0
-    month = now.strftime("%Y-%m")
-    got = 0
-    for r in client.messages.batches.results(pend["batch_id"]):
-        key = pend["ids"].get(r.custom_id, r.custom_id)
-        rec = state["scans"].setdefault(key, {})
-        if r.result.type == "succeeded":
-            msg = r.result.message
-            state["spend"][month] = round(state["spend"].get(month, 0) + _cost(pend["model"], msg.usage), 4)
-            try:
-                rec.update(_parse(msg))
-            except (json.JSONDecodeError, StopIteration) as e:
-                rec["attempts"] = rec.get("attempts", 0) + 1
-                print(f"vision: {key}: unreadable answer ({type(e).__name__})")
-                continue
-            rec.update(at=now.isoformat(timespec="minutes"), model=pend["model"], n_photos=pend["n_photos"].get(key))
-            got += 1
-        else:
-            rec["attempts"] = rec.get("attempts", 0) + 1
-            print(f"vision: {key}: {r.result.type}")
-    state["pending"] = None
-    return got
+def safe_name(key: str) -> str:
+    return re.sub(r"[^A-Za-z0-9_-]+", "-", key)
 
 
-def submit(client, auctions: list[Auction], state: dict, cfg: dict, now: datetime, user_agent: str) -> int:
-    """Send a batch of not-yet-scanned listings. Returns how many were sent."""
-    vc = cfg.get("vision", {})
-    model = vc.get("model", DEFAULT_MODEL)
-    budget = float(vc.get("monthly_budget", 40))
-    spent = state["spend"].get(now.strftime("%Y-%m"), 0)
-    if spent >= budget:
-        print(f"vision: monthly budget reached (${spent:.2f} of ${budget:.0f}); no new scans until next month")
-        return 0
-    todo = candidates(auctions, state, cfg, now)
-    # Rough guard so one batch can't blow far past the budget: ~$0.03 per listing on Opus with batch pricing.
-    per = 0.03 * _price(model)[0] / _price(DEFAULT_MODEL)[0]
-    room = max(1, int((budget - spent) / per)) if per else len(todo)
-    todo = todo[: min(int(vc.get("per_run", 60)), room)]
-    if not todo:
-        return 0
-    from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
-    from anthropic.types.messages.batch_create_params import Request
+def _download(url: str, user_agent: str):
+    from PIL import Image
 
-    requests, ids, n_photos = [], {}, {}
-    for i, a in enumerate(todo):
-        cid = f"a{i}"  # custom_id must be short and simple; map back to the auction key
-        ids[cid] = a.key
-        n_photos[a.key] = len(photos_of(a, int(vc.get("max_photos", 12))))
-        requests.append(Request(custom_id=cid, params=MessageCreateParamsNonStreaming(**build_request(a, cfg, user_agent))))
-    batch = client.messages.batches.create(requests=requests)
-    state["pending"] = {"batch_id": batch.id, "ids": ids, "n_photos": n_photos, "model": model,
-                        "sent": now.isoformat(timespec="minutes")}
-    print(f"vision: sent {len(todo)} listings for a photo check (batch {batch.id})")
-    return len(todo)
+    req = urllib.request.Request(url, headers={"User-Agent": user_agent})
+    raw = urllib.request.urlopen(req, timeout=20).read()
+    return Image.open(io.BytesIO(raw)).convert("RGB")
 
 
-def run(auctions: list[Auction], cfg: dict, path: Path, user_agent: str, now: datetime | None = None) -> dict:
-    """Collect earlier answers, send new listings, and return {auction key: scan}."""
-    now = now or datetime.now(timezone.utc)
-    state = load(path)
-    vc = cfg.get("vision", {})
-    if not vc.get("enabled", True):
-        return state["scans"]
-    if not os.getenv("ANTHROPIC_API_KEY"):
-        print("vision: photo check is off (add the ANTHROPIC_API_KEY secret to turn it on)")
-        return state["scans"]
+def make_sheets(images: list, first_number: int = 1) -> list:
+    """Numbered 2 x 2 photo sheets. images may contain None for photos that failed to download."""
+    from PIL import Image, ImageDraw, ImageFont
+
     try:
-        import anthropic
+        font = ImageFont.load_default(size=56)
+    except TypeError:  # very old Pillow
+        font = ImageFont.load_default()
+    sheets = []
+    for start in range(0, len(images), PER_SHEET):
+        chunk = images[start:start + PER_SHEET]
+        cols = 2 if len(chunk) > 1 else 1
+        rows = (len(chunk) + cols - 1) // cols
+        sheet = Image.new("RGB", (TILE[0] * cols, TILE[1] * rows), (30, 30, 30))
+        draw = ImageDraw.Draw(sheet)
+        for i, im in enumerate(chunk):
+            x, y = (i % cols) * TILE[0], (i // cols) * TILE[1]
+            n = first_number + start + i
+            if im is not None:
+                im = im.copy()
+                im.thumbnail((TILE[0] - 8, TILE[1] - 8))
+                sheet.paste(im, (x + (TILE[0] - im.width) // 2, y + (TILE[1] - im.height) // 2))
+            else:
+                draw.text((x + 200, y + TILE[1] // 2), "photo didn't load", fill=(200, 200, 200), font=font)
+            draw.rectangle([x + 4, y + 4, x + 84, y + 74], fill=(212, 148, 58))
+            draw.text((x + 18, y + 8), str(n), fill=(20, 20, 20), font=font)
+        sheets.append(sheet)
+    return sheets
 
-        client = anthropic.Anthropic()
-        got = collect(client, state, now)
-        if got:
-            print(f"vision: {got} photo checks came back")
-        if not state.get("pending"):
-            submit(client, auctions, state, cfg, now, user_agent)
-    except Exception as e:  # never break the tracker over this
-        print(f"vision: skipped this run ({type(e).__name__}: {str(e)[:200]})")
-    # Forget scans of auctions that ended over 60 days ago (keeps the file small).
-    live = {a.key for a in auctions}
-    cutoff = (now - timedelta(days=60)).isoformat()
-    state["scans"] = {k: v for k, v in state["scans"].items() if k in live or (v.get("at") or "") > cutoff}
-    save(path, state)
-    return state["scans"]
+
+def build_queue(auctions: list[Auction], state: dict, cfg: dict, out_dir: Path, user_agent: str,
+                now: datetime | None = None, download=_download) -> int:
+    """Write photo sheets + queue.json for listings not yet checked. Returns how many listings."""
+    now = now or datetime.now(timezone.utc)
+    vc = cfg.get("vision", {})
+    out_dir.mkdir(parents=True, exist_ok=True)
+    items = []
+    for a in candidates(auctions, state, cfg, now):
+        urls = photos_of(a, int(vc.get("max_photos", 12)))
+        images = []
+        for u in urls:
+            try:
+                images.append(download(u, user_agent))
+            except Exception as e:
+                print(f"photo queue: couldn't load {u} ({type(e).__name__})")
+                images.append(None)
+        if not any(images):
+            continue
+        files = []
+        for i, sheet in enumerate(make_sheets(images), 1):
+            name = f"{safe_name(a.key)}-{i}.jpg"
+            sheet.save(out_dir / name, "JPEG", quality=80)
+            files.append(name)
+        items.append({
+            "key": a.key, "url": a.url, "facility": a.facility, "city": a.city, "size": a.unit_size,
+            "contents": a.contents, "bid": a.current_bid, "ends": a.ends_at.isoformat() if a.ends_at else None,
+            "photos": len(urls), "sheets": files,
+        })
+    (out_dir / "queue.json").write_text(json.dumps({"built": now.isoformat(timespec="minutes"), "listings": items}, indent=1))
+    print(f"photo queue: {len(items)} listings ready for the daily photo check")
+    return len(items)
+
+
+# ---------- daily check: save findings ----------
+
+def validate(r: dict) -> dict:
+    """Check one finding's shape and return a clean copy (raises ValueError if it's wrong)."""
+    if r.get("verdict") not in VERDICTS:
+        raise ValueError(f"verdict must be one of {sorted(VERDICTS)}")
+    finds = []
+    for f in r.get("finds") or []:
+        conf = f.get("confidence", "medium")
+        if conf not in CONFIDENCE:
+            raise ValueError(f"confidence must be one of {sorted(CONFIDENCE)}")
+        finds.append({"item": str(f.get("item", ""))[:120], "why": str(f.get("why", ""))[:160],
+                      "photo": int(f.get("photo") or 0), "confidence": conf})
+    q = r.get("photo_quality", "good")
+    if q not in QUALITY:
+        raise ValueError(f"photo_quality must be one of {sorted(QUALITY)}")
+    return {"verdict": r["verdict"], "headline": str(r.get("headline", ""))[:140], "finds": finds[:5],
+            "photo_quality": q, "concerns": str(r.get("concerns", ""))[:240]}
+
+
+def record(findings: dict, state: dict, now: datetime | None = None, by: str = "daily photo check") -> list[str]:
+    """Merge {auction key: finding}. Returns error messages for any it couldn't use."""
+    now = now or datetime.now(timezone.utc)
+    errors = []
+    for key, r in findings.items():
+        try:
+            clean = validate(r)
+        except (ValueError, TypeError, AttributeError) as e:
+            errors.append(f"{key}: {e}")
+            continue
+        clean.update(at=now.isoformat(timespec="minutes"), by=by)
+        state["scans"][key] = clean
+    return errors
 
 
 def for_site(scan: dict | None) -> dict | None:
@@ -291,3 +224,29 @@ def for_site(scan: dict | None) -> dict | None:
         "q": scan.get("photo_quality", ""),
         "c": scan.get("concerns", ""),
     }
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) == 2 and argv[0] == "record":
+        findings = json.loads(Path(argv[1]).read_text())
+        state = load()
+        errors = record(findings, state)
+        prune(state, datetime.now(timezone.utc))
+        save(state)
+        print(f"saved {len(findings) - len(errors)} findings to {SCANS.relative_to(ROOT)}")
+        for e in errors:
+            print("problem:", e)
+        return 1 if errors else 0
+    if len(argv) == 1 and argv[0] == "todo":
+        q = ROOT / "queue" / "queue.json"
+        state = load()
+        items = json.loads(q.read_text())["listings"] if q.exists() else []
+        left = [i["key"] for i in items if i["key"] not in state["scans"]]
+        print(f"{len(left)} of {len(items)} queued listings still to check")
+        return 0
+    print("usage: python -m tracker.vision record findings.json   |   python -m tracker.vision todo")
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

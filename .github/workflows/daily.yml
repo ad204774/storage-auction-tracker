@@ -9,6 +9,9 @@ on:
       email:
         description: "Send the email digest too? (yes/no)"
         default: "no"
+      photo_queue:
+        description: "Rebuild the photo queue for the daily photo check now? (yes/no)"
+        default: "no"
 
 permissions:
   contents: write            # to commit data/ and docs/ back to the repo
@@ -42,9 +45,22 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: turns on the photo check
+          PHOTO_QUEUE: ${{ inputs.photo_queue }}
           DIGEST_SEND: ${{ github.event.schedule == '17 14 * * *' || inputs.email == 'yes' }}
         run: python -m tracker
+
+      - name: Publish photo queue
+        if: hashFiles('queue/queue.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Photo sheets go on their own branch, replaced each day, so they never pile up in main's history.
+          cd queue
+          git init -q -b photo-queue
+          git config user.name "auction-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Photo queue $(date -u +%Y-%m-%d)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" photo-queue
 
       - name: Upload digest
         if: always()

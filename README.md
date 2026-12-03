@@ -35,23 +35,19 @@ photos you can click to enlarge, filters (ending soon, size, max bid, site, new 
 chips) and a city/ZIP + radius picker. Filters are saved in the page link, so you can send
 Chad a link to a specific search.
 
-**Photo check (optional, AI):** Claude looks at the photos of each new listing within
-50 miles, once, and marks anything worth a closer look (👀 badge, a short reason, and
-"photo N" links that open the exact photo). There's a **👀 Worth a look** filter and sort.
-It checks for the `watch_for` list in `config.toml` and also flags valuable things that
-aren't on the list. It's a second set of eyes, not an appraisal: photos are often dark or
-show only the front of the unit, and a branded box can hold anything.
+**Photo check (AI, no extra cost):** once a day, Claude looks at the photos of each new
+listing within 50 miles and marks anything worth a closer look (👀 badge, a short reason,
+and "photo N" links that open the exact photo). There's a **👀 Worth a look** filter and
+sort. It checks for the `watch_for` list in `config.toml` and also flags valuable things
+that aren't on the list. It's a second set of eyes, not an appraisal: photos are often
+dark or show only the front of the unit, and a branded box can hold anything.
 
-- Turn it on: add an `ANTHROPIC_API_KEY` secret (same place as the email secrets below).
-  Get the key at the Anthropic Console (console.anthropic.com), which is separate from
-  a Claude.ai subscription and needs prepaid credits.
-- Cost: roughly 3 cents a listing on the default model, about $35 a month at today's
-  listing volume. `monthly_budget` in `config.toml` (default $40) stops new checks once
-  reached. Switching `model` to `claude-sonnet-5-5` halves it; `claude-haiku-5-5` is
-  about $1 a month but notices less.
-- Results are saved in `data/scans.json`, so photos are never checked twice. Requests
-  go through the half-price Batch API: one hourly run sends them, the next one picks up
-  the answers.
+How it works: the first GitHub run each morning saves numbered photo sheets of listings
+not yet checked to the `photo-queue` branch (replaced daily). A scheduled Claude task on
+Andrew's Claude plan reads them around 7:40 AM Pacific, following
+[`extras/photo-check-guide.md`](extras/photo-check-guide.md), and pushes its findings to
+`data/scans.json`. The site shows them after its next hourly update. To rebuild the queue
+by hand: **Actions → Daily auction digest → Run workflow**, photo queue = yes.
 
 **Website for you and Chad:** if the repo is public, turn on GitHub Pages under
 **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `docs`**.

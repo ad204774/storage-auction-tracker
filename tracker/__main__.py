@@ -108,8 +108,16 @@ def main(argv: list[str] | None = None) -> int:
     store = Store(ROOT / "data" / "seen.json")
     new_wide = store.update(wide)
     store.save()
-    # Photo check: Claude looks at each new nearby listing's photos once (results cached in data/scans.json).
-    scans = vision.run(wide, cfg, ROOT / "data" / "scans.json", USER_AGENT)
+    # Photo check: once each morning, save photo sheets of new nearby listings for the daily
+    # Claude check (the workflow pushes queue/ to the photo-queue branch). Findings live in data/scans.json.
+    scans = vision.load()["scans"]
+    qstate, now_utc = vision.load_queue_state(), datetime.now(timezone.utc)
+    if cfg.get("vision", {}).get("enabled", True) and vision.should_build(qstate, now_utc, os.getenv("PHOTO_QUEUE") == "yes"):
+        try:
+            n = vision.build_queue(wide, {"scans": scans}, cfg, ROOT / "queue", USER_AGENT)
+            vision.QUEUE_STATE.write_text(json.dumps({"built": now_utc.astimezone(vision.PACIFIC).date().isoformat(), "listings": n}))
+        except Exception:
+            traceback.print_exc()
     (ROOT / "data" / "latest.json").write_text(json.dumps([a.to_dict() for a in wide], indent=1))
 
     # Badge as NEW anything first seen in the last 24 hours (but not the very first run's backfill).
