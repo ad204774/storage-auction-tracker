@@ -55243,7 +55243,7 @@
   "bid3_at": "2026-11-25T04:50+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-25T04:50+00:00",
-  "checked": "2026-12-03T21:41+00:00",
+  "checked": "2026-12-03T21:44+00:00",
   "city": "Renton",
   "contents": "boxes. totes, furniture, electronics, outdoor equipment, office equipment",
   "current_bid": 10.0,
@@ -55272,7 +55272,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "8 x 12",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/6995475",
   "zip_code": null
@@ -55287,7 +55287,7 @@
   "bid3_at": "2026-11-25T23:50+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-25T23:50+00:00",
-  "checked": "2026-12-03T21:41+00:00",
+  "checked": "2026-12-03T21:44+00:00",
   "city": "Renton",
   "contents": "boxes, cleaning supplies, appliances, shelving",
   "current_bid": 10.0,
@@ -55314,7 +55314,7 @@
   "source_id": "6995476",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "5 x 7",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/6995476",
   "zip_code": null
@@ -55329,7 +55329,7 @@
   "bid3_at": "2026-11-27T00:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-27T00:45+00:00",
-  "checked": "2026-12-03T21:41+00:00",
+  "checked": "2026-12-03T21:44+00:00",
   "city": "Spanaway",
   "contents": "Totes, bags, boxes, dryer, tool box, dresser, humidifier, canopy, clothes,CD rack, wall sign, couch,...",
   "current_bid": 10.0,
@@ -55366,7 +55366,7 @@
    "dresser",
    "dryer"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/spanaway/6995483",
   "zip_code": null
@@ -55421,7 +55421,7 @@
   "bid3_at": "2026-11-28T18:44+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-28T18:44+00:00",
-  "checked": "2026-12-03T21:41+00:00",
+  "checked": "2026-12-03T21:44+00:00",
   "city": "Olympia",
   "contents": "**2nd Floor Unit, Stair Access Only** Dresser, Ottoman, Vacuum, Espresso Machine, Lava Lamp, Vacuum,...",
   "current_bid": 10.0,
@@ -55450,7 +55450,7 @@
   "tags": [
    "dresser"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "5 x 6",
   "url": "https://www.storagetreasures.com/auctions/wa/olympia/6995485",
   "zip_code": null
@@ -55465,7 +55465,7 @@
   "bid3_at": "2026-11-25T04:50+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-25T04:50+00:00",
-  "checked": "2026-12-03T21:41+00:00",
+  "checked": "2026-12-03T21:44+00:00",
   "city": "Marysville",
   "contents": "7 plus boxes, fan, pillow, back pack, luggage, tote, pots and pans, misc. items",
   "current_bid": 10.0,
@@ -55489,7 +55489,7 @@
   "source_id": "6995486",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 7",
   "url": "https://www.storagetreasures.com/auctions/wa/marysville/6995486",
   "zip_code": null
