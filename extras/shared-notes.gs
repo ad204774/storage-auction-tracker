@@ -9,6 +9,11 @@
  *  4. Deploy -> New deployment -> type "Web app". Execute as: Me. Who has access: Anyone.
  *     Click Deploy, approve the Google permissions, and copy the Web app URL.
  *  5. Put that URL in config.toml as notes_url (or send it to Claude).
+ *
+ * Updating to a newer version of this file (keeps the same URL):
+ *  1. Copy your TEAM_CODE and ALERTS lines somewhere first.
+ *  2. Select all in Apps Script, paste the new file, put your TEAM_CODE and ALERTS back, Save.
+ *  3. Deploy -> Manage deployments -> pencil icon -> Version: "New version" -> Deploy.
  */
 const TEAM_CODE = "change-me";
 const ALERTS = {
@@ -35,6 +40,7 @@ function out_(o) {
 
 function doGet(e) {
   if ((e.parameter.key || "") !== TEAM_CODE) return out_({ok: false});
+  if (e.parameter.log) return out_({ok: true, units: logRows_("Units"), sales: logRows_("Sales")});
   const rows = sheet_().getDataRange().getValues().slice(1);
   const notes = {};
   rows.forEach(r => {
@@ -65,6 +71,7 @@ function doPost(e) {
     });
     return out_({ok: true, sent: !!to});
   }
+  if (b.action === "logsave" || b.action === "logdel") return out_(logWrite_(b));
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   let oldNote = "";
@@ -90,6 +97,64 @@ function doPost(e) {
     });
   }
   return out_({ok: true});
+}
+
+/**
+ * Buy & resale log (lineandlocker.com/log.html): one row per unit bought ("Units" tab)
+ * and one row per item sold ("Sales" tab). You can also read or fix rows right in the Sheet.
+ */
+const LOG_COLS = {
+  Units: ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes", "by", "at"],
+  Sales: ["id", "unit", "date", "item", "price", "where", "by", "at"],
+};
+
+function logSheet_(name) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName(name);
+  if (!sh) {
+    sh = ss.insertSheet(name);
+    sh.appendRow(LOG_COLS[name]);
+    sh.setFrozenRows(1);
+    sh.getRange("A:Z").setNumberFormat("@");
+  }
+  return sh;
+}
+
+function logRows_(name) {
+  const cols = LOG_COLS[name];
+  return logSheet_(name).getDataRange().getValues().slice(1).filter(r => r[0]).map(r => {
+    const o = {};
+    cols.forEach((c, i) => o[c] = r[i] instanceof Date ? r[i].toISOString().slice(0, 10) : String(r[i] ?? ""));
+    return o;
+  });
+}
+
+function logWrite_(b) {
+  const cols = LOG_COLS[b.sheet];
+  if (!cols) return {ok: false};
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sh = logSheet_(b.sheet);
+    const last = sh.getLastRow();
+    const ids = last > 0 ? sh.getRange(1, 1, last, 1).getValues().map(r => String(r[0])) : [];
+    const i = ids.indexOf(String(b.row && b.row.id || b.id));
+    if (b.action === "logdel") {
+      if (i > 0) sh.deleteRow(i + 1);
+      if (b.sheet === "Units") {  // a unit's sales go with it
+        const s = logSheet_("Sales"), sl = s.getLastRow();
+        const units = sl > 0 ? s.getRange(1, 2, sl, 1).getValues().map(r => String(r[0])) : [];
+        for (let j = units.length - 1; j > 0; j--) if (units[j] === String(b.id)) s.deleteRow(j + 1);
+      }
+      return {ok: true};
+    }
+    const row = cols.map(c => c === "by" ? String(b.by || "") : c === "at" ? new Date().toISOString() : String(b.row[c] ?? ""));
+    if (i > 0) sh.getRange(i + 1, 1, 1, cols.length).setValues([row]);
+    else sh.appendRow(row);
+    return {ok: true};
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 /**

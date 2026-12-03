@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buy Log · Line &amp; Locker</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1F3A2E">
+<style>
+:root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1f2a24;--muted:#6b6a5e;--line:#e4dccb;--brand:#1F3A2E;--brand-ink:#f5f1e8;--accent:#2d6a4f;--accent-ink:#fff;--amber:#D4943A;--bad:#b23a2e;--warn:#fff3cd;--warn-ink:#6b4e00}
+@media (prefers-color-scheme:dark){:root{--bg:#111714;--card:#18201c;--ink:#e9e4d8;--muted:#a3a08f;--line:#2c3630;--brand:#14261d;--brand-ink:#f0e8d6;--accent:#6fbf8f;--accent-ink:#0f1a14;--amber:#e0a552;--bad:#f07b6e;--warn:#3a2f10;--warn-ink:#f5d67a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.topbar{background:var(--brand);color:var(--brand-ink)}
+header{padding:12px 16px;max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header img{width:44px;height:44px;border-radius:10px}
+header a{color:inherit;text-decoration:none}
+h1{font:700 24px/1.1 Georgia,"Times New Roman",serif;letter-spacing:.5px;margin:0}
+.tagline{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--amber)}
+.nav{margin-left:auto;display:flex;gap:8px}
+.nav a{font-size:14px;border:1px solid rgba(255,255,255,.3);border-radius:7px;padding:6px 10px}
+main{max-width:1000px;margin:0 auto;padding:12px 16px 40px}
+.muted{color:var(--muted)} .small{font-size:12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
+h2{font:700 19px/1.2 Georgia,serif;margin:0 0 8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stats b{display:block;font-size:22px} .stats span{font-size:13px;color:var(--muted)}
+.pos{color:var(--accent)} .neg{color:var(--bad)}
+input,select,button,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 9px}
+button{cursor:pointer} button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button.link{background:none;border:0;color:var(--accent);padding:2px 4px;text-decoration:underline}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end}
+label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+label input,label textarea{width:100%}
+.wide{grid-column:1/-1}
+.unit{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0;overflow:hidden}
+.uhead{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;cursor:pointer;flex-wrap:wrap}
+.uhead .t{flex:1 1 260px;min-width:0}
+.uhead .t b{font-size:16px}
+.nums{display:flex;gap:16px;text-align:right;flex-wrap:wrap}
+.nums div{min-width:70px} .nums b{display:block;font-size:16px} .nums span{font-size:11px;color:var(--muted)}
+.ubody{border-top:1px solid var(--line);padding:12px 14px;display:none}
+.unit.open .ubody{display:block}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0 12px}
+th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:12px;color:var(--muted);font-weight:600}
+.r{text-align:right;white-space:nowrap}
+.warn{background:var(--warn);color:var(--warn-ink);border-radius:8px;padding:8px 12px;margin:12px 0;font-size:14px}
+.status{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="topbar"><header>
+  <a href="./"><img src="favicon.svg" alt=""></a>
+  <div><h1>BUY LOG</h1><div class="tagline">What we paid · what it made</div></div>
+  <div class="nav"><a href="./">← Auctions</a><a href="pricing.html">Pricing</a></div>
+</header></div>
+<main>
+  <div id="team"></div>
+  <div class="stats" id="stats"></div>
+
+  <div class="panel">
+    <h2 id="formtitle">Log a unit we won</h2>
+    <form id="uform" class="form" autocomplete="off">
+      <input type="hidden" name="id">
+      <label>Date won<input type="date" name="bought" required></label>
+      <label>Facility<input name="facility" placeholder="e.g. Public Storage"></label>
+      <label>City<input name="city" placeholder="e.g. Kent"></label>
+      <label>Unit size<input name="size" placeholder="e.g. 10x10"></label>
+      <label>Winning bid ($)<input type="number" name="paid" min="0" step="1" required></label>
+      <label>Fees + tax ($)<input type="number" name="fees" min="0" step="1" placeholder="buyer fee, tax"></label>
+      <label>Dump / haul costs ($)<input type="number" name="dump" min="0" step="1" placeholder="dump runs, truck, gas"></label>
+      <label>Hours spent (both of us)<input type="number" name="hours" min="0" step="0.5" placeholder="clean-out, sorting, listing"></label>
+      <label class="wide">Auction link (optional)<input name="link" type="url" placeholder="https://www.storagetreasures.com/…"></label>
+      <label class="wide">Notes<textarea name="notes" rows="2" placeholder="What was in it, deposit back?, anything we learned"></textarea></label>
+      <div class="wide"><button class="primary" type="submit">Save unit</button> <button type="button" id="ucancel" hidden>Cancel edit</button> <span class="status" id="ustatus"></span></div>
+    </form>
+  </div>
+
+  <h2 style="margin-top:20px">Our units</h2>
+  <div id="units"><p class="muted">Loading…</p></div>
+  <p class="muted small">Profit = what the items sold for − winning bid − fees − dump costs. Per hour = profit ÷ hours. Everything is also saved in the "Units" and "Sales" tabs of the shared Google Sheet, so you can fix things or pull numbers for taxes there.</p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+const num = v => { const x = parseFloat(v); return isFinite(x) ? x : 0; };
+const money = x => (x < 0 ? "−$" : "$") + Math.abs(Math.round(x)).toLocaleString();
+const today = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+let LOGOK = false, URL_ = "", LOG = LS.get("ll_log", {units: [], sales: []}), OPEN = new Set(), MSG = "";
+const team = () => URL_ && LS.get("ll_team", "") ? {key: LS.get("ll_team", ""), name: LS.get("ll_name", "")} : null;
+
+function teamBox() {
+  const t = team();
+  if (!URL_) { $("team").innerHTML = `<div class="warn">Shared saving isn't set up yet, so this log only lives in this browser.</div>`; return; }
+  if (!t) {
+    $("team").innerHTML = `<div class="warn">Enter your team code so the log is shared with your partner:
+      <input id="tcode" placeholder="Team code"> <select id="tname"><option value="">I am…</option><option>Chucky</option><option>Gimp</option></select> <button id="tjoin">Join</button></div>`;
+  } else $("team").innerHTML = `<p class="status">Logging as <b>${esc(t.name || "?")}</b> · shared with your partner ${MSG ? "· " + esc(MSG) : ""}</p>`;
+}
+
+async function load() {
+  const t = team(); if (!t) return render();
+  try {
+    const r = await fetch(URL_ + "?log=1&key=" + encodeURIComponent(t.key), {cache: "no-store"}).then(r => r.json());
+    if (r.ok && r.units) { LOGOK = true; LOG = {units: r.units, sales: r.sales || []}; LS.set("ll_log", LOG); MSG = ""; }
+    else if (r.ok) MSG = "The shared Sheet needs the updated script before the log can be shared (see setup note).";
+    else MSG = "That team code didn't work.";
+  } catch (e) { MSG = "Couldn't reach the shared Sheet; showing this device's copy."; }
+  teamBox(); render();
+}
+
+function send(body) {
+  LS.set("ll_log", LOG);
+  const t = team(); if (!t || !LOGOK) return Promise.resolve();  // old script versions would save junk rows
+  return fetch(URL_, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify({key: t.key, by: t.name, ...body})})
+    .then(r => r.json()).then(r => { if (!r.ok) throw 0; })
+    .catch(() => { MSG = "Saved on this device, but couldn't save to the shared Sheet."; teamBox(); });
+}
+
+function totals(u) {
+  const sales = LOG.sales.filter(s => s.unit === u.id);
+  const sold = sales.reduce((a, s) => a + num(s.price), 0);
+  const cost = num(u.paid) + num(u.fees) + num(u.dump);
+  return {sales, sold, cost, profit: sold - cost, hrs: num(u.hours)};
+}
+
+function render() {
+  const units = [...LOG.units].sort((a, b) => (b.bought || "").localeCompare(a.bought || ""));
+  let cost = 0, sold = 0, hrs = 0, nsales = 0;
+  for (const u of units) { const t = totals(u); cost += t.cost; sold += t.sold; hrs += t.hrs; nsales += t.sales.length; }
+  const p = sold - cost;
+  $("stats").innerHTML = `
+    <div><b>${units.length}</b><span>units bought</span></div>
+    <div><b>${money(cost)}</b><span>spent (bids, fees, dump)</span></div>
+    <div><b>${money(sold)}</b><span>sold (${nsales} item${nsales === 1 ? "" : "s"})</span></div>
+    <div><b class="${p >= 0 ? "pos" : "neg"}">${money(p)}</b><span>profit so far</span></div>
+    <div><b>${hrs ? money(p / hrs) : "–"}</b><span>per hour of work (${hrs} hrs)</span></div>`;
+  if (!units.length) { $("units").innerHTML = `<p class="muted">No units yet. Log the first one above when you win it.</p>`; return; }
+  $("units").innerHTML = units.map(u => {
+    const t = totals(u);
+    const rows = t.sales.sort((a, b) => (a.date || "").localeCompare(b.date || "")).map(s => `<tr><td>${esc(s.date)}</td><td>${esc(s.item)}</td><td>${esc(s.where)}</td><td class="r">${money(num(s.price))}</td><td class="r"><button class="link" data-delsale="${esc(s.id)}">remove</button></td></tr>`).join("");
+    return `<div class="unit ${OPEN.has(u.id) ? "open" : ""}" data-u="${esc(u.id)}">
+      <div class="uhead" data-toggle="${esc(u.id)}">
+        <div class="t"><b>${esc(u.facility || "Unit")}</b>${u.city ? " · " + esc(u.city) : ""}${u.size ? " · " + esc(u.size) : ""}
+          <div class="muted small">Won ${esc(u.bought)} for ${money(num(u.paid))}${u.by ? " · logged by " + esc(u.by) : ""} · ${t.sales.length} sold · tap for details</div></div>
+        <div class="nums">
+          <div><b>${money(t.cost)}</b><span>all-in cost</span></div>
+          <div><b>${money(t.sold)}</b><span>sold</span></div>
+          <div><b class="${t.profit >= 0 ? "pos" : "neg"}">${money(t.profit)}</b><span>profit</span></div>
+          <div><b>${t.hrs ? money(t.profit / t.hrs) : "–"}</b><span>per hour</span></div>
+        </div>
+      </div>
+      <div class="ubody">
+        <div class="muted small">Bid ${money(num(u.paid))} · fees ${money(num(u.fees))} · dump ${money(num(u.dump))} · ${t.hrs} hrs${u.link ? ` · <a href="${esc(u.link)}" target="_blank" rel="noopener">auction page</a>` : ""}</div>
+        ${u.notes ? `<p>${esc(u.notes)}</p>` : ""}
+        ${rows ? `<table><tr><th>Date</th><th>Item</th><th>Where</th><th class="r">Price</th><th></th></tr>${rows}</table>` : `<p class="muted">Nothing sold yet.</p>`}
+        <form class="form" data-sale="${esc(u.id)}" autocomplete="off">
+          <label>Item sold<input name="item" required placeholder="e.g. DeWalt drill set"></label>
+          <label>Sold for ($)<input name="price" type="number" min="0" step="0.01" required></label>
+          <label>Where<input name="where" list="wheres" placeholder="eBay, Marketplace…"></label>
+          <label>Date<input name="date" type="date" value="${today()}"></label>
+          <div><button class="primary" type="submit">Add sale</button></div>
+        </form>
+        <p style="margin-top:10px"><button class="link" data-edit="${esc(u.id)}">Edit unit</button> <button class="link" data-delunit="${esc(u.id)}">Delete unit</button></p>
+      </div></div>`;
+  }).join("") + `<datalist id="wheres"><option>eBay</option><option>Facebook Marketplace</option><option>OfferUp</option><option>Craigslist</option><option>Garage sale</option><option>Kept it</option><option>Scrap</option></datalist>`;
+}
+
+function resetForm() {
+  const f = $("uform"); f.reset(); f.id.value = ""; f.bought.value = today();
+  $("formtitle").textContent = "Log a unit we won"; $("ucancel").hidden = true;
+}
+
+$("uform").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target, row = Object.fromEntries(new FormData(f));
+  row.id = row.id || newId();
+  const t = team(); row.by = t ? t.name : "";
+  const i = LOG.units.findIndex(u => u.id === row.id);
+  if (i >= 0) LOG.units[i] = {...LOG.units[i], ...row}; else LOG.units.push(row);
+  OPEN.add(row.id);
+  $("ustatus").textContent = "Saved ✓"; setTimeout(() => $("ustatus").textContent = "", 2500);
+  send({action: "logsave", sheet: "Units", row});
+  resetForm(); render();
+});
+$("ucancel").addEventListener("click", resetForm);
+
+document.addEventListener("submit", e => {
+  const f = e.target.closest("[data-sale]"); if (!f) return;
+  e.preventDefault();
+  const row = {...Object.fromEntries(new FormData(f)), id: newId(), unit: f.dataset.sale};
+  LOG.sales.push(row);
+  send({action: "logsave", sheet: "Sales", row});
+  render();
+  const again = document.querySelector(`[data-sale="${CSS.escape(row.unit)}"] [name=item]`); if (again) again.focus();
+});
+
+document.addEventListener("click", e => {
+  const d = e.target.closest("[data-toggle]");
+  if (d && !e.target.closest("a,button")) { const id = d.dataset.toggle; OPEN.has(id) ? OPEN.delete(id) : OPEN.add(id); render(); return; }
+  const ed = e.target.closest("[data-edit]");
+  if (ed) {
+    const u = LOG.units.find(u => u.id === ed.dataset.edit), f = $("uform");
+    for (const k of ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes"]) f[k].value = u[k] || "";
+    $("formtitle").textContent = "Edit unit"; $("ucancel").hidden = false; f.scrollIntoView({behavior: "smooth"}); return;
+  }
+  const du = e.target.closest("[data-delunit]");
+  if (du) {
+    if (du.dataset.sure !== "1") { du.dataset.sure = "1"; du.textContent = "Tap again to delete this unit and its sales"; return; }
+    const id = du.dataset.delunit;
+    LOG.units = LOG.units.filter(u => u.id !== id); LOG.sales = LOG.sales.filter(s => s.unit !== id);
+    send({action: "logdel", sheet: "Units", id}); render(); return;
+  }
+  const ds = e.target.closest("[data-delsale]");
+  if (ds) { const id = ds.dataset.delsale; LOG.sales = LOG.sales.filter(s => s.id !== id); send({action: "logdel", sheet: "Sales", id}); render(); return; }
+  if (e.target.id === "tjoin") {
+    const code = $("tcode").value.trim(), name = $("tname").value;
+    if (!code || !name) return;
+    LS.set("ll_team", code); LS.set("ll_name", name); load();
+  }
+});
+
+resetForm();
+render();
+fetch("auctions.json", {cache: "no-store"}).then(r => r.json()).then(d => { URL_ = d.notes_url || ""; teamBox(); load(); })
+  .catch(() => { teamBox(); render(); });
+</script>
+</body>
+</html>

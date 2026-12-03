@@ -233,6 +233,7 @@ ul{margin:6px 0 10px;padding-left:20px}
   <a href="./"><img src="favicon.svg" alt=""></a>
   <div><h1>PRICING CHEAT SHEET</h1><div class="tagline">What units really sell for · updated {{UPDATED}}</div></div>
   <a class="back" href="./">← Auctions</a>
+  <a class="back" style="margin-left:0" href="log.html">📒 Buy log</a>
 </header></div>
 <main>
 {{BODY}}
