@@ -102,9 +102,9 @@ PAGE = r"""<!doctype html>
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
 .topbar{background:var(--brand);color:var(--brand-ink)}
-header{padding:12px 16px;max-width:1300px;margin:0 auto;display:flex;align-items:center;gap:12px}
+header{padding:12px 16px;max-width:1300px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 header img{width:44px;height:44px;border-radius:10px;flex:none}
-.cheat{margin-left:auto;color:var(--brand-ink);text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:7px;padding:6px 10px;font-size:14px;white-space:nowrap}
+.cheat{margin-left:auto;margin-right:0;color:var(--brand-ink);text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:7px;padding:6px 10px;font-size:14px;white-space:nowrap}
 .cheat:hover{border-color:var(--amber);color:var(--amber)}
 h1{font:700 24px/1.1 Georgia,"Times New Roman",serif;letter-spacing:.5px;margin:0}
 .tagline{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--amber)}
@@ -219,6 +219,7 @@ td.sz{white-space:nowrap}
   <img src="favicon.svg" alt="">
   <div><h1>LINE &amp; LOCKER</h1><div class="tagline">Storage Auction Finder</div></div>
   <a class="cheat" href="pricing.html" title="What units really sell for">$ Pricing cheat sheet</a>
+  <a class="cheat" style="margin-left:0" href="log.html" title="What we paid and what it made">📒 Buy log</a>
 </header></div>
 <main>
   <div class="sub" id="sub">Loading…</div>
