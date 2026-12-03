@@ -137,7 +137,7 @@ def build(sold: dict, radius: float, home_name: str, now: datetime) -> str:
 
     sec = []
     sec.append(("The quick rule", f'<p class="muted">Find the current bid on the left and how long is left across the top. '
-               f'The big number is the typical final price (half sold for more, half for less). "Usually" is the middle half of sales.</p>{"".join(grid)}'))
+               f'The big number is the typical final price (half sold for more, half for less). "Usually" is the middle half of sales.</p>{"".join(grid)}{_example(rows)}'))
     sec.append(('Gut check: does a $100 unit closing today go for $350–$400?', myth))
     if last_hr:
         sec.append(("Most of the action is in the last hour", last_hr))
@@ -167,6 +167,24 @@ def build(sold: dict, radius: float, home_name: str, now: datetime) -> str:
              'Prices are the winning bid only; buyer fees, tax and cleanup deposits are extra. This page rebuilds itself every hour as new auctions finish.</p>')
     body = stats + "".join(f'<section><h2>{t}</h2>{b}</section>' for t, b in sec) + notes
     return PAGE.replace("{{BODY}}", body).replace("{{UPDATED}}", now.astimezone(PT).strftime("%b %-d, %-I:%M %p"))
+
+
+def _example(rows: list[dict]) -> str:
+    """A worked example using the $50-$80 row, 3 hours left, with live numbers."""
+    xs = [r["final"] for r in rows if r.get("bid3") is not None and 50 <= r["bid3"] < 90]
+    if len(xs) < 12:
+        return ""
+    n, lo, med, hi = _q(xs)
+    shaky = ("That's plenty of sales, so this one is solid." if n >= 30 else
+             "That's under 30 sales, so treat it as a rough guide.")
+    return (f'<div class="example"><h3>How to read it: an example</h3>'
+            f'<p>A unit is at <b>$60</b> with <b>3 hours left</b>. Go to the <b>$50 – $80</b> row and the <b>3 hrs left</b> column.</p><ul>'
+            f'<li><b>{_money(med)}</b> (the big green number) is the typical final price. Half of these units sold for more, half for less.</li>'
+            f'<li><b>Usually {_money(lo)}–{_money(hi)}</b> is the middle half of sales. About 1 in 4 finished below {_money(lo)}, '
+            f'and about 1 in 4 went above {_money(hi)}.</li>'
+            f'<li><b>{n} units</b> is how many past sales this is based on. {shaky} Cells with fewer than about 30 units are shaky.</li></ul>'
+            f'<p class="take"><b>How to use it:</b> budget around {_money(med)}. Treat {_money(hi)} (the top of the range) as your walk-away price, '
+            f'unless the photos show something worth more.</p></div>')
 
 
 HOUR_ORDER = ("Morning (before noon)", "Midday (noon–3 PM)", "Afternoon (3–6 PM)", "7 PM", "8 PM", "9 PM or later")
@@ -226,6 +244,8 @@ tr:last-child td,tr:last-child th{border-bottom:0}
 .bar{display:inline-block;height:9px;border-radius:5px;background:var(--amber);vertical-align:middle;opacity:.8}
 .take{background:var(--take);border-left:4px solid var(--accent);padding:10px 12px;border-radius:6px}
 ul{margin:6px 0 10px;padding-left:20px}
+.example{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+h3{font:700 16px/1.2 Georgia,serif;margin:0 0 6px}
 </style>
 </head>
 <body>
