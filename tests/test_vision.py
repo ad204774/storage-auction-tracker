@@ -70,3 +70,12 @@ def test_prune_forgets_old_checks():
                        "new": {"verdict": "skip", "at": "2026-12-01T00:00"}}}
     vision.prune(state, NOW)
     assert list(state["scans"]) == ["new"]
+
+
+def test_resale_is_optional_and_sorted():
+    state = {"scans": {}}
+    assert vision.record({"a": {"verdict": "look", "resale": [400, 150.4]}, "b": {"verdict": "skip"},
+                          "c": {"verdict": "maybe", "resale": [-5, 10]}}, state, NOW) == ["c: resale can't be negative"]
+    assert state["scans"]["a"]["resale"] == [150, 400]
+    assert vision.for_site(state["scans"]["a"])["r"] == [150, 400]
+    assert "resale" not in state["scans"]["b"] and vision.for_site(state["scans"]["b"])["r"] is None

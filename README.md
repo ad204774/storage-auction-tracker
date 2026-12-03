@@ -42,6 +42,12 @@ sort. It checks for the `watch_for` list in `config.toml` and also flags valuabl
 that aren't on the list. It's a second set of eyes, not an appraisal: photos are often
 dark or show only the front of the unit, and a branded box can hold anything.
 
+**Price check:** the photo check also guesses what the visible items would resell for. Every
+hour the site compares that with the likely final price plus buyer's premium and tax
+(`[costs]` in `config.toml`) and shows a 💵 line with a max bid. When the likely final price
+is past the max bid, the badge turns into a gray **👀 PRICEY** and the unit drops out of the
+Worth a look filter.
+
 How it works: the first GitHub run each morning saves numbered photo sheets of listings
 not yet checked to the `photo-queue` branch (replaced daily). A scheduled Claude task on
 Andrew's Claude plan reads them around 7:40 AM Pacific, following

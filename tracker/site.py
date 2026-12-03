@@ -63,6 +63,7 @@ def build(out_dir: Path, auctions: list[Auction], new: list[Auction], cfg: dict,
         "errors": errors,
         "watched": watched or [],
         "est": multipliers(sold or {}),
+        "costs": {"premium": 0.15, "tax": 0.1035, "keep": 0.75, **cfg.get("costs", {})},
         "auctions": [_row(a, new_keys, scans) for a in auctions if a.lat is not None],
     }
     (out_dir / "auctions.json").write_text(json.dumps(data, separators=(",", ":")))
@@ -153,6 +154,10 @@ td.fac{max-width:240px}
 .badge.new{background:var(--new);color:#fff}
 .badge.tag{background:var(--tag);color:var(--tag-ink);font-weight:600}
 .badge.aib{background:var(--amber);color:#1f1a10}
+.badge.aib.over{background:none;color:var(--muted);border:1px solid var(--line)}
+.ai .pc{margin-top:3px;font-size:12.5px}
+.ai .pc b.ok{color:var(--accent)}
+.ai .pc b.no{color:#c0392b}
 .ai{margin:6px 0 2px;border-left:4px solid var(--amber);background:color-mix(in srgb,var(--amber) 12%,transparent);border-radius:0 6px 6px 0;padding:5px 9px;font-size:13px}
 .ai.maybe{border-left-color:color-mix(in srgb,var(--amber) 55%,var(--line));background:color-mix(in srgb,var(--amber) 6%,transparent)}
 .ai ul{margin:3px 0 0;padding-left:18px}
@@ -476,7 +481,7 @@ function render(force) {
     if (src && a.src !== src) continue;
     if (newonly && !a.new) continue;
     if (photo && !a.img) continue;
-    if (aionly && !(a.ai && a.ai.v !== "skip")) continue;
+    if (aionly && !(a.ai && a.ai.v !== "skip" && !(priceCheck(a, now) || {}).over)) continue;
     if (maxbid !== null && ((done ? a.sold : a.bid) ?? 0) > maxbid) continue;
     if (ends && !done && (!a.end || new Date(a.end) - now > ends * 36e5)) continue;
     if (ends && done && (!a.end || now - new Date(a.end) > ends * 36e5)) continue;
@@ -500,7 +505,7 @@ function render(force) {
   const val = a => sortKey === "end" ? (a.end ? Date.parse(a.end) : Infinity)
     : sortKey === "new" ? (a.new ? 1 : 0)
     : sortKey === "watch" ? (NOTES.get(a.id).star ? 1 : 0)
-    : sortKey === "ai" ? ({look: 2, maybe: 1}[a.ai && a.ai.v] || 0)
+    : sortKey === "ai" ? ({look: 2, maybe: 1}[a.ai && a.ai.v] || 0) - ((priceCheck(a, now) || {}).over ? 1.5 : 0)
     : sortKey === "bid" && a.done ? (a.sold ?? (sortDir > 0 ? Infinity : -Infinity))
     : sortKey === "fac" || sortKey === "txt" ? String(a[sortKey] || "").toLowerCase()
     : (a[sortKey] ?? (sortDir > 0 ? Infinity : -Infinity));
@@ -522,7 +527,7 @@ function render(force) {
   if (done) $("count").insertAdjacentHTML("beforeend", ' · <a href="pricing.html" style="color:var(--accent);font-weight:600">What will it sell for? Pricing cheat sheet →</a>');
   const html = list.slice(0, shown).map(a => {
     const soon = a.end && new Date(a.end) - now < 6 * 36e5;
-    const badges = (a.new ? '<span class="badge new">NEW</span>' : "") + (a.ai && a.ai.v === "look" ? '<span class="badge aib">👀 WORTH A LOOK</span>' : "") + a.tags.map(t => `<span class="badge tag">${esc(t)}</span>`).join("");
+    const badges = (a.new ? '<span class="badge new">NEW</span>' : "") + (a.ai && a.ai.v === "look" ? ((priceCheck(a, now) || {}).over ? '<span class="badge aib over" title="The photos show real items, but the expected price is above our max bid">👀 PRICEY</span>' : '<span class="badge aib">👀 WORTH A LOOK</span>') : "") + a.tags.map(t => `<span class="badge tag">${esc(t)}</span>`).join("");
     const photoCell = a.img
       ? `<img class="thumb" loading="lazy" src="${esc(a.img)}" data-big="${esc(a.big || a.img)}" data-i="${esc(a.id)}" alt="Unit photo">${(a.pics || []).length > 1 ? `<div class="pics">📷 ${a.pics.length}</div>` : ""}`
       : `<a class="nophoto" href="${esc(a.url)}" target="_blank" rel="noopener">See listing</a>`;
@@ -588,7 +593,31 @@ function aiBox(a) {
   const conf = c => c === "low" ? " (unsure)" : "";
   const finds = s.f.length ? "<ul>" + s.f.map(f => `<li>${esc(f[0])}${conf(f[3])}${ph(f[2])}${f[1] ? ` <span class="why">· ${esc(f[1])}</span>` : ""}</li>`).join("") + "</ul>" : "";
   const qual = s.q === "poor" ? "Photos are poor, so there may be more (or less) than it looks. " : s.q === "partial" ? "Photos only show part of the unit. " : "";
-  return `<div class="ai ${s.v === "look" ? "look" : "maybe"}" title="${tip}"><b>${s.v === "look" ? "👀 Worth a look:" : "🤔 Maybe:"}</b> ${esc(s.h)}${finds}${qual || s.c ? `<div class="c">${esc(qual + (s.c || ""))}</div>` : ""}</div>`;
+  const pc = priceCheck(a, new Date());
+  const money = x => "$" + Math.round(x).toLocaleString();
+  const pcLine = !s.r ? "" : `<div class="pc" title="Resale is the photo check's rough guess for what's visible, sold piece by piece. All-in = expected final price + ${Math.round(D.costs.premium * 100)}% buyer's premium + ${+(D.costs.tax * 100).toFixed(2)}% tax. Max bid leaves room for your time, hauling and junk.">💵 Resale ≈ ${money(s.r[0])}–${money(s.r[1])}`
+    + (pc ? ` · likely final ≈ ${money(pc.fin)} (${money(pc.allin)} with fees) · <b class="${pc.over ? "no" : "ok"}">max bid ≈ ${money(pc.max)}${pc.over ? " (price is past it)" : ""}</b>` : ` · max bid ≈ ${money(maxBid(s.r))}`) + "</div>";
+  return `<div class="ai ${s.v === "look" ? "look" : "maybe"}" title="${tip}"><b>${s.v === "look" ? "👀 Worth a look:" : "🤔 Maybe:"}</b> ${esc(s.h)}${finds}${pcLine}${qual || s.c ? `<div class="c">${esc(qual + (s.c || ""))}</div>` : ""}</div>`;
+}
+function fees() { const c = D.costs || {premium: 0.15, tax: 0.1035, keep: 0.75}; return (1 + c.premium) * (1 + c.tax); }
+function maxBid(r) {   // the hammer price where all-in cost = keep x the middle of the resale guess
+  return Math.floor(((r[0] + r[1]) / 2) * ((D.costs || {}).keep ?? 0.75) / fees() / 10) * 10;
+}
+function expectedFinal(a, now) {
+  if (!a.bid || !a.end) return a.bid || null;
+  const left = (new Date(a.end) - now) / 36e5;
+  if (left <= 0 || !(D.est || []).length) return a.bid;
+  const pts = [...new Set(D.est.map(e => e.h))].sort((x, y) => y - x);
+  const h = pts.find(p => p <= left) ?? pts[pts.length - 1];
+  const e = D.est.find(e => e.h === h && a.bid >= e.lo && (e.hi == null || a.bid < e.hi));
+  return e ? a.bid * e.med : a.bid;
+}
+function priceCheck(a, now) {   // null when there's no resale guess or no bid to compare
+  const r = a.ai && a.ai.r; if (!r || a.done) return null;
+  let fin = expectedFinal(a, now); if (fin == null) return null;
+  fin = Math.round(fin / 5) * 5;   // same rounding as "est. final"
+  const max = maxBid(r);
+  return {max, fin, allin: fin * fees(), over: fin > max};
 }
 function estimate(a, now) {
   if (!a.bid || !a.end || !(D.est || []).length) return "";
