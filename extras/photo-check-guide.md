@@ -69,7 +69,8 @@ Be honest and specific:
       {"item": "KitchenAid stand mixer box, looks unopened", "why": "tape intact", "photo": 3, "confidence": "medium"}
     ],
     "photo_quality": "partial",
-    "concerns": "Back half of the unit isn't visible."
+    "concerns": "Back half of the unit isn't visible.",
+    "resale": [150, 400]
   }
 }
 ```
@@ -83,3 +84,9 @@ Be honest and specific:
   `skip`). `photo` is the photo number; `confidence` is `high`, `medium` or `low`.
 - `photo_quality`: `good`, `partial` or `poor`.
 - `concerns`: short note on red flags or what the photos don't show; `""` if none.
+- `resale`: for `look` and `maybe`, your rough `[low, high]` in dollars for what everything
+  visible would bring used, sold piece by piece on Marketplace/eBay (not retail, not a
+  guess about unseen boxes). Leave it out for `skip`. Be realistic: a used Craftsman table
+  saw is $100-200, not its new price. Don't factor the current bid into the verdict; the
+  site compares your resale guess with the expected final price plus buyer's premium and
+  tax every hour, shows a max bid, and marks a unit "PRICEY" when the price passes it.

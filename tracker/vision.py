@@ -194,8 +194,15 @@ def validate(r: dict) -> dict:
     q = r.get("photo_quality", "good")
     if q not in QUALITY:
         raise ValueError(f"photo_quality must be one of {sorted(QUALITY)}")
-    return {"verdict": r["verdict"], "headline": str(r.get("headline", ""))[:140], "finds": finds[:5],
-            "photo_quality": q, "concerns": str(r.get("concerns", ""))[:240]}
+    out = {"verdict": r["verdict"], "headline": str(r.get("headline", ""))[:140], "finds": finds[:5],
+           "photo_quality": q, "concerns": str(r.get("concerns", ""))[:240]}
+    resale = r.get("resale")
+    if resale:  # [low, high] used resale in dollars for everything visible
+        lo, hi = sorted(int(round(float(x))) for x in resale)
+        if lo < 0:
+            raise ValueError("resale can't be negative")
+        out["resale"] = [lo, hi]
+    return out
 
 
 def record(findings: dict, state: dict, now: datetime | None = None, by: str = "daily photo check") -> list[str]:
@@ -223,6 +230,7 @@ def for_site(scan: dict | None) -> dict | None:
         "f": [[f.get("item", ""), f.get("why", ""), f.get("photo", 0), f.get("confidence", "")] for f in scan.get("finds", [])],
         "q": scan.get("photo_quality", ""),
         "c": scan.get("concerns", ""),
+        "r": scan.get("resale"),
     }
 
 

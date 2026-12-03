@@ -33,6 +33,13 @@ watch_for = [
   "store or business inventory (many identical items, pallets, retail packaging)",
 ]
 
+# Price check for photo-check flags. The site compares the photo check's resale guess
+# with the expected final price plus these costs, and suggests a max bid.
+[costs]
+premium = 0.15      # buyer's premium (varies by facility; 10-15% is common)
+tax = 0.1035        # sales tax (Seattle rate; most of King County is 10%+)
+keep = 0.75         # max bid leaves this share of resale as your all-in cost (the rest covers time, hauling, junk)
+
 [sources.storagetreasures]
 enabled = true
 state = "wa"
