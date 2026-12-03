@@ -14,6 +14,25 @@ keywords = [
   "jewelry", "bike", "motorcycle", "kayak", "fishing", "camping",
 ]
 
+# Photo check: once a day, Claude (a scheduled task on Andrew's Claude plan, no extra cost) looks at
+# each new listing's photos and flags anything worth a closer look. See extras/photo-check-guide.md.
+[vision]
+enabled = true
+radius_miles = 50           # only check listings this close to home
+per_day = 45                # most listings queued per day (ending soonest first)
+max_photos = 12             # photos per listing (most have about 8)
+# What we care about. It also flags anything else valuable it notices; add or remove freely.
+watch_for = [
+  "new or sealed items still in their boxes, especially electronics, appliances, small kitchen gear",
+  "power tools, tool chests, generators, compressors, shop equipment (Milwaukee, DeWalt, Snap-on, Makita...)",
+  "gaming consoles, computers, TVs, cameras, audio gear, musical instruments, amps",
+  "collectibles: sports and trading cards, coins, comics, toys, vinyl records, memorabilia",
+  "quality or vintage furniture (solid wood, mid-century), antiques, art, signs",
+  "outdoor gear: fishing, camping, bikes, kayaks, hunting gear, gun safes",
+  "jewelry, watches, designer bags, luxury brands",
+  "store or business inventory (many identical items, pallets, retail packaging)",
+]
+
 [sources.storagetreasures]
 enabled = true
 state = "wa"

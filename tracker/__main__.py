@@ -10,7 +10,7 @@ import tomllib
 import traceback
 from pathlib import Path
 
-from . import digest, site, sold as sold_mod
+from . import digest, site, sold as sold_mod, vision
 from .pipeline import Store, dedupe, filter_nearby, tag_keywords
 from .sources import bid13, storagetreasures, watch
 
@@ -108,6 +108,16 @@ def main(argv: list[str] | None = None) -> int:
     store = Store(ROOT / "data" / "seen.json")
     new_wide = store.update(wide)
     store.save()
+    # Photo check: once each morning, save photo sheets of new nearby listings for the daily
+    # Claude check (the workflow pushes queue/ to the photo-queue branch). Findings live in data/scans.json.
+    scans = vision.load()["scans"]
+    qstate, now_utc = vision.load_queue_state(), datetime.now(timezone.utc)
+    if cfg.get("vision", {}).get("enabled", True) and vision.should_build(qstate, now_utc, os.getenv("PHOTO_QUEUE") == "yes"):
+        try:
+            n = vision.build_queue(wide, {"scans": scans}, cfg, ROOT / "queue", USER_AGENT)
+            vision.QUEUE_STATE.write_text(json.dumps({"built": now_utc.astimezone(vision.PACIFIC).date().isoformat(), "listings": n}))
+        except Exception:
+            traceback.print_exc()
     (ROOT / "data" / "latest.json").write_text(json.dumps([a.to_dict() for a in wide], indent=1))
 
     # Badge as NEW anything first seen in the last 24 hours (but not the very first run's backfill).
@@ -118,7 +128,7 @@ def main(argv: list[str] | None = None) -> int:
             return False
         seen = datetime.fromisoformat(a.first_seen)
         return now - seen < timedelta(hours=24) and (not started or seen - datetime.fromisoformat(started) > timedelta(hours=1))
-    site.build(Path(args.out), wide, [a for a in wide if recent(a)], cfg, errors, watched=watched, sold=sold)
+    site.build(Path(args.out), wide, [a for a in wide if recent(a)], cfg, errors, watched=watched, sold=sold, scans=scans)
 
     # The email sticks to the default home + radius.
     nearby = [a for a in wide if a.distance_mi <= cfg["radius_miles"]]
