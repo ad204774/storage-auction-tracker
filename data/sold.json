@@ -55329,7 +55329,7 @@
   "bid3_at": "2026-11-25T16:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-25T16:46+00:00",
-  "checked": "2026-12-03T22:20+00:00",
+  "checked": "2026-12-03T22:45+00:00",
   "city": "Renton",
   "contents": "furniture, electronics, mattress, toys, mirror",
   "current_bid": 10.0,
@@ -55361,7 +55361,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/6995477",
   "zip_code": null
