@@ -10,7 +10,7 @@ import tomllib
 import traceback
 from pathlib import Path
 
-from . import digest, site, sold as sold_mod
+from . import digest, site, sold as sold_mod, vision
 from .pipeline import Store, dedupe, filter_nearby, tag_keywords
 from .sources import bid13, storagetreasures, watch
 
@@ -108,6 +108,8 @@ def main(argv: list[str] | None = None) -> int:
     store = Store(ROOT / "data" / "seen.json")
     new_wide = store.update(wide)
     store.save()
+    # Photo check: Claude looks at each new nearby listing's photos once (results cached in data/scans.json).
+    scans = vision.run(wide, cfg, ROOT / "data" / "scans.json", USER_AGENT)
     (ROOT / "data" / "latest.json").write_text(json.dumps([a.to_dict() for a in wide], indent=1))
 
     # Badge as NEW anything first seen in the last 24 hours (but not the very first run's backfill).
@@ -118,7 +120,7 @@ def main(argv: list[str] | None = None) -> int:
             return False
         seen = datetime.fromisoformat(a.first_seen)
         return now - seen < timedelta(hours=24) and (not started or seen - datetime.fromisoformat(started) > timedelta(hours=1))
-    site.build(Path(args.out), wide, [a for a in wide if recent(a)], cfg, errors, watched=watched, sold=sold)
+    site.build(Path(args.out), wide, [a for a in wide if recent(a)], cfg, errors, watched=watched, sold=sold, scans=scans)
 
     # The email sticks to the default home + radius.
     nearby = [a for a in wide if a.distance_mi <= cfg["radius_miles"]]

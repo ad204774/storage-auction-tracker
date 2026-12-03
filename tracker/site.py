@@ -14,9 +14,10 @@ from pathlib import Path
 from .geo import places, zip_latlon
 from .sold import multipliers
 from .models import Auction
+from .vision import for_site
 
 
-def _row(a: Auction, new_keys: set[str]) -> dict:
+def _row(a: Auction, new_keys: set[str], scans: dict | None = None) -> dict:
     """new_keys: auctions to badge as NEW (first seen in the last 24 hours)."""
     img = a.image_url
     large = img.replace("/thumb.jpg", "/large.jpg") if img else None
@@ -40,12 +41,13 @@ def _row(a: Auction, new_keys: set[str]) -> dict:
         "tags": a.tags,
         "new": a.key in new_keys,
         "seen": a.first_seen,
+        "ai": for_site((scans or {}).get(a.key)),
     }
 
 
 def build(out_dir: Path, auctions: list[Auction], new: list[Auction], cfg: dict,
           errors: list[str], now: datetime | None = None, watched: list[dict] | None = None,
-          sold: dict | None = None) -> None:
+          sold: dict | None = None, scans: dict | None = None) -> None:
     now = now or datetime.now(timezone.utc)
     out_dir.mkdir(parents=True, exist_ok=True)
     new_keys = {a.key for a in new}
@@ -60,7 +62,7 @@ def build(out_dir: Path, auctions: list[Auction], new: list[Auction], cfg: dict,
         "errors": errors,
         "watched": watched or [],
         "est": multipliers(sold or {}),
-        "auctions": [_row(a, new_keys) for a in auctions if a.lat is not None],
+        "auctions": [_row(a, new_keys, scans) for a in auctions if a.lat is not None],
     }
     (out_dir / "auctions.json").write_text(json.dumps(data, separators=(",", ":")))
     fields = {f.name for f in dataclasses.fields(Auction)}
@@ -68,7 +70,7 @@ def build(out_dir: Path, auctions: list[Auction], new: list[Auction], cfg: dict,
     for rec in (sold or {}).values():
         if rec.get("lat") is None or not (rec.get("final") is not None or rec.get("canceled")):
             continue
-        r = _row(Auction.from_dict({k: v for k, v in rec.items() if k in fields}), set())
+        r = _row(Auction.from_dict({k: v for k, v in rec.items() if k in fields}), set(), scans)
         r.update(b24=rec.get("bid24"), b8=rec.get("bid8"), b3=rec.get("bid3"), b1=rec.get("bid1"))
         r.update(sold=rec.get("final"), nbids=rec.get("nbids"), canceled=bool(rec.get("canceled")), done=True, new=False)
         sold_rows.append(r)
@@ -146,6 +148,15 @@ td.fac{max-width:240px}
 .badge{display:inline-block;border-radius:4px;padding:0 5px;font-size:11px;font-weight:700;margin-right:4px;vertical-align:1px}
 .badge.new{background:var(--new);color:#fff}
 .badge.tag{background:var(--tag);color:var(--tag-ink);font-weight:600}
+.badge.aib{background:var(--amber);color:#1f1a10}
+.ai{margin:6px 0 2px;border-left:4px solid var(--amber);background:color-mix(in srgb,var(--amber) 12%,transparent);border-radius:0 6px 6px 0;padding:5px 9px;font-size:13px}
+.ai.maybe{border-left-color:color-mix(in srgb,var(--amber) 55%,var(--line));background:color-mix(in srgb,var(--amber) 6%,transparent)}
+.ai ul{margin:3px 0 0;padding-left:18px}
+.ai li{margin:1px 0}
+.ai .why{color:var(--muted)}
+.ai .c{color:var(--muted);font-style:italic;margin-top:2px}
+.ai.skip{border:0;background:none;padding:0;margin:4px 0 0;font-size:12px;color:var(--muted)}
+.phl{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font-size:12px;cursor:pointer;white-space:nowrap}
 .star{background:none;border:0;padding:0 2px;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;vertical-align:-3px}
 .star.on{color:#FFC800;text-shadow:0 0 1px #8a6a00,0 0 6px rgba(255,200,0,.6)}
 .star:hover{color:#FFC800}
@@ -241,6 +252,7 @@ td.sz{white-space:nowrap}
       </label>
       <label class="chk"><input type="checkbox" id="newonly"> New (last 24 hrs)</label>
       <label class="chk"><input type="checkbox" id="photoonly"> Has photo</label>
+      <label class="chk" title="Listings where the photo check spotted something worth a closer look"><input type="checkbox" id="aionly"> 👀 Worth a look</label>
       <label class="chk"><input type="checkbox" id="watchonly"> <span style="color:#FFC800">★</span> Watching</label>
       <label class="chk"><input type="checkbox" id="showskip"> Show skipped</label>
       <button id="reset">Reset</button>
@@ -257,7 +269,7 @@ td.sz{white-space:nowrap}
       <select id="sortsel">
         <option value="end:1">Ending soonest</option><option value="dist:1">Closest</option>
         <option value="bid:1">Lowest bid</option><option value="bid:-1">Highest bid</option>
-        <option value="sqft:-1">Largest unit</option><option value="new:-1">Newest first</option><option value="watch:-1">Watching first</option>
+        <option value="sqft:-1">Largest unit</option><option value="new:-1">Newest first</option><option value="watch:-1">Watching first</option><option value="ai:-1">👀 Worth a look first</option>
       </select>
     </label>
   </div>
@@ -402,6 +414,7 @@ function readState() {
   $("src").value = p.get("src") || "";
   $("newonly").checked = p.get("new") === "1";
   $("photoonly").checked = p.get("ph") === "1";
+  $("aionly").checked = p.get("ai") === "1";
   $("watchonly").checked = p.get("w") === "1";
   $("mode").value = p.get("m") || "";
   if (p.get("m") === "done" && !p.get("sort")) { sortKey = "end"; sortDir = -1; }
@@ -422,6 +435,7 @@ function writeState() {
   set("e", $("ends").value); set("s", $("size").value); set("b", $("maxbid").value); set("src", $("src").value);
   if ($("newonly").checked) p.set("new", "1");
   if ($("photoonly").checked) p.set("ph", "1");
+  if ($("aionly").checked) p.set("ai", "1");
   if ($("watchonly").checked) p.set("w", "1");
   if ($("mode").value) p.set("m", $("mode").value);
   if ($("showskip").checked) p.set("sk", "1");
@@ -438,7 +452,7 @@ function render(force) {
   const groups = parseQuery($("search").value.trim());
   const r = +$("radius").value, ends = +$("ends").value, size = $("size").value;
   const maxbid = $("maxbid").value === "" ? null : +$("maxbid").value;
-  const src = $("src").value, newonly = $("newonly").checked, photo = $("photoonly").checked;
+  const src = $("src").value, newonly = $("newonly").checked, photo = $("photoonly").checked, aionly = $("aionly").checked;
 
   let list = [];
   const liveIds = new Set();
@@ -456,6 +470,7 @@ function render(force) {
     if (src && a.src !== src) continue;
     if (newonly && !a.new) continue;
     if (photo && !a.img) continue;
+    if (aionly && !(a.ai && a.ai.v !== "skip")) continue;
     if (maxbid !== null && ((done ? a.sold : a.bid) ?? 0) > maxbid) continue;
     if (ends && !done && (!a.end || new Date(a.end) - now > ends * 36e5)) continue;
     if (ends && done && (!a.end || now - new Date(a.end) > ends * 36e5)) continue;
@@ -479,6 +494,7 @@ function render(force) {
   const val = a => sortKey === "end" ? (a.end ? Date.parse(a.end) : Infinity)
     : sortKey === "new" ? (a.new ? 1 : 0)
     : sortKey === "watch" ? (NOTES.get(a.id).star ? 1 : 0)
+    : sortKey === "ai" ? ({look: 2, maybe: 1}[a.ai && a.ai.v] || 0)
     : sortKey === "bid" && a.done ? (a.sold ?? (sortDir > 0 ? Infinity : -Infinity))
     : sortKey === "fac" || sortKey === "txt" ? String(a[sortKey] || "").toLowerCase()
     : (a[sortKey] ?? (sortDir > 0 ? Infinity : -Infinity));
@@ -499,7 +515,7 @@ function render(force) {
     : `${list.length.toLocaleString()} auctions within ${r} mi of ${center.n}` + (nNew ? ` · ${nNew} new in the last 24 hrs` : "") + (nSkipped ? ` · ${nSkipped} skipped (hidden)` : "");
   const html = list.slice(0, shown).map(a => {
     const soon = a.end && new Date(a.end) - now < 6 * 36e5;
-    const badges = (a.new ? '<span class="badge new">NEW</span>' : "") + a.tags.map(t => `<span class="badge tag">${esc(t)}</span>`).join("");
+    const badges = (a.new ? '<span class="badge new">NEW</span>' : "") + (a.ai && a.ai.v === "look" ? '<span class="badge aib">👀 WORTH A LOOK</span>' : "") + a.tags.map(t => `<span class="badge tag">${esc(t)}</span>`).join("");
     const photoCell = a.img
       ? `<img class="thumb" loading="lazy" src="${esc(a.img)}" data-big="${esc(a.big || a.img)}" data-i="${esc(a.id)}" alt="Unit photo">${(a.pics || []).length > 1 ? `<div class="pics">📷 ${a.pics.length}</div>` : ""}`
       : `<a class="nophoto" href="${esc(a.url)}" target="_blank" rel="noopener">See listing</a>`;
@@ -519,7 +535,7 @@ function render(force) {
       <td class="num" data-l="Distance">${isFinite(a.dist) ? a.dist.toFixed(0) + " mi" : ""}</td>
       <td class="fac"><a href="${esc(a.url)}" target="_blank" rel="noopener" title="${esc(a.fac)}: open this auction">${esc(a.fac)}</a><div class="meta">${esc(a.city)} · ${SITE[a.src] || esc(a.src)}</div></td>
       <td class="sz" data-l="Size">${esc(a.size || "")}</td>
-      <td>${ended ? '<span class="badge" style="background:var(--muted);color:#fff">ENDED</span>' : ""}${badges}${highlight(a.txt || "", groups)}<div class="notecell">${note}${n.note ? "" : send}</div>${n.note ? `<div>${send.replace('class="send"', 'class="send" style="margin-left:0"')}</div>` : ""}</td>
+      <td>${ended ? '<span class="badge" style="background:var(--muted);color:#fff">ENDED</span>' : ""}${badges}${highlight(a.txt || "", groups)}${aiBox(a)}<div class="notecell">${note}${n.note ? "" : send}</div>${n.note ? `<div>${send.replace('class="send"', 'class="send" style="margin-left:0"')}</div>` : ""}</td>
       <td class="num" data-l="${a.done ? "Final" : "Bid"}">${a.done ? (a.canceled ? '<span class="meta">canceled</span>' : `<b>$${(a.sold ?? 0).toLocaleString()}</b><div class="meta">final${a.nbids != null ? " · " + a.nbids + " bids" : ""}</div>${jump(a)}`) : (a.bid != null ? "$" + a.bid.toLocaleString() + estimate(a, now) : "")}${skip}</td>
     </tr>`;
   }).join("");
@@ -555,6 +571,17 @@ function loadSold() {
     .then(d => { SOLD = d; render(true); })
     .catch(() => { SOLD = {auctions: []}; render(true); })
     .finally(() => { soldLoading = false; });
+}
+function aiBox(a) {
+  const s = a.ai; if (!s) return "";
+  const pics = (a.pics && a.pics.length) ? a.pics : (a.img ? [a.big || a.img] : []);
+  const ph = n => n >= 1 && n <= pics.length ? ` <button class="phl" data-ph="${esc(a.id)}" data-n="${n - 1}" title="Open this photo">photo ${n}</button>` : "";
+  const tip = "Photo check by AI: a second set of eyes, not an appraisal. Always look at the photos yourself.";
+  if (s.v === "skip") return `<div class="ai skip" title="${tip}">🤖 Photo check: nothing stood out${s.h ? " · " + esc(s.h) : ""}</div>`;
+  const conf = c => c === "low" ? " (unsure)" : "";
+  const finds = s.f.length ? "<ul>" + s.f.map(f => `<li>${esc(f[0])}${conf(f[3])}${ph(f[2])}${f[1] ? ` <span class="why">· ${esc(f[1])}</span>` : ""}</li>`).join("") + "</ul>" : "";
+  const qual = s.q === "poor" ? "Photos are poor, so there may be more (or less) than it looks. " : s.q === "partial" ? "Photos only show part of the unit. " : "";
+  return `<div class="ai ${s.v === "look" ? "look" : "maybe"}" title="${tip}"><b>${s.v === "look" ? "👀 Worth a look:" : "🤔 Maybe:"}</b> ${esc(s.h)}${finds}${qual || s.c ? `<div class="c">${esc(qual + (s.c || ""))}</div>` : ""}</div>`;
 }
 function estimate(a, now) {
   if (!a.bid || !a.end || !(D.est || []).length) return "";
@@ -626,7 +653,7 @@ function setup() {
     [...$("ends").options].slice(1).forEach(o => o.textContent = (d ? "Last " : "") + o.textContent.replace(/^Last /, ""));
     rerender();
   });
-  ["radius", "ends", "size", "src", "newonly", "photoonly", "watchonly", "showskip"].forEach(id => $(id).addEventListener("change", rerender));
+  ["radius", "ends", "size", "src", "newonly", "photoonly", "aionly", "watchonly", "showskip"].forEach(id => $(id).addEventListener("change", rerender));
   $("maxbid").addEventListener("input", () => { clearTimeout(t); t = setTimeout(rerender, 300); });
   $("center").addEventListener("change", () => {
     const v = $("center").value.trim().toLowerCase();
@@ -655,10 +682,13 @@ function setup() {
   // Photo viewer
   const lb = $("lb");
   $("rows").addEventListener("click", e => {
-    const img = e.target.closest("img.thumb"); if (!img) return;
-    const a = D.auctions.find(x => x.id === img.dataset.i);
-    lbPics = (a.pics && a.pics.length) ? a.pics : [img.dataset.big];
-    lbThumb = img.src; lbAt = 0; showPic();
+    const pl = e.target.closest("[data-ph]");
+    const img = pl ? null : e.target.closest("img.thumb"); if (!img && !pl) return;
+    const id = pl ? pl.dataset.ph : img.dataset.i;
+    const a = (render.byId && render.byId.get(id)) || D.auctions.find(x => x.id === id);
+    if (!a) return;
+    lbPics = (a.pics && a.pics.length) ? a.pics : [a.big || a.img];
+    lbThumb = a.img || ""; lbAt = pl ? +pl.dataset.n : 0; showPic();
     lb.querySelector(".cap").innerHTML = `<b>${esc(a.fac)}</b>, ${esc(a.city)} · ${esc(a.size || "")}<br>${esc(a.txt || "")}<br><a href="${esc(a.url)}" target="_blank" rel="noopener">Open the listing on ${SITE[a.src] || a.src} →</a>`;
     lb.classList.add("open");
   });

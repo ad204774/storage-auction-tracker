@@ -14,6 +14,27 @@ keywords = [
   "jewelry", "bike", "motorcycle", "kayak", "fishing", "camping",
 ]
 
+# Photo check: Claude looks at each new listing's photos once and flags anything worth a closer look.
+# Needs the ANTHROPIC_API_KEY secret in GitHub (Settings > Secrets and variables > Actions).
+[vision]
+enabled = true
+model = "claude-opus-5-5"   # best eye. Cheaper: "claude-sonnet-5-5" (about half) or "claude-haiku-5-5" (pennies, weaker)
+monthly_budget = 40         # dollars; new scans stop for the month once this is reached
+radius_miles = 50           # only check listings this close to home
+per_run = 60                # most listings sent per hourly run
+max_photos = 12             # photos per listing (most have about 8)
+# What we care about. It also flags anything else valuable it notices; add or remove freely.
+watch_for = [
+  "new or sealed items still in their boxes, especially electronics, appliances, small kitchen gear",
+  "power tools, tool chests, generators, compressors, shop equipment (Milwaukee, DeWalt, Snap-on, Makita...)",
+  "gaming consoles, computers, TVs, cameras, audio gear, musical instruments, amps",
+  "collectibles: sports and trading cards, coins, comics, toys, vinyl records, memorabilia",
+  "quality or vintage furniture (solid wood, mid-century), antiques, art, signs",
+  "outdoor gear: fishing, camping, bikes, kayaks, hunting gear, gun safes",
+  "jewelry, watches, designer bags, luxury brands",
+  "store or business inventory (many identical items, pallets, retail packaging)",
+]
+
 [sources.storagetreasures]
 enabled = true
 state = "wa"

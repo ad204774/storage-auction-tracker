@@ -42,6 +42,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: turns on the photo check
           DIGEST_SEND: ${{ github.event.schedule == '17 14 * * *' || inputs.email == 'yes' }}
         run: python -m tracker
 
