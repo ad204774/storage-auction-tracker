@@ -13,6 +13,7 @@ from pathlib import Path
 
 from .geo import places, zip_latlon
 from .sold import multipliers
+from . import pricing
 from .models import Auction
 from .vision import for_site
 
@@ -78,6 +79,7 @@ def build(out_dir: Path, auctions: list[Auction], new: list[Auction], cfg: dict,
                                                   separators=(",", ":")))
     (out_dir / "places.json").write_text(json.dumps(places("WA"), separators=(",", ":")))
     (out_dir / "index.html").write_text(PAGE)
+    (out_dir / "pricing.html").write_text(pricing.build(sold or {}, cfg["radius_miles"], cfg.get("home_name", cfg["home_zip"]), now))
     (out_dir / ".nojekyll").write_text("")
     for f in (Path(__file__).parent / "assets").iterdir():
         shutil.copy(f, out_dir / f.name)
@@ -102,6 +104,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,
 .topbar{background:var(--brand);color:var(--brand-ink)}
 header{padding:12px 16px;max-width:1300px;margin:0 auto;display:flex;align-items:center;gap:12px}
 header img{width:44px;height:44px;border-radius:10px;flex:none}
+.cheat{margin-left:auto;color:var(--brand-ink);text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:7px;padding:6px 10px;font-size:14px;white-space:nowrap}
+.cheat:hover{border-color:var(--amber);color:var(--amber)}
 h1{font:700 24px/1.1 Georgia,"Times New Roman",serif;letter-spacing:.5px;margin:0}
 .tagline{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--amber)}
 .sub{color:var(--muted);font-size:13px}
@@ -214,6 +218,7 @@ td.sz{white-space:nowrap}
 <div class="topbar"><header>
   <img src="favicon.svg" alt="">
   <div><h1>LINE &amp; LOCKER</h1><div class="tagline">Storage Auction Finder</div></div>
+  <a class="cheat" href="pricing.html" title="What units really sell for">$ Pricing cheat sheet</a>
 </header></div>
 <main>
   <div class="sub" id="sub">Loading…</div>
@@ -513,6 +518,7 @@ function render(force) {
   $("count").textContent = done ? `${list.length.toLocaleString()} completed auctions within ${r} mi of ${center.n} (last ${SOLD_DAYS} days)` + (list.length ? ` · median final price $${median(list.map(a => a.sold).filter(x => x != null)).toLocaleString()}` + multStats(list) : "")
     : watchonly ? `${list.length.toLocaleString()} watched auction${list.length === 1 ? "" : "s"} (any distance)`
     : `${list.length.toLocaleString()} auctions within ${r} mi of ${center.n}` + (nNew ? ` · ${nNew} new in the last 24 hrs` : "") + (nSkipped ? ` · ${nSkipped} skipped (hidden)` : "");
+  if (done) $("count").insertAdjacentHTML("beforeend", ' · <a href="pricing.html" style="color:var(--accent);font-weight:600">What will it sell for? Pricing cheat sheet →</a>');
   const html = list.slice(0, shown).map(a => {
     const soon = a.end && new Date(a.end) - now < 6 * 36e5;
     const badges = (a.new ? '<span class="badge new">NEW</span>' : "") + (a.ai && a.ai.v === "look" ? '<span class="badge aib">👀 WORTH A LOOK</span>' : "") + a.tags.map(t => `<span class="badge tag">${esc(t)}</span>`).join("");
