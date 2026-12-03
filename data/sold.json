@@ -646,6 +646,34 @@
   "url": "https://bid13.com/node/342215",
   "zip_code": "98373"
  },
+ "bid13:342598": {
+  "address": "120 Whitefish Dr, Cashmere, WA, 98815",
+  "checked": "2026-12-03T01:45+00:00",
+  "city": "Cashmere",
+  "contents": "Boxes, Bags, Tv, Clothing, Vacuum, Speakers, Tools, Misc, Suitcases, Shoes, Printer, Blankets, Auto, Pillows, Art, Laptop, Baseball bat, Mixer, Air fryer, Retractable cargo cover, DISHWARE COOKING, CLOTHES AND SHOES, ROTARY TELEPHONE",
+  "current_bid": null,
+  "distance_mi": 64.8,
+  "ended": true,
+  "ends_at": "2026-12-02T16:45:00-08:00",
+  "facility": "River's Edge RV & Self Storage",
+  "final": 562.0,
+  "first_seen": "2026-11-25T18:50+00:00",
+  "image_url": null,
+  "lat": 47.5173,
+  "lon": -120.5033,
+  "photos": [],
+  "source": "bid13",
+  "source_id": "342598",
+  "state": "WA",
+  "tags": [
+   "tools",
+   "tv"
+  ],
+  "tries": 1,
+  "unit_size": "Unit C44",
+  "url": "https://bid13.com/node/342598",
+  "zip_code": "98815"
+ },
  "storagetreasures:6836659": {
   "address": null,
   "bid1": 10.0,
