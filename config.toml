@@ -19,7 +19,8 @@ keywords = [
 [vision]
 enabled = true
 radius_miles = 50           # only check listings this close to home
-per_day = 45                # most listings queued per day (ending soonest first)
+per_day = 90                # most listings queued per day (ending soonest first; about 50 new nearby listings appear daily)
+min_hours_left = 3          # skip listings ending sooner than this when the morning queue is built
 max_photos = 12             # photos per listing (most have about 8)
 # What we care about. It also flags anything else valuable it notices; add or remove freely.
 watch_for = [

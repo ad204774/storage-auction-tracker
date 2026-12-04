@@ -34,6 +34,9 @@ contents (eBay, Facebook Marketplace, local pickup).
 5. Finish with a short summary: how many listings you checked, how many "look" and
    "maybe", and the best one or two finds (facility, city, what you saw).
 
+The queue can hold up to 90 listings. Keep going until `todo` says 0 left; saving every
+10 means a cut-off run loses little, and leftovers come back in tomorrow's queue.
+
 If `photo-queue` is missing, or `queue.json` was built before today, say so in the
 summary and stop. The morning GitHub run probably didn't happen.
 

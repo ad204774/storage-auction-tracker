@@ -79,3 +79,12 @@ def test_resale_is_optional_and_sorted():
     assert state["scans"]["a"]["resale"] == [150, 400]
     assert vision.for_site(state["scans"]["a"])["r"] == [150, 400]
     assert "resale" not in state["scans"]["b"] and vision.for_site(state["scans"]["b"])["r"] is None
+
+
+def test_requested_listings_ignore_filters(tmp_path):
+    items = [auction(1, dist=80, hours=1), auction(2), auction(3, photos=0)]
+    got = vision.requested(items, ["https://www.storagetreasures.com/auctions/wa/auburn/1", "storagetreasures:3", ""])
+    assert [a.source_id for a in got] == ["1"]          # far away and ending soon, but asked for; 3 has no photos
+    n = vision.build_queue(items, {"scans": {}}, CFG, tmp_path, "ua", now=NOW,
+                           download=lambda u, ua: Image.new("RGB", (800, 600)), only=["2"])
+    assert n == 1 and json.loads((tmp_path / "queue.json").read_text())["listings"][0]["key"] == "storagetreasures:2"

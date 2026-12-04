@@ -88,11 +88,17 @@ def candidates(auctions: list[Auction], state: dict, cfg: dict, now: datetime) -
             continue
         if not photos_of(a, 1):
             continue
-        if not a.ends_at or a.ends_at - now < timedelta(hours=6):
-            continue  # too late to matter
+        if not a.ends_at or a.ends_at - now < timedelta(hours=float(vc.get("min_hours_left", 3))):
+            continue  # too late to matter (the check runs about 1.5 hours after the morning build)
         out.append(a)
     out.sort(key=lambda a: a.ends_at)  # ending soonest first
-    return out[: int(vc.get("per_day", 45))]
+    return out[: int(vc.get("per_day", 90))]
+
+
+def requested(auctions: list[Auction], wanted: list[str]) -> list[Auction]:
+    """Listings matching ids ("7022230", "storagetreasures:7022230") or listing URLs."""
+    ids = {w.strip().rstrip("/").rsplit("/", 1)[-1].split(":")[-1] for w in wanted if w.strip()}
+    return [a for a in auctions if a.source_id in ids and photos_of(a, 1)]
 
 
 def should_build(qstate: dict, now: datetime, force: bool = False) -> bool:
@@ -146,13 +152,16 @@ def make_sheets(images: list, first_number: int = 1) -> list:
 
 
 def build_queue(auctions: list[Auction], state: dict, cfg: dict, out_dir: Path, user_agent: str,
-                now: datetime | None = None, download=_download) -> int:
-    """Write photo sheets + queue.json for listings not yet checked. Returns how many listings."""
+                now: datetime | None = None, download=_download, only: list[str] | None = None) -> int:
+    """Write photo sheets + queue.json for listings not yet checked. Returns how many listings.
+
+    only: listing ids or URLs to queue no matter what (an on-demand look at specific listings)."""
     now = now or datetime.now(timezone.utc)
     vc = cfg.get("vision", {})
     out_dir.mkdir(parents=True, exist_ok=True)
     items = []
-    for a in candidates(auctions, state, cfg, now):
+    picked = requested(auctions, only) if only else candidates(auctions, state, cfg, now)
+    for a in picked:
         urls = photos_of(a, int(vc.get("max_photos", 12)))
         images = []
         for u in urls:
