@@ -54599,7 +54599,7 @@
   "bid3_at": "2026-11-23T16:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-11-23T16:47+00:00",
-  "checked": "2026-12-04T19:47+00:00",
+  "checked": "2026-12-04T20:47+00:00",
   "city": "Shoreline",
   "contents": "clothing, shoes, fan, pots and pans, plastic drawers, tv box, suitcase",
   "current_bid": 10.0,
@@ -54622,7 +54622,7 @@
   "tags": [
    "tv"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/shoreline/6991853",
   "zip_code": null
