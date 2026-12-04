@@ -55,6 +55,10 @@ Andrew's Claude plan reads them around 7:40 AM Pacific, following
 `data/scans.json`. The site shows them after its next hourly update. To rebuild the queue
 by hand: **Actions → Daily auction digest → Run workflow**, photo queue = yes.
 
+To look at specific listings right away (say, one that wasn't in the morning queue), run the
+same workflow with **photo_ids** set to listing ids or links. Their photo sheets land on the
+`photo-request` branch a few minutes later.
+
 **Website for you and Chad:** if the repo is public, turn on GitHub Pages under
 **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `docs`**.
 The digest is then at `https://<your-username>.github.io/storage-auction-tracker/` and

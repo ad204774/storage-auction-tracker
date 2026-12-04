@@ -12,6 +12,9 @@ on:
       photo_queue:
         description: "Rebuild the photo queue for the daily photo check now? (yes/no)"
         default: "no"
+      photo_ids:
+        description: "Listing ids or links to save photo sheets for right away (photo-request branch)"
+        default: ""
 
 permissions:
   contents: write            # to commit data/ and docs/ back to the repo
@@ -46,6 +49,7 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           PHOTO_QUEUE: ${{ inputs.photo_queue }}
+          PHOTO_IDS: ${{ inputs.photo_ids }}
           DIGEST_SEND: ${{ github.event.schedule == '17 14 * * *' || inputs.email == 'yes' }}
         run: python -m tracker
 
@@ -61,6 +65,18 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A && git commit -qm "Photo queue $(date -u +%Y-%m-%d)"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" photo-queue
+
+      - name: Publish requested photos
+        if: hashFiles('request/queue.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd request
+          git init -q -b photo-request
+          git config user.name "auction-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Requested photos $(date -u +%Y-%m-%dT%H:%M)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" photo-request
 
       - name: Upload digest
         if: always()

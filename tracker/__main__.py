@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 from datetime import datetime, timedelta, timezone
 import json
+import re
 import os
 import sys
 import tomllib
@@ -116,6 +117,13 @@ def main(argv: list[str] | None = None) -> int:
         try:
             n = vision.build_queue(wide, {"scans": scans}, cfg, ROOT / "queue", USER_AGENT)
             vision.QUEUE_STATE.write_text(json.dumps({"built": now_utc.astimezone(vision.PACIFIC).date().isoformat(), "listings": n}))
+        except Exception:
+            traceback.print_exc()
+    # On request (Actions input photo_ids): photo sheets of specific listings, on the photo-request branch.
+    wanted = [w for w in re.split(r"[\s,]+", os.getenv("PHOTO_IDS", "")) if w]
+    if wanted:
+        try:
+            vision.build_queue(wide, {"scans": scans}, cfg, ROOT / "request", USER_AGENT, only=wanted)
         except Exception:
             traceback.print_exc()
     (ROOT / "data" / "latest.json").write_text(json.dumps([a.to_dict() for a in wide], indent=1))
