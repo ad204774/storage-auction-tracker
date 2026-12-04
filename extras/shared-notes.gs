@@ -1,5 +1,5 @@
 /**
- * Shared stars + notes for lineandlocker.com (Google Apps Script web app).
+ * Shared stars + notes for chimplockers.com (Google Apps Script web app).
  *
  * Setup (one time, about 5 minutes):
  *  1. Create a new Google Sheet (any name, e.g. "Line & Locker notes").
@@ -21,7 +21,7 @@ const ALERTS = {
   // "Chucky": "chucky@example.com",
   // "Gimp": "gimp@example.com",
 };
-const SITE = "https://lineandlocker.com";
+const SITE = "https://chimplockers.com";
 
 function sheet_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -100,7 +100,7 @@ function doPost(e) {
 }
 
 /**
- * Buy & resale log (lineandlocker.com/log.html): one row per unit bought ("Units" tab)
+ * Buy & resale log (chimplockers.com/log.html): one row per unit bought ("Units" tab)
  * and one row per item sold ("Sales" tab). You can also read or fix rows right in the Sheet.
  */
 const LOG_COLS = {
