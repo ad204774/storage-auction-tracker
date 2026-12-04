@@ -2,7 +2,7 @@
  * Shared stars + notes for chimplockers.com (Google Apps Script web app).
  *
  * Setup (one time, about 5 minutes):
- *  1. Create a new Google Sheet (any name, e.g. "Line & Locker notes").
+ *  1. Create a new Google Sheet (any name, e.g. "Chimp Lockers notes").
  *  2. Extensions -> Apps Script. Delete what's there, paste this whole file.
  *  3. Change TEAM_CODE below to a secret word you and Chad will both type on the site.
  *     Put your two email addresses in ALERTS.

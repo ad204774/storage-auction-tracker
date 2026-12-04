@@ -91,7 +91,7 @@ PAGE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Line &amp; Locker</title>
+<title>Chimp Lockers</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#1F3A2E">
@@ -222,7 +222,7 @@ td.sz{white-space:nowrap}
 <body>
 <div class="topbar"><header>
   <img src="favicon.svg" alt="">
-  <div><h1>LINE &amp; LOCKER</h1><div class="tagline">Storage Auction Finder</div></div>
+  <div><h1>CHIMP LOCKERS</h1><div class="tagline">Storage Auction Finder</div></div>
   <a class="cheat" href="pricing.html" title="What units really sell for">$ Pricing cheat sheet</a>
   <a class="cheat" style="margin-left:0" href="log.html" title="What we paid and what it made">📒 Buy log</a>
 </header></div>
