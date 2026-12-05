@@ -1181,7 +1181,7 @@
   "address": null,
   "unit_size": "7 x 10",
   "contents": "Automobile seat, bike mountain, bike bmx, art, tent, snowboard, folding chair, bike rack",
-  "current_bid": 30.0,
+  "current_bid": 40.0,
   "ends_at": "2026-12-05T20:05:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/9/6/6/5/3/7/thumb.jpg",
   "lat": 47.2126,
@@ -1388,6 +1388,40 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/7/7/3/9/7/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/7/7/3/9/8/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/7/7/3/9/9/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7035401",
+  "url": "https://www.storagetreasures.com/auctions/wa/kent/7035401",
+  "facility": "Private Seller - Bigsm...",
+  "city": "Kent",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "5 x 5",
+  "contents": "New stuff old stuff. Ez load will fit in car display shelf not included all electronics power up",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-07T17:14:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/2/9/thumb.jpg",
+  "lat": 47.3813,
+  "lon": -122.2117,
+  "distance_mi": 19.8,
+  "first_seen": "2026-12-05T04:45+00:00",
+  "tags": [
+   "electronics"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/2/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/8/1/3/8/giant.jpg"
   ]
  },
  {
@@ -1764,7 +1798,7 @@
   "address": null,
   "unit_size": "10 x 10",
   "contents": "Generator, washing machine, furniture, holiday decorations, totes, toolbox, ladder, deep freezer, Ga...",
-  "current_bid": 70.0,
+  "current_bid": 80.0,
   "ends_at": "2026-12-07T20:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/3/2/4/8/thumb.jpg",
   "lat": 47.1597,
@@ -12437,35 +12471,6 @@
  },
  {
   "source": "storagetreasures",
-  "source_id": "7033285",
-  "url": "https://www.storagetreasures.com/auctions/wa/kirkland/7033285",
-  "facility": "Public Storage 21601 -...",
-  "city": "Kirkland",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 15",
-  "contents": "Boxes / Bags / Totes",
-  "current_bid": 10.0,
-  "ends_at": "2026-12-20T03:25:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/1/8/thumb.jpg",
-  "lat": 47.693,
-  "lon": -122.1982,
-  "distance_mi": 16.8,
-  "first_seen": "2026-12-04T20:47+00:00",
-  "tags": [],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/1/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/1/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/4/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
   "source_id": "7033290",
   "url": "https://www.storagetreasures.com/auctions/wa/redmond/7033290",
   "facility": "Public Storage 08496 -...",
@@ -12491,6 +12496,35 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/5/5/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/5/6/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/5/7/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7033285",
+  "url": "https://www.storagetreasures.com/auctions/wa/kirkland/7033285",
+  "facility": "Public Storage 21601 -...",
+  "city": "Kirkland",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 15",
+  "contents": "Boxes / Bags / Totes",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-20T03:25:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/1/8/thumb.jpg",
+  "lat": 47.693,
+  "lon": -122.1982,
+  "distance_mi": 16.8,
+  "first_seen": "2026-12-04T20:47+00:00",
+  "tags": [],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/1/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/1/9/2/4/giant.jpg"
   ]
  },
  {
@@ -14569,6 +14603,39 @@
  },
  {
   "source": "storagetreasures",
+  "source_id": "7034140",
+  "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7034140",
+  "facility": "SecureSpace Self Stora...",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 10",
+  "contents": "Lots of totes, appliance dolly, jumper cables, Portland machine (green)",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-23T18:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/1/9/thumb.jpg",
+  "lat": 47.2126,
+  "lon": -122.4658,
+  "distance_mi": 36.5,
+  "first_seen": "2026-12-04T22:04+00:00",
+  "tags": [
+   "appliance"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/1/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/9/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
   "source_id": "7034193",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7034193",
   "facility": "SecureSpace Self Stora...",
@@ -14656,39 +14723,6 @@
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/2/6/7/5/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/2/6/7/6/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
-  "source_id": "7034140",
-  "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7034140",
-  "facility": "SecureSpace Self Stora...",
-  "city": "Tacoma",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Lots of totes, appliance dolly, jumper cables, Portland machine (green)",
-  "current_bid": 10.0,
-  "ends_at": "2026-12-23T18:00:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/1/9/thumb.jpg",
-  "lat": 47.2126,
-  "lon": -122.4658,
-  "distance_mi": 36.5,
-  "first_seen": "2026-12-04T22:04+00:00",
-  "tags": [
-   "appliance"
-  ],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/1/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/3/8/0/2/9/giant.jpg"
   ]
  },
  {
