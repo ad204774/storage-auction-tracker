@@ -62542,5 +62542,46 @@
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/federal%20way/7026475",
   "zip_code": null
+ },
+ "storagetreasures:7031415": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-05T15:45+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-04T16:45+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-05T06:44+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-05T06:44+00:00",
+  "checked": "2026-12-05T17:45+00:00",
+  "city": "Auburn",
+  "contents": "Furniture! Hot wheel track!",
+  "current_bid": 10.0,
+  "distance_mi": 24.4,
+  "ended": true,
+  "ends_at": "2026-12-05T16:52:00+00:00",
+  "facility": "Public Storage 08173 -...",
+  "final": 10.0,
+  "first_seen": "2026-12-04T02:46+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/8/5/5/8/thumb.jpg",
+  "lat": 47.3046,
+  "lon": -122.2379,
+  "nbids": 1,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/8/5/5/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/8/5/5/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/8/5/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/8/5/6/1/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7031415",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/auburn/7031415",
+  "zip_code": null
  }
 }
