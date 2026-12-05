@@ -3752,7 +3752,7 @@
   "address": null,
   "unit_size": "5 x 5",
   "contents": "Golf Bag w/Golf Clubs, Canopy Tent Frame, Suitcase, Basket, Tote, Boxes & Bags.",
-  "current_bid": 30.0,
+  "current_bid": 50.0,
   "ends_at": "2026-12-09T19:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/6/7/1/8/1/thumb.jpg",
   "lat": 47.7468,
@@ -10637,7 +10637,18 @@
   "distance_mi": 14.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/2/0/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10661,7 +10672,23 @@
    "tools",
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10684,7 +10711,17 @@
   "tags": [
    "tools"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/2/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/3/7/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10705,7 +10742,14 @@
   "distance_mi": 19.8,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10726,7 +10770,18 @@
   "distance_mi": 90.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10747,7 +10802,11 @@
   "distance_mi": 36.5,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10768,7 +10827,11 @@
   "distance_mi": 19.8,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -10789,7 +10852,14 @@
   "distance_mi": 90.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/5/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11429,7 +11499,17 @@
   "tags": [
    "tools"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11452,7 +11532,12 @@
   "tags": [
    "computer"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/3/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11475,7 +11560,21 @@
   "tags": [
    "tv"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/4/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11496,7 +11595,17 @@
   "distance_mi": 36.5,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/1/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/7/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11519,7 +11628,13 @@
   "tags": [
    "tools"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/8/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11540,7 +11655,16 @@
   "distance_mi": 90.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/5/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11563,7 +11687,23 @@
   "tags": [
    "tv"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/2/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/3/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/2/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11584,7 +11724,21 @@
   "distance_mi": 90.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/6/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/7/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11605,7 +11759,14 @@
   "distance_mi": 36.5,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/4/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11626,7 +11787,18 @@
   "distance_mi": 90.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/8/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11649,7 +11821,17 @@
   "tags": [
    "bike"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11670,7 +11852,14 @@
   "distance_mi": 90.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/9/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/4/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -11693,7 +11882,17 @@
   "tags": [
    "tv"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/0/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/1/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/5/1/3/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -15466,7 +15665,12 @@
   "distance_mi": 24.4,
   "first_seen": "2026-12-05T21:47+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/8/4/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/8/4/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/8/4/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/8/5/0/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -15491,7 +15695,12 @@
    "washer",
    "dryer"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/9/3/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/9/3/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/9/3/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/5/9/4/0/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -15514,7 +15723,35 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/6/0/2/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/6/0/2/6/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7037798",
+  "url": "https://www.storagetreasures.com/auctions/wa/mill%20creek/7037798",
+  "facility": "SmartStop - Mill Creek...",
+  "city": "Mill Creek",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "5 x 10",
+  "contents": "Mattress and headboard",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-22T18:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/6/1/6/3/thumb.jpg",
+  "lat": 47.8524,
+  "lon": -122.2014,
+  "distance_mi": 24.4,
+  "first_seen": "2026-12-05T21:59+00:00",
+  "tags": [],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/6/1/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/6/1/6/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/6/6/1/6/5/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
