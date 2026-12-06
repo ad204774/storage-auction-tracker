@@ -62801,6 +62801,48 @@
   "url": "https://www.storagetreasures.com/auctions/wa/federal%20way/7026475",
   "zip_code": null
  },
+ "storagetreasures:7031239": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-06T16:45+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-05T17:45+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-06T14:45+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-06T06:45+00:00",
+  "checked": "2026-12-06T18:45+00:00",
+  "city": "Seattle",
+  "contents": "Furniture, totes, display cases",
+  "current_bid": 10.0,
+  "distance_mi": 20.7,
+  "ended": true,
+  "ends_at": "2026-12-06T18:00:00+00:00",
+  "facility": "Public Storage 29271 -...",
+  "final": 0.0,
+  "first_seen": "2026-12-04T00:45+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/7/3/8/0/thumb.jpg",
+  "lat": 47.5991,
+  "lon": -122.3322,
+  "nbids": 0,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/7/3/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/7/3/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/7/3/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/7/3/8/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/7/3/8/4/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7031239",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 15",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/7031239",
+  "zip_code": null
+ },
  "storagetreasures:7031415": {
   "address": null,
   "bid1": 10.0,
