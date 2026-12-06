@@ -571,6 +571,34 @@
   "url": "https://bid13.com/node/341810",
   "zip_code": "98801"
  },
+ "bid13:341920": {
+  "address": "2376 Lindberg Loop, Richland, WA, 99354",
+  "checked": "2026-12-06T01:45+00:00",
+  "city": "Richland",
+  "contents": "Ladders, Small bike, Yard tools, Construction tools, Electric Pressure Washer, t.top bbq grill, misc shelves, exterior metal door, small window ac unit, children's games toys",
+  "current_bid": null,
+  "distance_mi": 149.0,
+  "ended": false,
+  "ends_at": "2026-12-05T17:00:00-08:00",
+  "facility": "Richland Secure Self Storage",
+  "first_seen": "2026-11-23T22:47+00:00",
+  "image_url": null,
+  "lat": 46.3257,
+  "lon": -119.3067,
+  "photos": [],
+  "source": "bid13",
+  "source_id": "341920",
+  "state": "WA",
+  "tags": [
+   "tools",
+   "washer",
+   "bike"
+  ],
+  "tries": 1,
+  "unit_size": "Unit 348",
+  "url": "https://bid13.com/node/341920",
+  "zip_code": "99354"
+ },
  "bid13:341956": {
   "address": "180 SW Terry Rd, Coupeville, WA, 98239",
   "checked": "2026-11-30T23:45+00:00",
