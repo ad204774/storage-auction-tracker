@@ -573,7 +573,7 @@
  },
  "bid13:341920": {
   "address": "2376 Lindberg Loop, Richland, WA, 99354",
-  "checked": "2026-12-06T02:45+00:00",
+  "checked": "2026-12-06T03:45+00:00",
   "city": "Richland",
   "contents": "Ladders, Small bike, Yard tools, Construction tools, Electric Pressure Washer, t.top bbq grill, misc shelves, exterior metal door, small window ac unit, children's games toys",
   "current_bid": null,
@@ -594,7 +594,7 @@
    "washer",
    "bike"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "Unit 348",
   "url": "https://bid13.com/node/341920",
   "zip_code": "99354"
