@@ -702,6 +702,34 @@
   "url": "https://bid13.com/node/342598",
   "zip_code": "98815"
  },
+ "bid13:343299": {
+  "address": "3007 Rucker Ave , Everett, WA, 98201",
+  "checked": "2026-12-07T21:45+00:00",
+  "city": "Everett",
+  "contents": "Boxes, Furniture, Bags, Clothes, Bikes, Tools, Shoes, Housewares, SportItems",
+  "current_bid": null,
+  "distance_mi": 32.4,
+  "ended": true,
+  "ends_at": "2026-12-07T13:00:00-08:00",
+  "facility": "Express Storage",
+  "final": 254.0,
+  "first_seen": "2026-11-27T23:31+00:00",
+  "image_url": null,
+  "lat": 47.9884,
+  "lon": -122.2006,
+  "photos": [],
+  "source": "bid13",
+  "source_id": "343299",
+  "state": "WA",
+  "tags": [
+   "tools",
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "Unit 244",
+  "url": "https://bid13.com/node/343299",
+  "zip_code": "98201"
+ },
  "bid13:343510": {
   "address": "132 Estep Rd, Chehalis, WA, 98532",
   "checked": "2026-12-05T20:45+00:00",
@@ -63318,6 +63346,48 @@
   "tries": 1,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/burien/7025592",
+  "zip_code": null
+ },
+ "storagetreasures:7026460": {
+  "address": null,
+  "bid1": 360.0,
+  "bid1_at": "2026-12-07T19:46+00:00",
+  "bid24": 260.0,
+  "bid24_at": "2026-12-06T20:45+00:00",
+  "bid3": 320.0,
+  "bid3_at": "2026-12-07T17:46+00:00",
+  "bid8": 280.0,
+  "bid8_at": "2026-12-07T06:45+00:00",
+  "checked": "2026-12-07T21:45+00:00",
+  "city": "Kelso",
+  "contents": "Boxes, Furniture, Miscellaneous",
+  "current_bid": 360.0,
+  "distance_mi": 108.8,
+  "ended": true,
+  "ends_at": "2026-12-07T21:00:00+00:00",
+  "facility": "Kelso Self Storage",
+  "final": 360.0,
+  "first_seen": "2026-12-02T23:45+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/2/6/4/8/thumb.jpg",
+  "lat": 46.1485,
+  "lon": -122.887,
+  "nbids": 30,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/2/6/4/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/2/6/4/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/2/6/5/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/2/6/5/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/2/6/5/2/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7026460",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/kelso/7026460",
   "zip_code": null
  },
  "storagetreasures:7026475": {
