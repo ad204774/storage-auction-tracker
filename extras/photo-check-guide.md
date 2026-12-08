@@ -54,6 +54,9 @@ Be honest and specific:
   model names, box labels.
 - Most units are household goods, bags and boxes with nothing special visible.
   "skip" is the right answer for those and saves them time. Don't inflate.
+- TVs and computers are cheap to resell. List them in `finds` if you see them, but they
+  don't make a unit `look` on their own. A unit whose only notable items are TVs or
+  computers is `skip` or at most `maybe` (unless it's clearly a large lot or high-end gear).
 - A box with an electronics brand on it is a lead, not proof: people reuse boxes.
   Say so when it applies.
 - Photos are often dark, blurry, or only show the front of the unit. Say what you
