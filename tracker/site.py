@@ -755,16 +755,27 @@ function setup() {
         sd.textContent = "Sending…";
         fetch(D.notes_url, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"},
           body: JSON.stringify({key: t.key, action: "send", id: a.id, by: t.name, star: !!n.star, note: n.note || "", snap: {...(n.snap || {}), fac: a.fac, city: a.city, size: a.size, bid: a.bid, txt: a.txt, url: a.url, end: a.end}})})
-          .then(r => r.json()).then(r => { if (!r.ok) throw 0; sd.textContent = "✓ Sent to " + mate; toast(`Emailed ${a.fac} to ${mate}.`, null); })
-          .catch(() => { sd.textContent = "📤 Send to " + mate; toast("Couldn't send. Try again in a minute.", null); });
+          .then(r => r.json()).then(r => {
+            if (!r.ok) throw 0;
+            sd.textContent = "📤 Send to " + mate;
+            // Only say "emailed" when the script says it emailed. An older script, or one with no
+            // email address for the partner, answers without sent: true, so copy it instead.
+            if (r.sent === true) { sd.textContent = "✓ Sent to " + mate; toast(`Emailed ${a.fac} to ${mate}.`, null); }
+            else share(r.sent === false ? `No email went out: the shared notes script doesn't have ${mate}'s email address yet. `
+                                         : "No email went out: the shared notes script needs updating. ");
+          })
+          .catch(() => { sd.textContent = "📤 Send to " + mate; share("Couldn't reach the email service. "); });
         return;
       }
-      const phone = matchMedia("(pointer: coarse)").matches;
-      if (phone && navigator.share) navigator.share({title: "Storage auction: " + a.fac, text, url: a.url}).catch(() => {});
-      else navigator.clipboard.writeText(text + "\n\n" + a.url)
-        .then(() => toast("Copied! Paste it into a text, email or chat.", null))
-        .catch(() => { location.href = "mailto:?subject=" + encodeURIComponent("Storage auction: " + a.fac) + "&body=" + encodeURIComponent(text + "\n\n" + a.url); });
+      share(D.notes_url ? "Tip: join the team at the top of the page and Send will email your partner. " : "");
       return;
+      function share(why) {
+        const phone = matchMedia("(pointer: coarse)").matches;
+        if (phone && navigator.share) { if (why) toast(why, null); navigator.share({title: "Storage auction: " + a.fac, text, url: a.url}).catch(() => {}); }
+        else navigator.clipboard.writeText(text + "\n\n" + a.url)
+          .then(() => toast(why + "Copied it instead: paste into a text, email or chat.", null))
+          .catch(() => { location.href = "mailto:?subject=" + encodeURIComponent("Storage auction: " + a.fac) + "&body=" + encodeURIComponent(text + "\n\n" + a.url); });
+      }
     }
     const sv = e.target.closest("[data-save]");
     if (sv) { const a = render.byId.get(sv.dataset.save); NOTES.save(a, {note: sv.closest(".noteedit").querySelector("textarea").value.trim()}); render(true); return; }
