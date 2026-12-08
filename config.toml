@@ -26,7 +26,7 @@ max_photos = 12             # photos per listing (most have about 8)
 watch_for = [
   "new or sealed items still in their boxes, especially electronics, appliances, small kitchen gear",
   "power tools, tool chests, generators, compressors, shop equipment (Milwaukee, DeWalt, Snap-on, Makita...)",
-  "gaming consoles, computers, TVs, cameras, audio gear, musical instruments, amps",
+  "gaming consoles, cameras, audio gear, musical instruments, amps (TVs and computers are low value: mention them, but a unit with only TVs/computers is not worth flagging)",
   "collectibles: sports and trading cards, coins, comics, toys, vinyl records, memorabilia",
   "quality or vintage furniture (solid wood, mid-century), antiques, art, signs",
   "outdoor gear: fishing, camping, bikes, kayaks, hunting gear, gun safes",
