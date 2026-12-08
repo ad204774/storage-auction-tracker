@@ -67,7 +67,9 @@ function doPost(e) {
     if (to) MailApp.sendEmail({
       to: to,
       subject: `${b.by} sent you an auction: ${s.fac || "storage auction"}`,
-      body: `${b.by} thinks you should look at this one${b.note ? ":\n\n" + b.note : "."}\n\n${s.fac || ""}, ${s.city || ""} · ${s.size || ""} · bid $${s.bid == null ? "?" : s.bid}\n${s.txt || ""}\n\n${s.url || ""}\n\nAll watched auctions: ${SITE}/#w=1`,
+      body: `${b.by} thinks you should look at this one${b.note ? ":\n\n" + b.note : "."}\n\n${s.fac || ""}, ${s.city || ""} · ${s.size || ""} · bid $${s.bid == null ? "?" : s.bid}` +
+        (s.end ? `\nEnds ${Utilities.formatDate(new Date(s.end), "America/Los_Angeles", "EEE MMM d, h:mm a")}` : "") +
+        `\n${s.txt || ""}\n\nListing: ${s.url || ""}\n\nAll watched auctions: ${SITE}/#w=1`,
     });
     return out_({ok: true, sent: !!to});
   }
