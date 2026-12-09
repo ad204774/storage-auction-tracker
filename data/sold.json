@@ -67461,6 +67461,44 @@
   "url": "https://www.storagetreasures.com/auctions/wa/bothell/7029858",
   "zip_code": null
  },
+ "storagetreasures:7030024": {
+  "address": null,
+  "bid1": 90.0,
+  "bid1_at": "2026-12-09T03:45+00:00",
+  "bid24": 30.0,
+  "bid24_at": "2026-12-08T04:45+00:00",
+  "bid3": 90.0,
+  "bid3_at": "2026-12-09T01:45+00:00",
+  "bid8": 80.0,
+  "bid8_at": "2026-12-08T20:54+00:00",
+  "checked": "2026-12-09T05:44+00:00",
+  "city": "Shelton",
+  "contents": "bikes, tricycle, furniture, large trash cans, cookware, large keyboard, single burner propane stove,...",
+  "current_bid": 90.0,
+  "distance_mi": 61.7,
+  "ended": true,
+  "ends_at": "2026-12-09T05:00:00+00:00",
+  "facility": "A Better Solution Stor...",
+  "final": 90.0,
+  "first_seen": "2026-12-03T21:30+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/0/8/7/1/0/thumb.jpg",
+  "lat": 47.2151,
+  "lon": -123.1007,
+  "nbids": 9,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/0/8/7/1/0/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7030024",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/shelton/7030024",
+  "zip_code": null
+ },
  "storagetreasures:7030997": {
   "address": null,
   "bid1": 410.0,
