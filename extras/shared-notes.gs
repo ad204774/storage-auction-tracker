@@ -110,7 +110,8 @@ function doPost(e) {
 const LOG_COLS = {
   Units: ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes", "by", "at",
           "miles", "trips", "start", "end"],
-  Sales: ["id", "unit", "date", "item", "price", "where", "by", "at"],
+  Sales: ["id", "unit", "date", "item", "price", "where", "by", "at",
+          "status", "ask", "listed", "link", "notes"],  // price = sold for after fees; date = date sold
 };
 
 function logSheet_(name) {
