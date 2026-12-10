@@ -1,5 +1,77 @@
 {
  "scans": {
+  "storagetreasures:6890314": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "No photos of contents at all.",
+   "finds": [],
+   "headline": "Only a Clutter logo, no unit photos",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890316": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "No photos of contents at all.",
+   "finds": [],
+   "headline": "Only a Clutter logo, no unit photos",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890317": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Ordinary used furniture; hand truck (photo 5) is the most sellable piece.",
+   "finds": [],
+   "headline": "Leather futon, loveseat, oak cabinets, hand truck, mattress",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890318": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "No photos of contents at all.",
+   "finds": [],
+   "headline": "Only a Clutter logo, no unit photos",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890323": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "No photos of contents at all.",
+   "finds": [],
+   "headline": "Only a Clutter logo, no unit photos",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890324": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Single blanket-wrapped pallet, nothing visible.",
+   "finds": [],
+   "headline": "One wrapped pallet in a warehouse, contents hidden",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890327": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Most items shrink-wrapped so contents unknown.",
+   "finds": [],
+   "headline": "Wrapped furniture, mattress, black shelving, plastic bag of bedding",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:6890328": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "No photos of contents at all.",
+   "finds": [],
+   "headline": "Only a Clutter logo, no unit photos",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
   "storagetreasures:6960528": {
    "at": "2026-12-08T15:47+00:00",
    "by": "daily photo check",
@@ -11045,6 +11117,62 @@
    ],
    "verdict": "look"
   },
+  "storagetreasures:7047158": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit of odds and ends; Kicker box may be empty.",
+   "finds": [],
+   "headline": "Kicker speaker box, extension cord, tent poles, totes of supplies",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7047260": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Looks like newer furniture still wrapped; TV low priority. Modest.",
+   "finds": [],
+   "headline": "Wrapped upholstered bed, TV, wicker cabinet, boxed furniture",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7047287": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Back half piled with bags and shelving; bike condition and battery unknown.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Gazelle electric bike (white, mid-drive)",
+     "photo": 1,
+     "why": "used Gazelle e-bikes sell $1,000-2,000"
+    },
+    {
+     "confidence": "medium",
+     "item": "Yellow/black DeWalt-style portable generator or pressure washer on wheels",
+     "photo": 1,
+     "why": "$150-350"
+    },
+    {
+     "confidence": "medium",
+     "item": "Orange road/gravel bike hanging up top",
+     "photo": 4,
+     "why": "$150-400 depending on brand"
+    },
+    {
+     "confidence": "medium",
+     "item": "Battery charger, tool bag, Dyson-style vacuum parts, motorcycle helmet",
+     "photo": 6,
+     "why": "small extras"
+    }
+   ],
+   "headline": "Gazelle e-bike, orange road bike, DeWalt generator, pressure washer, battery charger",
+   "photo_quality": "partial",
+   "resale": [
+    1100,
+    2500
+   ],
+   "verdict": "look"
+  },
   "storagetreasures:7048070": {
    "at": "2026-12-09T15:46+00:00",
    "by": "daily photo check",
@@ -11674,6 +11802,1759 @@
     900
    ],
    "verdict": "look"
+  },
+  "storagetreasures:7050934": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Loose clothes and toys on the floor.",
+   "finds": [],
+   "headline": "Kids' toys, ride-on truck, clothes piles, cooler, mop bucket",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7050936": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit; rest is totes, boxes, bed frame, mattress.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Two fishing rods with spinning reels",
+     "photo": 1,
+     "why": "$30-80 each depending on brand"
+    },
+    {
+     "confidence": "high",
+     "item": "Military camo ALICE rucksack",
+     "photo": 5,
+     "why": "$30-60"
+    },
+    {
+     "confidence": "low",
+     "item": "Hard case on the floor (gun or tool case?)",
+     "photo": 1,
+     "why": "contents unknown"
+    },
+    {
+     "confidence": "high",
+     "item": "Old CRT TV",
+     "photo": 5,
+     "why": "no value"
+    }
+   ],
+   "headline": "Two fishing rods with spinning reels, military ALICE pack, totes, mattress",
+   "photo_quality": "good",
+   "resale": [
+    80,
+    250
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7050938": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Very dark photos; mattresses and Christmas bags fill much of it. Shoe boxes may be empty.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Two black/red Nike shoe boxes (Air Jordan 1 style)",
+     "photo": 2,
+     "why": "Jordans can bring $80-250 a pair if inside"
+    },
+    {
+     "confidence": "low",
+     "item": "Rudis wrestling shoe box",
+     "photo": 2,
+     "why": "$40-80 if shoes inside"
+    },
+    {
+     "confidence": "medium",
+     "item": "Gemstone desk globe",
+     "photo": 10,
+     "why": "$40-100"
+    },
+    {
+     "confidence": "high",
+     "item": "Cherry jewelry armoire, pine dresser",
+     "photo": 10,
+     "why": "$60-150"
+    }
+   ],
+   "headline": "Two Nike sneaker boxes (Jordan-style), Rudis shoe box, gemstone globe, jewelry armoire",
+   "photo_quality": "poor",
+   "resale": [
+    150,
+    500
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7050939": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Only notable item is a computer (low priority); rest is kids' and household goods.",
+   "finds": [],
+   "headline": "Boxed HP all-in-one PC, kids' bikes, printer, mirrored dresser, luggage",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7050941": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed solid to the ceiling with produce boxes and bags; only the face is visible.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Boxed collectible train/village pieces (picture boxes, several)",
+     "photo": 1,
+     "why": "collector items, $20-60 each if complete"
+    },
+    {
+     "confidence": "low",
+     "item": "Old cash register or adding machine",
+     "photo": 9,
+     "why": "vintage ones sell $50-150"
+    },
+    {
+     "confidence": "low",
+     "item": "Yellow hard-shell case (Pelican-style) and rolling luggage",
+     "photo": 2,
+     "why": "$20-60"
+    },
+    {
+     "confidence": "medium",
+     "item": "Wicker baskets, framed art, lamps",
+     "photo": 5,
+     "why": "small"
+    }
+   ],
+   "headline": "Hoarder-packed 10x25: boxed collectible train figurines, old cash register, yellow hard case",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    450
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7050942": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Portable AC is $60-100; rest is bags.",
+   "finds": [],
+   "headline": "Portable air conditioner, Beautyrest mattress, cooler, clothes bags",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7050946": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Photos taken from under the door, blurry and dark. Could be cheap goods; can't read labels.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Dozens of matching sealed cartons, made-in-China labels",
+     "photo": 4,
+     "why": "looks like someone's resale stock; product unreadable"
+    },
+    {
+     "confidence": "medium",
+     "item": "White desk with gold metal legs",
+     "photo": 4,
+     "why": "$40-80"
+    }
+   ],
+   "headline": "Wall of identical sealed shipping cartons (unknown product) and a white/gold desk",
+   "photo_quality": "poor",
+   "resale": [
+    100,
+    800
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7050948": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Lots of black bags and loose clothes; back half is soft goods.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Peloton Bike with touchscreen",
+     "photo": 7,
+     "why": "used Peloton bikes sell $300-600 locally"
+    },
+    {
+     "confidence": "medium",
+     "item": "Couch cushions (sectional likely behind), Keurig, box fan, luggage",
+     "photo": 1,
+     "why": "small extras"
+    },
+    {
+     "confidence": "medium",
+     "item": "Crockpot, coolers, small appliances",
+     "photo": 8,
+     "why": "small"
+    }
+   ],
+   "headline": "Peloton bike (screen and flywheel visible), plus household goods",
+   "photo_quality": "good",
+   "resale": [
+    400,
+    900
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7050951": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark, shot under a half-open door.",
+   "finds": [],
+   "headline": "Dog crate, white appliance (dryer?), Rubbermaid tote, step stool, bed frame",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:7050952": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Lots of bins of small parts and clothes bags.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Franklin 17-ft multi-position ladder",
+     "photo": 2,
+     "why": "$80-150"
+    },
+    {
+     "confidence": "medium",
+     "item": "Rolling black job box and 3-4 hard toolboxes",
+     "photo": 9,
+     "why": "contents unknown, could hold tools"
+    },
+    {
+     "confidence": "low",
+     "item": "Large gray/orange duffel (maybe inflatable boat or tent)",
+     "photo": 1,
+     "why": "can't confirm"
+    },
+    {
+     "confidence": "medium",
+     "item": "Hand truck, extension cords",
+     "photo": 1,
+     "why": "small"
+    }
+   ],
+   "headline": "Franklin 17-ft multi-task ladder, rolling job box, several toolboxes",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    500
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7050954": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy and partly trash; likely a closed food business. Photo 8 is blurry.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Avantco stainless commercial undercounter refrigerator",
+     "photo": 9,
+     "why": "used units sell $250-600"
+    },
+    {
+     "confidence": "high",
+     "item": "Sealed cases of Scott paper towels and Boardwalk nitrile gloves",
+     "photo": 1,
+     "why": "bulk supply, $15-40 per case"
+    },
+    {
+     "confidence": "medium",
+     "item": "Second stainless fridge/cabinet by the door, wire racks, stainless pans",
+     "photo": 6,
+     "why": "restaurant gear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Cases of drinks, wine bottles, condiments",
+     "photo": 2,
+     "why": "low value; food may be expired"
+    }
+   ],
+   "headline": "Restaurant/caf\u00e9 supplies: Avantco commercial fridge, sealed paper and glove cases",
+   "photo_quality": "good",
+   "resale": [
+    400,
+    1100
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7050955": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed household boxes; window AC and dehumidifier are $40-80 each.",
+   "finds": [],
+   "headline": "Window AC, dehumidifier, ring light, luggage, many boxes of papers",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7050956": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Hennessy box is very likely reused for storage; Cyber-shot box may hold an old point-and-shoot (low value). Photo 1 blurry.",
+   "finds": [],
+   "headline": "Camp chairs, luggage, clothes bags, Hennessy and Cyber-shot boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7050958": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly fixtures from a closed shop; heavy to move. Everything is visible, nothing hidden.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Three portable air conditioners",
+     "photo": 3,
+     "why": "$60-120 each"
+    },
+    {
+     "confidence": "high",
+     "item": "Lighted glass display counters with cabinets (2+)",
+     "photo": 2,
+     "why": "$100-250 each but bulky and slow to sell"
+    },
+    {
+     "confidence": "high",
+     "item": "Chrome rolling garment racks (3-4) and slatwall panels",
+     "photo": 5,
+     "why": "$30-60 per rack"
+    },
+    {
+     "confidence": "high",
+     "item": "Two salon hooded hair dryers",
+     "photo": 1,
+     "why": "$40-100 each"
+    }
+   ],
+   "headline": "Retail/salon fixtures: glass display counters, chrome garment racks, 3 portable ACs",
+   "photo_quality": "good",
+   "resale": [
+    400,
+    1000
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7050959": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Photos only show the massage chair; peeling on base; rest of unit unseen.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Full-body massage chair with leg rests, black leather",
+     "photo": 5,
+     "why": "used massage chairs sell $150-600 if working"
+    },
+    {
+     "confidence": "low",
+     "item": "BB-8 Star Wars cap, ornate metal headboard",
+     "photo": 4,
+     "why": "small"
+    }
+   ],
+   "headline": "Black leather full-body massage chair (MSF logo), plus bags and boxes",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    500
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7051176": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed against door; DeWalt box may be reused.",
+   "finds": [],
+   "headline": "Recliner, gaming chair, boxed bar stool, DeWalt box, garden tools",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051179": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit, front only.",
+   "finds": [],
+   "headline": "Mesh office chair, baby stroller, laundry baskets, blankets",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051218": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Boxes labeled with junk names; looks like household leftovers.",
+   "finds": [],
+   "headline": "Packed moving boxes, crates, 49ers jersey, straw hat, misc bins",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051274": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "TV is the main item (low priority); floor stains.",
+   "finds": [],
+   "headline": "Large flat-screen TV, mattress, wood chairs, headboard, dog crate",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051436": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Can't identify the main machines; much of it may be old office equipment that's hard to sell.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Commercial office machines (looks like binding/laminating/mailing equipment)",
+     "photo": 2,
+     "why": "specialty gear can bring $50-300 each if it works"
+    },
+    {
+     "confidence": "high",
+     "item": "Brother MFC printer and other printers",
+     "photo": 12,
+     "why": "$40-100"
+    },
+    {
+     "confidence": "medium",
+     "item": "USPS trays, boxed supplies, green fiberglass ladder",
+     "photo": 8,
+     "why": "small"
+    }
+   ],
+   "headline": "Small-business print/mail shop gear: Brother printer, binding/laminating machines, supplies",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    600
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7051504": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Looks like unassembled flat-pack items; little here.",
+   "finds": [],
+   "headline": "Nearly empty: a few flat-pack boxes (salon furniture?), office chair box, mirror",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051612": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small 5x5 but car-guy collector vibe; boxes are unopened so contents unknown.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Yellow #20 'Speedway Special' pedal race car (Murray/AMF style), looks restored",
+     "photo": 11,
+     "why": "vintage or repro pedal cars sell $150-600+"
+    },
+    {
+     "confidence": "high",
+     "item": "Large Tiffany-style stained glass hanging lamp shade (fruit pattern)",
+     "photo": 7,
+     "why": "$80-250"
+    },
+    {
+     "confidence": "high",
+     "item": "4+ tires on chrome/alloy wheels, pair of orange jack stands",
+     "photo": 1,
+     "why": "$100-300 for the set"
+    },
+    {
+     "confidence": "low",
+     "item": "Car fender/body panels under plastic (hot-rod project parts?)",
+     "photo": 12,
+     "why": "classic car parts can be valuable; can't ID"
+    }
+   ],
+   "headline": "Yellow #20 'Speedway Special' pedal car, Tiffany-style lamp, tires on rims, car parts",
+   "photo_quality": "good",
+   "resale": [
+    400,
+    1200
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7051618": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Unit is packed with shelving; scooter mostly hidden, condition unknown.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Black motor scooter or moped with front basket and headlight",
+     "photo": 3,
+     "why": "gas scooters bring $300-900 if they run"
+    },
+    {
+     "confidence": "high",
+     "item": "Hand-painted floral pitcher and wash bowl set",
+     "photo": 7,
+     "why": "$30-80"
+    },
+    {
+     "confidence": "medium",
+     "item": "Oak display cabinet, spinning-wheel-style chair, wood trunk",
+     "photo": 3,
+     "why": "furniture extras"
+    },
+    {
+     "confidence": "medium",
+     "item": "Epson printer, rolled rugs",
+     "photo": 7,
+     "why": "low value"
+    }
+   ],
+   "headline": "Motor scooter/moped with basket, antique pitcher and bowl, oak cabinet",
+   "photo_quality": "partial",
+   "resale": [
+    400,
+    1100
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7051640": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small 5x5 jammed full; floor has trash and loose wires.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Air Jordan sneakers, one pair out on box (cement print), size 12 box",
+     "photo": 8,
+     "why": "Jordans $80-200 a pair"
+    },
+    {
+     "confidence": "low",
+     "item": "Second Jordan box",
+     "photo": 7,
+     "why": "may be empty"
+    },
+    {
+     "confidence": "medium",
+     "item": "Two car tires, car tail light, office chair",
+     "photo": 5,
+     "why": "small"
+    },
+    {
+     "confidence": "low",
+     "item": "Aluminum briefcase-style case, green wrapped box",
+     "photo": 9,
+     "why": "contents unknown"
+    }
+   ],
+   "headline": "Air Jordan sneakers with box (size 12), car tires, aluminum case, LG monitor box",
+   "photo_quality": "partial",
+   "resale": [
+    100,
+    350
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7051652": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small, packed 5x5; rest is boxes, books, duffel bags.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Antique embossed tin dome-top steamer trunk",
+     "photo": 5,
+     "why": "$80-200"
+    },
+    {
+     "confidence": "medium",
+     "item": "Wooden tote full of hand tools",
+     "photo": 1,
+     "why": "$30-60"
+    },
+    {
+     "confidence": "medium",
+     "item": "Yellow parts organizer, tackle-style boxes",
+     "photo": 1,
+     "why": "small"
+    }
+   ],
+   "headline": "Antique dome-top trunk, tote of hand tools, parts organizer",
+   "photo_quality": "good",
+   "resale": [
+    120,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7051658": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Jammed against the door; photo 7 is blurry. TV and portable AC are low value.",
+   "finds": [],
+   "headline": "Flat-screen TV, portable AC, bed frame, laundry baskets, boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051681": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed with loose clothes; can't see the back.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Minolta SR-T 202 35mm film camera body",
+     "photo": 9,
+     "why": "$40-100; film cameras sell well"
+    },
+    {
+     "confidence": "low",
+     "item": "Black Rifle Coffee Keurig brewer box",
+     "photo": 11,
+     "why": "$40-80 if inside"
+    },
+    {
+     "confidence": "low",
+     "item": "Stroller/wagon frame, PC tower",
+     "photo": 1,
+     "why": "low value"
+    }
+   ],
+   "headline": "Mostly loose clothes, but a Minolta SR-T 202 film camera and Keurig box",
+   "photo_quality": "partial",
+   "resale": [
+    60,
+    200
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7051684": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "That's the whole unit. Cheap gamble on what's in the cases.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Hardshell guitar case, worn",
+     "photo": 1,
+     "why": "case alone $30+; guitar inside unknown"
+    },
+    {
+     "confidence": "low",
+     "item": "Soft gig bag that looks full",
+     "photo": 1,
+     "why": "likely holds a guitar"
+    }
+   ],
+   "headline": "Two guitar cases (one hardshell) and a bag of clothes",
+   "photo_quality": "good",
+   "resale": [
+    50,
+    350
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7051717": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed 10x30; only the front few feet visible. Brands on guitars not readable.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Guitar stand holding 6+ electric guitars (Strat/Tele-style headstocks)",
+     "photo": 6,
+     "why": "even budget electrics bring $75-200 each"
+    },
+    {
+     "confidence": "medium",
+     "item": "Acoustic guitar(s)",
+     "photo": 3,
+     "why": "$40-150"
+    },
+    {
+     "confidence": "high",
+     "item": "Silver drum kit shells (toms, snare, floor tom)",
+     "photo": 2,
+     "why": "$150-350 for a shell set"
+    },
+    {
+     "confidence": "medium",
+     "item": "Bissell upright vacuum, drawer towers, stepladder",
+     "photo": 2,
+     "why": "small extras"
+    }
+   ],
+   "headline": "Rack of 6+ electric guitars, acoustic guitar, and a drum kit",
+   "photo_quality": "partial",
+   "resale": [
+    600,
+    1600
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7051718": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Nearly empty unit.",
+   "finds": [],
+   "headline": "One shelf unit, one moving box, a trash bag",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051719": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit; Nike boxes may hold shoes (unknown).",
+   "finds": [],
+   "headline": "Framed print, tool backpack, Nike shoe boxes, bedding, table",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7051888": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly clothes bags and kids' gear.",
+   "finds": [],
+   "headline": "Kids' toys, jogging stroller, bikes, clothes bags, textile boxes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7052315": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small pile at back of a big 10x20; trash on floor. Bid already $150.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Set of 4 large chrome multi-spoke rims on low-profile tires",
+     "photo": 4,
+     "why": "full set, sells well locally"
+    },
+    {
+     "confidence": "medium",
+     "item": "Red/black rolling modular toolbox stack (looks like Milwaukee Packout)",
+     "photo": 3,
+     "why": "Packout pieces resell well even empty; contents unknown"
+    },
+    {
+     "confidence": "medium",
+     "item": "DeWalt tool bag and red/black power tool cases",
+     "photo": 3,
+     "why": "likely has tools inside, can't see"
+    },
+    {
+     "confidence": "low",
+     "item": "Sneakers incl. yellow/black high-tops (Jordan-style) and Converse boxes",
+     "photo": 3,
+     "why": "some in boxes"
+    },
+    {
+     "confidence": "medium",
+     "item": "Longboard, subwoofer box, camping lanterns, Guess bag",
+     "photo": 4,
+     "why": "small extras"
+    }
+   ],
+   "headline": "Milwaukee Packout boxes, DeWalt bag, set of 4 chrome rims on tires, sneakers",
+   "photo_quality": "good",
+   "resale": [
+    500,
+    1300
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7052534": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark, cramped photos. Same facility as 7052572 and also looks catering-related.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Blackstone flat-top griddle with cover",
+     "photo": 9,
+     "why": "$100-200 used"
+    },
+    {
+     "confidence": "medium",
+     "item": "Royal Gourmet grill/griddle in box (2 boxes)",
+     "photo": 4,
+     "why": "$60-150 if unused"
+    },
+    {
+     "confidence": "low",
+     "item": "Dark wood buffet/steam table cart with stainless top",
+     "photo": 2,
+     "why": "$100-250"
+    },
+    {
+     "confidence": "medium",
+     "item": "Large red Cambro-style ice bin, wood dining chairs, airpots",
+     "photo": 1,
+     "why": "catering extras"
+    }
+   ],
+   "headline": "Blackstone griddle, boxed Royal Gourmet grill, buffet/steam table cart",
+   "photo_quality": "partial",
+   "resale": [
+    300,
+    750
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7052572": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Dim lighting; KitchenAid box may be reused. Looks like a small catering operation.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Cambro insulated food carriers (3-4, front-loading)",
+     "photo": 6,
+     "why": "used $75-150 each to caterers"
+    },
+    {
+     "confidence": "high",
+     "item": "Stack of 10+ gray stacking chairs",
+     "photo": 3,
+     "why": "$10-20 each"
+    },
+    {
+     "confidence": "medium",
+     "item": "Boxed chafing dish, KitchenAid box, stainless stock pots",
+     "photo": 7,
+     "why": "$20-60 each"
+    },
+    {
+     "confidence": "medium",
+     "item": "Aluminum sheet-pan rack, hand truck, propane tanks, shop fan",
+     "photo": 4,
+     "why": "small extras"
+    }
+   ],
+   "headline": "Catering gear: several Cambro insulated food carriers, stacking chairs, chafing dish",
+   "photo_quality": "partial",
+   "resale": [
+    350,
+    900
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7052939": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Back of unit dark.",
+   "finds": [],
+   "headline": "Luggage, framed art, lamp, laundry basket, wood crib parts, Amazon boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7052984": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy 5x10; lots of bins and blankets.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Golf clubs in 3-4 bags; TaylorMade Burner driver visible",
+     "photo": 5,
+     "why": "$100-250 for the lot"
+    },
+    {
+     "confidence": "medium",
+     "item": "Singer sewing machine in retail box plus Singer case",
+     "photo": 5,
+     "why": "$40-100"
+    },
+    {
+     "confidence": "low",
+     "item": "Nike shoe box, trophies, frames",
+     "photo": 5,
+     "why": "small"
+    }
+   ],
+   "headline": "Several golf bags incl. TaylorMade Burner driver, Singer sewing machine box, trophies",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7053305": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Deep 10x30 is dark past the doorway; main item is covered.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Tarp-covered item sitting on a trailer-style wheel/tire",
+     "photo": 1,
+     "why": "could be a small utility trailer or cart; can't see"
+    },
+    {
+     "confidence": "medium",
+     "item": "Silver vases, white pedestal, faux plants",
+     "photo": 4,
+     "why": "decor, modest"
+    },
+    {
+     "confidence": "medium",
+     "item": "Studded upholstered bench/shelf, wicker hamper",
+     "photo": 5,
+     "why": "furniture"
+    }
+   ],
+   "headline": "Something big under a tarp on trailer wheels, decor, plants, upholstered pieces",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    700
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7053339": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Heavy dust and cobwebs; worn furniture.",
+   "finds": [],
+   "headline": "Dusty old chairs, books, lamp, wicker, Philips box",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053360": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly furniture and odds; a welding helmet and small compressor at back are minor.",
+   "finds": [],
+   "headline": "Black console table, dark wood table, small heater, printer, welding helmet",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053366": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy and cluttered; Sorel box may have boots (modest).",
+   "finds": [],
+   "headline": "Torn boxes, hair wigs, hangers, totes, Sorel shoe box, tote bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053369": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "CDs/DVDs and household boxes; low value.",
+   "finds": [],
+   "headline": "Shelving packed with CDs/DVDs, boxes, dish packs, framed art",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053377": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Looks like a dump: used alternators/clutch parts mixed with garbage and oil. Cleanup cost likely exceeds value.",
+   "finds": [],
+   "headline": "Loose car parts, oily rags, and trash strewn across the floor",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053383": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark and jammed; kayak shows scuffs. Lots of yard clutter.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Yellow sit-on-top kayak",
+     "photo": 4,
+     "why": "$150-300"
+    },
+    {
+     "confidence": "medium",
+     "item": "Buckets and crates of long-handled and hand tools",
+     "photo": 2,
+     "why": "$40-100"
+    },
+    {
+     "confidence": "low",
+     "item": "Wicker patio furniture, vintage treadle sewing base",
+     "photo": 5,
+     "why": "$50-150"
+    },
+    {
+     "confidence": "low",
+     "item": "Green item (paddleboard/boogie board?), chicken wire, wood stakes",
+     "photo": 4,
+     "why": "small"
+    }
+   ],
+   "headline": "Yellow sit-on-top kayak, buckets of hand tools, sewing table, wicker patio set",
+   "photo_quality": "poor",
+   "resale": [
+    200,
+    500
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7053387": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit; foam is stained.",
+   "finds": [],
+   "headline": "Black hexagon shelf, chairs, foam topper, luggage, clothes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053394": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Gaming PC is a computer (low priority), but Razer builds can be decent. Rest is bags and bedding.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Razer-branded glass-panel gaming PC (components visible inside)",
+     "photo": 1,
+     "why": "could be $200-600 if parts are decent; untested"
+    },
+    {
+     "confidence": "medium",
+     "item": "MIDI keyboard controller (25-key, pads)",
+     "photo": 4,
+     "why": "$40-90"
+    },
+    {
+     "confidence": "medium",
+     "item": "Acoustic guitar in gig bag",
+     "photo": 8,
+     "why": "$40-120"
+    },
+    {
+     "confidence": "medium",
+     "item": "Decorative sword, Monopoly, flat monitors",
+     "photo": 6,
+     "why": "small"
+    }
+   ],
+   "headline": "Razer gaming PC case, MIDI keyboard, acoustic guitar, decorative sword",
+   "photo_quality": "partial",
+   "resale": [
+    200,
+    600
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7053406": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small 5x10 and almost everything is visible. Solid little unit.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Predator 4375 watt gas generator",
+     "photo": 1,
+     "why": "sells $250-400 used"
+    },
+    {
+     "confidence": "high",
+     "item": "Craftsman 6-gal pancake air compressor",
+     "photo": 6,
+     "why": "$60-100"
+    },
+    {
+     "confidence": "low",
+     "item": "White hard cooler (Yeti/RTIC style)",
+     "photo": 6,
+     "why": "$80-200 if Yeti"
+    },
+    {
+     "confidence": "high",
+     "item": "Kicker CompVR 10-inch subwoofer",
+     "photo": 8,
+     "why": "$40-70"
+    },
+    {
+     "confidence": "medium",
+     "item": "Folding treadmill, ammo cans, Intex inflatable lounge, round pub table",
+     "photo": 3,
+     "why": "extras"
+    }
+   ],
+   "headline": "Predator 4375 generator, Craftsman compressor, Yeti-style cooler, Kicker sub, treadmill",
+   "photo_quality": "good",
+   "resale": [
+    500,
+    950
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7053408": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Worn sofa and Christmas items fill the rest.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Masterbuilt Pro smoker",
+     "photo": 6,
+     "why": "$60-120"
+    },
+    {
+     "confidence": "medium",
+     "item": "Two or three window air conditioners",
+     "photo": 6,
+     "why": "$40-80 each"
+    },
+    {
+     "confidence": "high",
+     "item": "Weight bench with leg attachment",
+     "photo": 5,
+     "why": "$40-80"
+    },
+    {
+     "confidence": "medium",
+     "item": "Shop-Vac, glass-door curio cabinet, aquarium, microwave",
+     "photo": 1,
+     "why": "small extras"
+    },
+    {
+     "confidence": "medium",
+     "item": "Flat-screen TV",
+     "photo": 3,
+     "why": "low value"
+    }
+   ],
+   "headline": "Masterbuilt smoker, weight bench, window AC units, Shop-Vac, glass curio",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    450
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7053417": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Soft goods and kids' gear.",
+   "finds": [],
+   "headline": "Luggage, clothes piles, totes, baby gear, footlocker trunk",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053422": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Dim; soft goods and a small TV only.",
+   "finds": [],
+   "headline": "Shopping bags of clothes, plush toys, small TV, laundry basket",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053425": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy; craft supplies are low value.",
+   "finds": [],
+   "headline": "Craft beads and supplies scattered, clothes, luggage, small wood trunk",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053536": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Back of the stack not visible, but it looks like the same product all the way. Bulky to haul.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Stacked cases of TRU RED copy paper (10 reams/5000 sheets each), 20+ cases",
+     "photo": 2,
+     "why": "sealed cases resell $20-35 each"
+    },
+    {
+     "confidence": "high",
+     "item": "Many 30-roll packs of Kirkland bath tissue",
+     "photo": 4,
+     "why": "sealed, $12-18 each"
+    },
+    {
+     "confidence": "high",
+     "item": "Carton of boxed 'Original Voice Amplifier' units",
+     "photo": 3,
+     "why": "new retail stock, $8-15 each"
+    }
+   ],
+   "headline": "Business stock: 20+ cases of copy paper, Kirkland TP, box of new voice amplifiers",
+   "photo_quality": "good",
+   "resale": [
+    600,
+    1400
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7053567": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit of soft goods.",
+   "finds": [],
+   "headline": "Clothes bags, luggage, sleeping bag, backpack",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053596": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly trash on the floor.",
+   "finds": [],
+   "headline": "Nearly empty: cooler, U-Haul box, crate, trash",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053638": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Lots of loose cardboard; looks like household leftovers.",
+   "finds": [],
+   "headline": "Werner ladder, metal shelving, chairs, table, cardboard and produce boxes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053848": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed tight; mostly totes and wrapped furniture. TV box may hold a TV (low value).",
+   "finds": [],
+   "headline": "Punching bag, U-Haul TV box, Greenmade totes, wrapped furniture, chair",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7053939": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Back of unit dim; scooter ID is a guess. Lots of clothes bags.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Red mobility scooter or power chair at the back",
+     "photo": 4,
+     "why": "could be $150-400 if it works"
+    },
+    {
+     "confidence": "high",
+     "item": "Wheelchair",
+     "photo": 1,
+     "why": "$40-80"
+    },
+    {
+     "confidence": "low",
+     "item": "Recliners, dresser, lamp",
+     "photo": 4,
+     "why": "household furniture"
+    }
+   ],
+   "headline": "Wheelchair, possible mobility scooter, recliners, cooler in a 10x25",
+   "photo_quality": "partial",
+   "resale": [
+    100,
+    450
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7053954": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Clear photos of the front; back stacks are totes and boxes.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Portable generator (yellow/black, near the AC unit)",
+     "photo": 1,
+     "why": "generators sell $200-400 used"
+    },
+    {
+     "confidence": "medium",
+     "item": "HomeRight Flexio paint sprayer",
+     "photo": 2,
+     "why": "$30-50"
+    },
+    {
+     "confidence": "high",
+     "item": "Portable air conditioner",
+     "photo": 1,
+     "why": "$80-150"
+    },
+    {
+     "confidence": "low",
+     "item": "Set of tires and yellow/black toolbox",
+     "photo": 2,
+     "why": "toolbox contents unknown"
+    },
+    {
+     "confidence": "medium",
+     "item": "Metal patio chairs, folding tables",
+     "photo": 1,
+     "why": "small extras"
+    }
+   ],
+   "headline": "Portable generator, HomeRight Flexio sprayer, portable AC, tires, tools",
+   "photo_quality": "good",
+   "resale": [
+    350,
+    800
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7053987": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly moving boxes, laundry baskets, totes.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Floor jack under the table",
+     "photo": 1,
+     "why": "$40-80"
+    },
+    {
+     "confidence": "low",
+     "item": "Black/green toolbox (looks Ryobi)",
+     "photo": 2,
+     "why": "contents unknown"
+    },
+    {
+     "confidence": "low",
+     "item": "Pair of subwoofer/speaker boxes",
+     "photo": 2,
+     "why": "$40-100"
+    },
+    {
+     "confidence": "medium",
+     "item": "Butcher-block rolling work table",
+     "photo": 3,
+     "why": "$50-100"
+    },
+    {
+     "confidence": "high",
+     "item": "Computer monitor",
+     "photo": 1,
+     "why": "low value"
+    }
+   ],
+   "headline": "Ryobi-style toolbox, floor jack, butcher-block table, speakers, monitor",
+   "photo_quality": "good",
+   "resale": [
+    150,
+    350
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054280": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed solid; only the front is visible. Rest is bags, totes, Christmas decor.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Wheeled red/black pressure washer or compressor beside shop vac",
+     "photo": 5,
+     "why": "pressure washers sell $80-150 used"
+    },
+    {
+     "confidence": "medium",
+     "item": "Bissell PowerForce carpet cleaner",
+     "photo": 5,
+     "why": "easy $40-60"
+    },
+    {
+     "confidence": "medium",
+     "item": "Stainless shop vac",
+     "photo": 5,
+     "why": "$30-50"
+    },
+    {
+     "confidence": "low",
+     "item": "Carved wood chair and pedestal table",
+     "photo": 4,
+     "why": "decorative, modest value"
+    }
+   ],
+   "headline": "Bissell carpet cleaner, shop vac, pressure washer, space heater",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054644": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Shelf has worn finish.",
+   "finds": [],
+   "headline": "Mahogany \u00e9tag\u00e8re bookshelf, upholstered chair, black cabinet, one tote",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054650": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small packed unit, only top layer visible; paper trash.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Inline carbon filter (grow-room gear)",
+     "photo": 1,
+     "why": "hints at more grow equipment"
+    },
+    {
+     "confidence": "low",
+     "item": "Chrome multi-spoke rim on tire",
+     "photo": 1,
+     "why": "could be part of a set"
+    },
+    {
+     "confidence": "low",
+     "item": "Stack of identical pink retail boxes",
+     "photo": 1,
+     "why": "possible resale lot, can't read label"
+    },
+    {
+     "confidence": "medium",
+     "item": "Comfort Pro neck massager in box",
+     "photo": 1,
+     "why": "$20-40"
+    }
+   ],
+   "headline": "Carbon grow filter, chrome rims, Comfort Pro massager box, many pink boxes",
+   "photo_quality": "partial",
+   "resale": [
+    80,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054654": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed; back not visible. Ordinary furniture.",
+   "finds": [],
+   "headline": "Leather veteran vest, hand truck, black cabinets, arc lamp, luggage",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054738": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed; back half hidden. Mostly clothes, shelving, bins.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Electric kick scooter (Xiaomi/Segway style)",
+     "photo": 2,
+     "why": "$100-250 if it works"
+    },
+    {
+     "confidence": "medium",
+     "item": "Dyson air purifier/fan (round silver head)",
+     "photo": 2,
+     "why": "$80-150"
+    },
+    {
+     "confidence": "low",
+     "item": "Instant Pot / pressure cooker",
+     "photo": 4,
+     "why": "$25-40"
+    },
+    {
+     "confidence": "medium",
+     "item": "Black footlocker trunk, bike helmet",
+     "photo": 3,
+     "why": "small"
+    }
+   ],
+   "headline": "Electric kick scooter, Dyson purifier fan, Instant Pot, footlocker trunk",
+   "photo_quality": "partial",
+   "resale": [
+    200,
+    450
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054768": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small, sparse unit.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Casio WK-245 76-key digital keyboard (boxed)",
+     "photo": 8,
+     "why": "$80-140 if inside"
+    },
+    {
+     "confidence": "medium",
+     "item": "Camping chairs/canopy bags (2-3)",
+     "photo": 4,
+     "why": "$15-30 each"
+    },
+    {
+     "confidence": "high",
+     "item": "Infrared space heater (wood cabinet), upright vacuum",
+     "photo": 5,
+     "why": "$30-60"
+    }
+   ],
+   "headline": "Casio WK-245 76-key keyboard in box, camping chairs, space heater",
+   "photo_quality": "good",
+   "resale": [
+    120,
+    280
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054811": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Ordinary furniture; cedar chest ($40-80) is the best piece.",
+   "finds": [],
+   "headline": "Cedar chest, oak pedestal table, aquarium, rusty car fender, mattress, kids' bike",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054837": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly kids' stuff and bags; a Yamaha keyboard (photo 7) and boxed camp grill are minor.",
+   "finds": [],
+   "headline": "Kids' toys, diapers, boxes, clothes bags; Yamaha keyboard and Ozark grill box",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054855": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Piano is the main item but pianos are hard to sell and costly to move.",
+   "finds": [],
+   "headline": "Upright spinet piano, white salon chair, file boxes, bedding",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054890": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Small closet unit; only box tops visible.",
+   "finds": [],
+   "headline": "Packed boxes, laundry baskets, luggage, small table",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054893": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Household goods and kids' furniture.",
+   "finds": [],
+   "headline": "Gourmia air fryer oven, Igloo cooler, bunk bed, aquarium, clothes bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054896": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark stains on floor near door (photo 6); sauna might be disassembled, can't tell if complete.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Wooden home infrared sauna (cabin panels with glass door)",
+     "photo": 8,
+     "why": "used 1-2 person saunas sell $300-900"
+    },
+    {
+     "confidence": "high",
+     "item": "K\u00e4rcher electric pressure washer",
+     "photo": 3,
+     "why": "$60-120"
+    },
+    {
+     "confidence": "high",
+     "item": "Klipsch powered subwoofer",
+     "photo": 4,
+     "why": "$60-150"
+    },
+    {
+     "confidence": "medium",
+     "item": "Pine dressers/cabinets, aluminum and fiberglass ladders",
+     "photo": 10,
+     "why": "$100-200 together"
+    },
+    {
+     "confidence": "medium",
+     "item": "Flat-screen TV",
+     "photo": 9,
+     "why": "low value"
+    }
+   ],
+   "headline": "Home infrared sauna, K\u00e4rcher pressure washer, Klipsch subwoofer, pine dressers",
+   "photo_quality": "good",
+   "resale": [
+    450,
+    1200
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7054903": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Hoarder-style mix of boxes and household goods; a couple old wooden boxes and trunks are the only maybes.",
+   "finds": [],
+   "headline": "Packed boxes, HSN boxes, kids' toy, Renu-It box, old trunks, tins, chair",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054907": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Half the unit is a mattress and clothes. Bid already $50.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Orange/black portable air compressor",
+     "photo": 3,
+     "why": "$50-100"
+    },
+    {
+     "confidence": "low",
+     "item": "Yellow/black DeWalt-colored tool items in the back",
+     "photo": 4,
+     "why": "can't tell what they are"
+    },
+    {
+     "confidence": "low",
+     "item": "Stack of chrome wheel covers / rims",
+     "photo": 1,
+     "why": "maybe a set"
+    },
+    {
+     "confidence": "medium",
+     "item": "Subwoofer box, Smartliner floor mats (boxed), leaf blower, hand truck",
+     "photo": 1,
+     "why": "small extras"
+    }
+   ],
+   "headline": "Small air compressor, DeWalt items, chrome wheel covers, subwoofer, blower",
+   "photo_quality": "good",
+   "resale": [
+    120,
+    350
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054909": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Big 15x30 packed deep; back half is dark shelves and boxes.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Set of gold metal wire dining chairs (4+)",
+     "photo": 8,
+     "why": "trendy, $25-50 each"
+    },
+    {
+     "confidence": "medium",
+     "item": "Chest freezer and mini fridge",
+     "photo": 4,
+     "why": "$80-150 for the freezer"
+    },
+    {
+     "confidence": "medium",
+     "item": "Blue metal school locker",
+     "photo": 1,
+     "why": "$60-120"
+    },
+    {
+     "confidence": "low",
+     "item": "Starburst wall mirror, Farberware griddle box, lamps",
+     "photo": 11,
+     "why": "decor extras"
+    }
+   ],
+   "headline": "Gold wire chairs, chest freezer, mini fridge, metal locker, shop vac, decor",
+   "photo_quality": "partial",
+   "resale": [
+    300,
+    800
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7054910": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Sparse; back is dark.",
+   "finds": [],
+   "headline": "Mattress, file boxes, bins, wood cabinet",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054912": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Lots of debris, mattress, scrap; looks like a cleanout job.",
+   "finds": [],
+   "headline": "Everlast heavy bag, Casio keyboard, bike stand, buckets, bricks, trash",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054915": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly empty 12x30; mower and BMX bike are $50-80 each.",
+   "finds": [],
+   "headline": "Yard Machines mower, kids' bikes, dining chairs, empty shelving",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054942": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy with lots of scrap lumber and loose junk; back is dark. A few red/black tools in middle can't be identified.",
+   "finds": [],
+   "headline": "Cluttered 10x35: ladder, filing cabinet, toaster oven, scrap wood, clothes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7054957": {
+   "at": "2026-12-10T15:49+00:00",
+   "by": "daily photo check",
+   "concerns": "Rest is Walmart bags, cleaning supplies, clothes, food boxes. Small unit, low ceiling.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Two Luxe Bidet boxes (NEO 185, NEO 120)",
+     "photo": 6,
+     "why": "boxes look clean and unopened"
+    },
+    {
+     "confidence": "medium",
+     "item": "Black+Decker bCool mini fridge",
+     "photo": 6,
+     "why": "small appliance, easy sell"
+    },
+    {
+     "confidence": "low",
+     "item": "Keyboard stand (X-frame) and long boxes",
+     "photo": 2,
+     "why": "stand suggests a keyboard may be around, none seen"
+    }
+   ],
+   "headline": "Two Luxe bidet boxes that look new, mini fridge, keyboard stand",
+   "photo_quality": "good",
+   "resale": [
+    60,
+    180
+   ],
+   "verdict": "maybe"
   }
  }
 }
