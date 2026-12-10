@@ -68,10 +68,15 @@ th{font-size:12px;color:var(--muted);font-weight:600}
       <label>Facility<input name="facility" placeholder="e.g. Public Storage"></label>
       <label>City<input name="city" placeholder="e.g. Kent"></label>
       <label>Unit size<input name="size" placeholder="e.g. 10x10"></label>
-      <label>Winning bid ($)<input type="number" name="paid" min="0" step="1" required></label>
-      <label>Fees + tax ($)<input type="number" name="fees" min="0" step="1" placeholder="buyer fee, tax"></label>
-      <label>Dump / haul costs ($)<input type="number" name="dump" min="0" step="1" placeholder="dump runs, truck, gas"></label>
-      <label>Hours spent (both of us)<input type="number" name="hours" min="0" step="0.5" placeholder="clean-out, sorting, listing"></label>
+      <label>Winning bid ($)<input type="number" name="paid" min="0" step="0.01" inputmode="decimal" required></label>
+      <label>Fees + tax ($)<input type="number" name="fees" min="0" step="0.01" inputmode="decimal" placeholder="buyer fee, tax"></label>
+      <label>Dump / haul costs ($)<input type="number" name="dump" min="0" step="0.01" inputmode="decimal" placeholder="dump runs, truck, gas"></label>
+      <label>Total miles driven<input type="number" name="miles" min="0" step="0.1" inputmode="decimal" placeholder="all trips, round trip"></label>
+      <label># of trips<input type="number" name="trips" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+      <label>Start time<input type="time" name="start"></label>
+      <label>End time (unloaded)<input type="time" name="end"></label>
+      <label>Hours spent (both of us)<input type="number" name="hours" min="0" step="0.25" inputmode="decimal" placeholder="clean-out, sorting, listing"></label>
+      <div class="wide status" id="hhint"></div>
       <label class="wide">Auction link (optional)<input name="link" type="url" placeholder="https://www.storagetreasures.com/…"></label>
       <label class="wide">Notes<textarea name="notes" rows="2" placeholder="What was in it, deposit back?, anything we learned"></textarea></label>
       <div class="wide"><button class="primary" type="submit">Save unit</button> <button type="button" id="ucancel" hidden>Cancel edit</button> <span class="status" id="ustatus"></span></div>
@@ -90,7 +95,12 @@ const LS = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
 };
 const num = v => { const x = parseFloat(v); return isFinite(x) ? x : 0; };
-const money = x => (x < 0 ? "−$" : "$") + Math.abs(Math.round(x)).toLocaleString();
+const money = x => { const a = Math.round(Math.abs(x) * 100) / 100, c = a % 1 ? 2 : 0;
+  return (x < 0 ? "−$" : "$") + a.toLocaleString(undefined, {minimumFractionDigits: c, maximumFractionDigits: 2}); };
+const mins = t => { const m = /^(\d{1,2}):(\d{2})/.exec(t || ""); return m ? +m[1] * 60 + +m[2] : null; };
+const span = (a, b) => { const x = mins(a), y = mins(b); if (x == null || y == null) return 0; return ((y - x + 1440) % 1440) / 60; };
+const clock = t => { const x = mins(t); if (x == null) return ""; const h = Math.floor(x / 60), m = x % 60;
+  return (h % 12 || 12) + (m ? ":" + String(m).padStart(2, "0") : "") + (h < 12 ? " am" : " pm"); };
 const today = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
@@ -110,7 +120,13 @@ async function load() {
   const t = team(); if (!t) return render();
   try {
     const r = await fetch(URL_ + "?log=1&key=" + encodeURIComponent(t.key), {cache: "no-store"}).then(r => r.json());
-    if (r.ok && r.units) { LOGOK = true; LOG = {units: r.units, sales: r.sales || []}; LS.set("ll_log", LOG); MSG = ""; }
+    if (r.ok && r.units) {
+      LOGOK = true;
+      const mine = Object.fromEntries(LOG.units.map(u => [u.id, u]));
+      const units = (r.v || 0) >= 2 ? r.units : r.units.map(u => ({...(mine[u.id] || {}), ...u}));  // old script drops new fields: keep this device's
+      LOG = {units, sales: r.sales || []}; LS.set("ll_log", LOG);
+      MSG = (r.v || 0) < 2 ? "Miles, trips and times are only saved on this device until the Google Sheet script is updated." : "";
+    }
     else if (r.ok) MSG = "The shared Sheet needs the updated script before the log can be shared (see setup note).";
     else MSG = "That team code didn't work.";
   } catch (e) { MSG = "Couldn't reach the shared Sheet; showing this device's copy."; }
@@ -135,14 +151,16 @@ function totals(u) {
 function render() {
   const units = [...LOG.units].sort((a, b) => (b.bought || "").localeCompare(a.bought || ""));
   let cost = 0, sold = 0, hrs = 0, nsales = 0;
-  for (const u of units) { const t = totals(u); cost += t.cost; sold += t.sold; hrs += t.hrs; nsales += t.sales.length; }
+  let miles = 0, trips = 0;
+  for (const u of units) { const t = totals(u); cost += t.cost; sold += t.sold; hrs += t.hrs; nsales += t.sales.length; miles += num(u.miles); trips += num(u.trips); }
   const p = sold - cost;
   $("stats").innerHTML = `
     <div><b>${units.length}</b><span>units bought</span></div>
     <div><b>${money(cost)}</b><span>spent (bids, fees, dump)</span></div>
     <div><b>${money(sold)}</b><span>sold (${nsales} item${nsales === 1 ? "" : "s"})</span></div>
     <div><b class="${p >= 0 ? "pos" : "neg"}">${money(p)}</b><span>profit so far</span></div>
-    <div><b>${hrs ? money(p / hrs) : "–"}</b><span>per hour of work (${hrs} hrs)</span></div>`;
+    <div><b>${hrs ? money(p / hrs) : "–"}</b><span>per hour of work (${+hrs.toFixed(2)} hrs)</span></div>
+    <div><b>${(+miles.toFixed(1)).toLocaleString()}</b><span>miles driven (${trips} trip${trips === 1 ? "" : "s"})</span></div>`;
   if (!units.length) { $("units").innerHTML = `<p class="muted">No units yet. Log the first one above when you win it.</p>`; return; }
   $("units").innerHTML = units.map(u => {
     const t = totals(u);
@@ -159,7 +177,7 @@ function render() {
         </div>
       </div>
       <div class="ubody">
-        <div class="muted small">Bid ${money(num(u.paid))} · fees ${money(num(u.fees))} · dump ${money(num(u.dump))} · ${t.hrs} hrs${u.link ? ` · <a href="${esc(u.link)}" target="_blank" rel="noopener">auction page</a>` : ""}</div>
+        <div class="muted small">Bid ${money(num(u.paid))} · fees ${money(num(u.fees))} · dump ${money(num(u.dump))} · ${t.hrs} hrs${u.trips ? ` · ${esc(u.trips)} trip${num(u.trips) === 1 ? "" : "s"}` : ""}${u.miles ? ` · ${esc(u.miles)} mi` : ""}${u.start || u.end ? ` · ${clock(u.start) || "?"}–${clock(u.end) || "?"}` : ""}${u.link ? ` · <a href="${esc(u.link)}" target="_blank" rel="noopener">auction page</a>` : ""}</div>
         ${u.notes ? `<p>${esc(u.notes)}</p>` : ""}
         ${rows ? `<table><tr><th>Date</th><th>Item</th><th>Where</th><th class="r">Price</th><th></th></tr>${rows}</table>` : `<p class="muted">Nothing sold yet.</p>`}
         <form class="form" data-sale="${esc(u.id)}" autocomplete="off">
@@ -175,7 +193,7 @@ function render() {
 }
 
 function resetForm() {
-  const f = $("uform"); f.reset(); f.id.value = ""; f.bought.value = today();
+  const f = $("uform"); f.reset(); f.id.value = ""; f.bought.value = today(); HOURS_TYPED = false; hoursHint();
   $("formtitle").textContent = "Log a unit we won"; $("ucancel").hidden = true;
 }
 
@@ -193,6 +211,19 @@ $("uform").addEventListener("submit", e => {
 });
 $("ucancel").addEventListener("click", resetForm);
 
+// Start/end time fills in hours (time on site x 2 of you) until someone types hours themselves.
+let HOURS_TYPED = false;
+function hoursHint() {
+  const f = $("uform"), h = span(f.start.value, f.end.value);
+  $("hhint").textContent = h ? `Clean-out took ${+h.toFixed(2)} hrs, so ${+(h * 2).toFixed(2)} hrs for both of you. Add sorting and listing time to Hours as you go.` : "";
+  return h;
+}
+$("uform").addEventListener("input", e => {
+  const f = $("uform");
+  if (e.target.name === "hours") HOURS_TYPED = e.target.value !== "";
+  if (e.target.name === "start" || e.target.name === "end") { const h = hoursHint(); if (h && !HOURS_TYPED) f.hours.value = +(h * 2).toFixed(2); }
+});
+
 document.addEventListener("submit", e => {
   const f = e.target.closest("[data-sale]"); if (!f) return;
   e.preventDefault();
@@ -209,7 +240,8 @@ document.addEventListener("click", e => {
   const ed = e.target.closest("[data-edit]");
   if (ed) {
     const u = LOG.units.find(u => u.id === ed.dataset.edit), f = $("uform");
-    for (const k of ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes"]) f[k].value = u[k] || "";
+    for (const k of ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "miles", "trips", "start", "end", "hours", "link", "notes"]) f[k].value = u[k] || "";
+    HOURS_TYPED = !!u.hours; hoursHint();
     $("formtitle").textContent = "Edit unit"; $("ucancel").hidden = false; f.scrollIntoView({behavior: "smooth"}); return;
   }
   const du = e.target.closest("[data-delunit]");

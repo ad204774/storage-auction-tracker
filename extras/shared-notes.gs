@@ -40,7 +40,7 @@ function out_(o) {
 
 function doGet(e) {
   if ((e.parameter.key || "") !== TEAM_CODE) return out_({ok: false});
-  if (e.parameter.log) return out_({ok: true, units: logRows_("Units"), sales: logRows_("Sales")});
+  if (e.parameter.log) return out_({ok: true, v: 2, units: logRows_("Units"), sales: logRows_("Sales")});
   const rows = sheet_().getDataRange().getValues().slice(1);
   const notes = {};
   rows.forEach(r => {
@@ -104,9 +104,12 @@ function doPost(e) {
 /**
  * Buy & resale log (chimplockers.com/log.html): one row per unit bought ("Units" tab)
  * and one row per item sold ("Sales" tab). You can also read or fix rows right in the Sheet.
+ * The header row decides the columns: when the site sends a field the Sheet doesn't have yet,
+ * a new column is added at the right, so new site fields don't need a script update.
  */
 const LOG_COLS = {
-  Units: ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes", "by", "at"],
+  Units: ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes", "by", "at",
+          "miles", "trips", "start", "end"],
   Sales: ["id", "unit", "date", "item", "price", "where", "by", "at"],
 };
 
@@ -122,22 +125,39 @@ function logSheet_(name) {
   return sh;
 }
 
+function logHead_(sh) {
+  const n = sh.getLastColumn();
+  return n ? sh.getRange(1, 1, 1, n).getValues()[0].map(String) : [];
+}
+
 function logRows_(name) {
-  const cols = LOG_COLS[name];
-  return logSheet_(name).getDataRange().getValues().slice(1).filter(r => r[0]).map(r => {
+  const sh = logSheet_(name), cols = logHead_(sh), tz = Session.getScriptTimeZone();
+  return sh.getDataRange().getValues().slice(1).filter(r => r[0]).map(r => {
     const o = {};
-    cols.forEach((c, i) => o[c] = r[i] instanceof Date ? r[i].toISOString().slice(0, 10) : String(r[i] ?? ""));
+    cols.forEach((c, i) => {
+      if (!c) return;
+      const v = r[i];
+      o[c] = v instanceof Date ? Utilities.formatDate(v, tz, c === "start" || c === "end" ? "HH:mm" : "yyyy-MM-dd") : String(v ?? "");
+    });
     return o;
   });
 }
 
 function logWrite_(b) {
-  const cols = LOG_COLS[b.sheet];
-  if (!cols) return {ok: false};
+  if (!LOG_COLS[b.sheet]) return {ok: false};
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
     const sh = logSheet_(b.sheet);
+    const cols = logHead_(sh);
+    if (b.action === "logsave") {
+      const extra = Object.keys(b.row || {}).filter(k => /^[a-z]\w{0,30}$/.test(k) && cols.indexOf(k) < 0);
+      if (extra.length) {
+        sh.getRange(1, cols.length + 1, sh.getMaxRows(), extra.length).setNumberFormat("@");
+        sh.getRange(1, cols.length + 1, 1, extra.length).setValues([extra]);
+        cols.push(...extra);
+      }
+    }
     const last = sh.getLastRow();
     const ids = last > 0 ? sh.getRange(1, 1, last, 1).getValues().map(r => String(r[0])) : [];
     const i = ids.indexOf(String(b.row && b.row.id || b.id));
