@@ -9,7 +9,7 @@
 <style>
 :root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1f2a24;--muted:#6b6a5e;--line:#e4dccb;--brand:#1F3A2E;--brand-ink:#f5f1e8;--accent:#2d6a4f;--accent-ink:#fff;--amber:#D4943A;--bad:#b23a2e;--warn:#fff3cd;--warn-ink:#6b4e00}
 @media (prefers-color-scheme:dark){:root{--bg:#111714;--card:#18201c;--ink:#e9e4d8;--muted:#a3a08f;--line:#2c3630;--brand:#14261d;--brand-ink:#f0e8d6;--accent:#6fbf8f;--accent-ink:#0f1a14;--amber:#e0a552;--bad:#f07b6e;--warn:#3a2f10;--warn-ink:#f5d67a}}
-*{box-sizing:border-box}
+*{box-sizing:border-box} [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
 .topbar{background:var(--brand);color:var(--brand-ink)}
 header{padding:12px 16px;max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -26,7 +26,7 @@ h2{font:700 19px/1.2 Georgia,serif;margin:0 0 8px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .stats div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
 .stats b{display:block;font-size:22px} .stats span{font-size:13px;color:var(--muted)}
-.pos{color:var(--accent)} .neg{color:var(--bad)}
+.pos{color:var(--accent)} .amber{color:#a86a12} @media (prefers-color-scheme:dark){.amber{color:var(--amber)}} .neg{color:var(--bad)}
 input,select,button,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 9px}
 button{cursor:pointer} button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 button.link{background:none;border:0;color:var(--accent);padding:2px 4px;text-decoration:underline}
@@ -48,6 +48,23 @@ th{font-size:12px;color:var(--muted);font-weight:600}
 .r{text-align:right;white-space:nowrap}
 .warn{background:var(--warn);color:var(--warn-ink);border-radius:8px;padding:8px 12px;margin:12px 0;font-size:14px}
 .status{font-size:13px;color:var(--muted)}
+.tabs{display:flex;gap:6px;margin:8px 0}
+.tabs button{font-size:13px;padding:4px 10px} .tabs button.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.badge{font-size:11px;font-weight:700;border-radius:5px;padding:1px 6px;white-space:nowrap}
+.badge.listed{background:var(--warn);color:var(--warn-ink)} .badge.sold{background:var(--accent);color:var(--accent-ink)}
+td .sub{font-size:12px;color:var(--muted)} td a{color:var(--accent)}
+.scroll{overflow-x:auto}
+.iline{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+.iline label{flex:1 1 110px;min-width:0} .iline .grow2{flex:3 1 200px} .iline .btns{flex:0 0 auto}
+.iline .wide{flex:1 1 100%} .iline textarea{width:100%}
+summary{cursor:pointer}
+tr.soldrow td{background:rgba(45,106,79,.2)}
+@media (prefers-color-scheme:dark){tr.soldrow td{background:rgba(111,191,143,.15)}}
+.ifilt{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:6px 0}
+.ifilt label{flex-direction:row;align-items:center;gap:5px} .ifilt select{padding:4px 6px;font-size:13px}
+.ih{font:700 15px/1.3 Georgia,serif;margin:14px 0 4px} .ih span{font:12px -apple-system,Segoe UI,Roboto,sans-serif}
+.ubody .iline{background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:10px;margin-top:6px}
+.uhead .open-hint{font-size:12px}
 </style>
 </head>
 <body>
@@ -68,10 +85,15 @@ th{font-size:12px;color:var(--muted);font-weight:600}
       <label>Facility<input name="facility" placeholder="e.g. Public Storage"></label>
       <label>City<input name="city" placeholder="e.g. Kent"></label>
       <label>Unit size<input name="size" placeholder="e.g. 10x10"></label>
-      <label>Winning bid ($)<input type="number" name="paid" min="0" step="1" required></label>
-      <label>Fees + tax ($)<input type="number" name="fees" min="0" step="1" placeholder="buyer fee, tax"></label>
-      <label>Dump / haul costs ($)<input type="number" name="dump" min="0" step="1" placeholder="dump runs, truck, gas"></label>
-      <label>Hours spent (both of us)<input type="number" name="hours" min="0" step="0.5" placeholder="clean-out, sorting, listing"></label>
+      <label>Winning bid ($)<input type="number" name="paid" min="0" step="0.01" inputmode="decimal" required></label>
+      <label>Fees + tax ($)<input type="number" name="fees" min="0" step="0.01" inputmode="decimal" placeholder="buyer fee, tax"></label>
+      <label>Dump / haul costs ($)<input type="number" name="dump" min="0" step="0.01" inputmode="decimal" placeholder="dump runs, truck, gas"></label>
+      <label>Total miles driven<input type="number" name="miles" min="0" step="0.1" inputmode="decimal" placeholder="all trips, round trip"></label>
+      <label># of trips<input type="number" name="trips" min="0" step="1" inputmode="numeric" placeholder="e.g. 2"></label>
+      <label>Start time<input type="time" name="start"></label>
+      <label>End time (unloaded)<input type="time" name="end"></label>
+      <label>Hours spent (both of us)<input type="number" name="hours" min="0" step="0.25" inputmode="decimal" placeholder="clean-out, sorting, listing"></label>
+      <div class="wide status" id="hhint"></div>
       <label class="wide">Auction link (optional)<input name="link" type="url" placeholder="https://www.storagetreasures.com/…"></label>
       <label class="wide">Notes<textarea name="notes" rows="2" placeholder="What was in it, deposit back?, anything we learned"></textarea></label>
       <div class="wide"><button class="primary" type="submit">Save unit</button> <button type="button" id="ucancel" hidden>Cancel edit</button> <span class="status" id="ustatus"></span></div>
@@ -80,7 +102,7 @@ th{font-size:12px;color:var(--muted);font-weight:600}
 
   <h2 style="margin-top:20px">Our units</h2>
   <div id="units"><p class="muted">Loading…</p></div>
-  <p class="muted small">Profit = what the items sold for − winning bid − fees − dump costs. Per hour = profit ÷ hours. Everything is also saved in the "Units" and "Sales" tabs of the shared Google Sheet, so you can fix things or pull numbers for taxes there.</p>
+  <p class="muted small">Profit = what sold items brought in after fees − winning bid − fees − dump costs. Per hour = profit ÷ hours. Everything is also saved in the "Units" and "Sales" tabs of the shared Google Sheet, so you can fix things or pull numbers for taxes there.</p>
 </main>
 <script>
 const $ = id => document.getElementById(id);
@@ -90,11 +112,17 @@ const LS = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
 };
 const num = v => { const x = parseFloat(v); return isFinite(x) ? x : 0; };
-const money = x => (x < 0 ? "−$" : "$") + Math.abs(Math.round(x)).toLocaleString();
+const money = x => { const a = Math.round(Math.abs(x) * 100) / 100, c = a % 1 ? 2 : 0;
+  return (x < 0 ? "−$" : "$") + a.toLocaleString(undefined, {minimumFractionDigits: c, maximumFractionDigits: 2}); };
+const mins = t => { const m = /^(\d{1,2}):(\d{2})/.exec(t || ""); return m ? +m[1] * 60 + +m[2] : null; };
+const span = (a, b) => { const x = mins(a), y = mins(b); if (x == null || y == null) return 0; return ((y - x + 1440) % 1440) / 60; };
+const clock = t => { const x = mins(t); if (x == null) return ""; const h = Math.floor(x / 60), m = x % 60;
+  return (h % 12 || 12) + (m ? ":" + String(m).padStart(2, "0") : "") + (h < 12 ? " am" : " pm"); };
 const today = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
 let LOGOK = false, URL_ = "", LOG = LS.get("ll_log", {units: [], sales: []}), OPEN = new Set(), MSG = "";
+const isSold = s => (s.status || "sold") === "sold";  // rows from before listings existed were all sales
 const team = () => URL_ && LS.get("ll_team", "") ? {key: LS.get("ll_team", ""), name: LS.get("ll_name", "")} : null;
 
 function teamBox() {
@@ -110,7 +138,15 @@ async function load() {
   const t = team(); if (!t) return render();
   try {
     const r = await fetch(URL_ + "?log=1&key=" + encodeURIComponent(t.key), {cache: "no-store"}).then(r => r.json());
-    if (r.ok && r.units) { LOGOK = true; LOG = {units: r.units, sales: r.sales || []}; LS.set("ll_log", LOG); MSG = ""; }
+    if (r.ok && r.units) {
+      LOGOK = true;
+      const mine = Object.fromEntries(LOG.units.map(u => [u.id, u]));
+      const units = (r.v || 0) >= 2 ? r.units : r.units.map(u => ({...(mine[u.id] || {}), ...u}));  // old script drops new fields: keep this device's
+      const mys = Object.fromEntries(LOG.sales.map(x => [x.id, x]));
+      const sales = (r.v || 0) >= 2 ? (r.sales || []) : (r.sales || []).map(x => ({...(mys[x.id] || {}), ...x}));
+      LOG = {units, sales}; LS.set("ll_log", LOG);
+      MSG = (r.v || 0) < 2 ? "Miles, trips, times and listing details are only saved on this device until the Google Sheet script is updated." : "";
+    }
     else if (r.ok) MSG = "The shared Sheet needs the updated script before the log can be shared (see setup note).";
     else MSG = "That team code didn't work.";
   } catch (e) { MSG = "Couldn't reach the shared Sheet; showing this device's copy."; }
@@ -126,56 +162,126 @@ function send(body) {
 }
 
 function totals(u) {
-  const sales = LOG.sales.filter(s => s.unit === u.id);
-  const sold = sales.reduce((a, s) => a + num(s.price), 0);
+  const items = LOG.sales.filter(s => s.unit === u.id), sales = items.filter(isSold);
+  const sold = sales.reduce((a, s) => a + num(s.price), 0), listed = items.length - sales.length;
   const cost = num(u.paid) + num(u.fees) + num(u.dump);
-  return {sales, sold, cost, profit: sold - cost, hrs: num(u.hours)};
+  return {items, sales, listed, listedAsk: items.filter(s => !isSold(s)).reduce((a, s) => a + num(s.ask), 0), sold, cost, profit: sold - cost, hrs: num(u.hours)};
 }
 
 function render() {
   const units = [...LOG.units].sort((a, b) => (b.bought || "").localeCompare(a.bought || ""));
+  if (!AUTOOPEN && units.length) { AUTOOPEN = true; units.slice(0, 2).forEach(u => OPEN.add(u.id)); }  // newest units start open
   let cost = 0, sold = 0, hrs = 0, nsales = 0;
-  for (const u of units) { const t = totals(u); cost += t.cost; sold += t.sold; hrs += t.hrs; nsales += t.sales.length; }
+  let miles = 0, trips = 0, ask = 0, nlisted = 0;
+  for (const u of units) { const t = totals(u); cost += t.cost; sold += t.sold; hrs += t.hrs; nsales += t.sales.length; miles += num(u.miles); trips += num(u.trips); ask += t.listedAsk; nlisted += t.listed; }
   const p = sold - cost;
   $("stats").innerHTML = `
     <div><b>${units.length}</b><span>units bought</span></div>
     <div><b>${money(cost)}</b><span>spent (bids, fees, dump)</span></div>
+    <div><b class="amber">${money(ask)}</b><span>for sale now (${nlisted} item${nlisted === 1 ? "" : "s"} listed)</span></div>
     <div><b>${money(sold)}</b><span>sold (${nsales} item${nsales === 1 ? "" : "s"})</span></div>
     <div><b class="${p >= 0 ? "pos" : "neg"}">${money(p)}</b><span>profit so far</span></div>
-    <div><b>${hrs ? money(p / hrs) : "–"}</b><span>per hour of work (${hrs} hrs)</span></div>`;
+    <div><b>${hrs ? money(p / hrs) : "–"}</b><span>per hour of work (${+hrs.toFixed(2)} hrs)</span></div>
+    <div><b>${(+miles.toFixed(1)).toLocaleString()}</b><span>miles driven (${trips} trip${trips === 1 ? "" : "s"})</span></div>`;
   if (!units.length) { $("units").innerHTML = `<p class="muted">No units yet. Log the first one above when you win it.</p>`; return; }
   $("units").innerHTML = units.map(u => {
     const t = totals(u);
-    const rows = t.sales.sort((a, b) => (a.date || "").localeCompare(b.date || "")).map(s => `<tr><td>${esc(s.date)}</td><td>${esc(s.item)}</td><td>${esc(s.where)}</td><td class="r">${money(num(s.price))}</td><td class="r"><button class="link" data-delsale="${esc(s.id)}">remove</button></td></tr>`).join("");
+    const fl = filt(u.id), shown = filterItems(t.items, fl), rows = itemRows(shown, fl.sort), ed = EDIT && EDIT.unit === u.id ? LOG.sales.find(x => x.id === EDIT.id) || {} : {};
+    const v = k => esc(ed[k] || "");
     return `<div class="unit ${OPEN.has(u.id) ? "open" : ""}" data-u="${esc(u.id)}">
       <div class="uhead" data-toggle="${esc(u.id)}">
         <div class="t"><b>${esc(u.facility || "Unit")}</b>${u.city ? " · " + esc(u.city) : ""}${u.size ? " · " + esc(u.size) : ""}
-          <div class="muted small">Won ${esc(u.bought)} for ${money(num(u.paid))}${u.by ? " · logged by " + esc(u.by) : ""} · ${t.sales.length} sold · tap for details</div></div>
+          <div class="muted small">Won ${esc(u.bought)} for ${money(num(u.paid))}${u.by ? " · logged by " + esc(u.by) : ""} · ${t.sales.length} sold${t.listed ? ` · ${t.listed} listed` : ""} · tap to ${OPEN.has(u.id) ? "close" : "open items"}</div></div>
         <div class="nums">
           <div><b>${money(t.cost)}</b><span>all-in cost</span></div>
+          <div><b class="amber">${money(t.listedAsk)}</b><span>for sale (${t.listed})</span></div>
           <div><b>${money(t.sold)}</b><span>sold</span></div>
           <div><b class="${t.profit >= 0 ? "pos" : "neg"}">${money(t.profit)}</b><span>profit</span></div>
           <div><b>${t.hrs ? money(t.profit / t.hrs) : "–"}</b><span>per hour</span></div>
         </div>
       </div>
       <div class="ubody">
-        <div class="muted small">Bid ${money(num(u.paid))} · fees ${money(num(u.fees))} · dump ${money(num(u.dump))} · ${t.hrs} hrs${u.link ? ` · <a href="${esc(u.link)}" target="_blank" rel="noopener">auction page</a>` : ""}</div>
+        <div class="muted small">Bid ${money(num(u.paid))} · fees ${money(num(u.fees))} · dump ${money(num(u.dump))} · ${t.hrs} hrs${u.trips ? ` · ${esc(u.trips)} trip${num(u.trips) === 1 ? "" : "s"}` : ""}${u.miles ? ` · ${esc(u.miles)} mi` : ""}${u.start || u.end ? ` · ${clock(u.start) || "?"}–${clock(u.end) || "?"}` : ""}${u.link ? ` · <a href="${esc(u.link)}" target="_blank" rel="noopener">auction page</a>` : ""}</div>
         ${u.notes ? `<p>${esc(u.notes)}</p>` : ""}
-        ${rows ? `<table><tr><th>Date</th><th>Item</th><th>Where</th><th class="r">Price</th><th></th></tr>${rows}</table>` : `<p class="muted">Nothing sold yet.</p>`}
-        <form class="form" data-sale="${esc(u.id)}" autocomplete="off">
-          <label>Item sold<input name="item" required placeholder="e.g. DeWalt drill set"></label>
-          <label>Sold for ($)<input name="price" type="number" min="0" step="0.01" required></label>
-          <label>Where<input name="where" list="wheres" placeholder="eBay, Marketplace…"></label>
-          <label>Date<input name="date" type="date" value="${today()}"></label>
-          <div><button class="primary" type="submit">Add sale</button></div>
+        <h3 class="ih">Items from this unit <span class="muted small">${t.listed} listed${t.listedAsk ? ` (asking ${money(t.listedAsk)})` : ""} · ${t.sales.length} sold for ${money(t.sold)}</span></h3>
+        ${t.items.length ? `<div class="ifilt" data-ifilt="${esc(u.id)}">
+          <label>Show<select data-f="status">${[["all", "All"], ["selling", "Still selling"], ["sold", "Sold"]].map(([k, l]) => `<option value="${k}" ${fl.status === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+          <label>Where<select data-f="where"><option value="">All</option>${WHERES.map(w => `<option ${fl.where === w ? "selected" : ""}>${w}</option>`).join("")}</select></label>
+          <label>Sort<select data-f="sort">${Object.entries(SORTS).map(([k, [l]]) => `<option value="${k}" ${fl.sort === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+          <span class="muted small">${shown.length === t.items.length ? "" : `showing ${shown.length} of ${t.items.length}`}</span>
+        </div>` : ""}
+        ${rows ? `<div class="scroll"><table>${ITEMHEAD}${rows}</table></div>` : t.items.length ? `<p class="muted small">No items match these filters.</p>` : ""}
+        <form class="iline" data-iform="${esc(u.id)}" autocomplete="off">
+          <input type="hidden" name="id" value="${v("id")}"><input type="hidden" name="listed" value="${v("listed")}"><input type="hidden" name="date" value="${v("date")}">
+          <label class="grow2">${ed.id ? (EDIT.sold ? "What did it net?" : "Edit item") : "Add an item"}<input name="item" required value="${v("item")}" placeholder="e.g. DeWalt 20V drill set"></label>
+          <label>Where<select name="where">${["", ...WHERES, ...(ed.where && !WHERES.includes(ed.where) ? [ed.where] : [])].map(w => `<option value="${esc(w)}" ${w === (ed.where || "") ? "selected" : ""}>${w ? esc(w) : "Pick…"}</option>`).join("")}</select></label>
+          <label class="grow2">Link to listing<input name="link" type="url" value="${v("link")}" placeholder="https://…"></label>
+          <label>Asking ($)<input name="ask" type="number" min="0" step="0.01" inputmode="decimal" value="${v("ask")}"></label>
+          <label>Net sold ($)<input name="price" type="number" min="0" step="0.01" inputmode="decimal" value="${v("price")}" placeholder="after fees" title="What you actually got after eBay/shipping fees. Leave blank while it's still listed."></label>
+          <div class="btns"><button class="primary" type="submit">${ed.id ? "Save" : "Add"}</button>${ed.id ? ` <button type="button" data-icancel="1">Cancel</button>` : ""}</div>
+          <details class="wide" ${ed.notes ? "open" : ""}><summary class="small muted">Notes (optional)</summary><textarea name="notes" rows="2" placeholder="condition, buyer, shipping, offers…">${v("notes")}</textarea></details>
         </form>
         <p style="margin-top:10px"><button class="link" data-edit="${esc(u.id)}">Edit unit</button> <button class="link" data-delunit="${esc(u.id)}">Delete unit</button></p>
       </div></div>`;
-  }).join("") + `<datalist id="wheres"><option>eBay</option><option>Facebook Marketplace</option><option>OfferUp</option><option>Craigslist</option><option>Garage sale</option><option>Kept it</option><option>Scrap</option></datalist>`;
+  }).join("");
 }
 
+const ITEMHEAD = `<tr><th>Item for sale</th><th>Where</th><th class="r">Asking</th><th class="r">Net sold</th><th></th></tr>`;
+const WHERES = ["Facebook", "eBay", "OfferUp", "Other"];
+const SITES = {"ebay": "eBay", "facebook": "Facebook", "fb.": "Facebook", "offerup": "OfferUp"};
+const siteName = u => { try { const h = new URL(u).hostname; const k = Object.keys(SITES).find(k => h.includes(k)); return k ? SITES[k] : "Other"; } catch (e) { return "Other"; } };
+// Per-unit filters, remembered on this device.
+let FILT = LS.get("ll_ifilt", {});
+const filt = id => ({status: "all", where: "", sort: "new", ...(FILT[id] || {})});
+const whereOf = s => WHERES.includes(s.where) ? s.where : "Other";
+const SORTS = {
+  new: ["Newest first", (a, b) => (b.date || b.listed || "").localeCompare(a.date || a.listed || "")],
+  old: ["Oldest first", (a, b) => (a.date || a.listed || "").localeCompare(b.date || b.listed || "")],
+  selling: ["Still selling first", (a, b) => isSold(a) - isSold(b)],
+  az: ["Item A–Z", (a, b) => (a.item || "").localeCompare(b.item || "")],
+  ask: ["Asking, high to low", (a, b) => num(b.ask) - num(a.ask)],
+  net: ["Net sold, high to low", (a, b) => num(b.price) * isSold(b) - num(a.price) * isSold(a)],
+};
+const filterItems = (list, f) => list.filter(s => (f.status === "all" || (f.status === "sold") === isSold(s)) && (!f.where || whereOf(s) === f.where));
+function itemRows(list, sort) {
+  return [...list].sort(SORTS.new[1]).sort((SORTS[sort] || SORTS.new)[1]).map(s => {
+    const sold = isSold(s), days = s.listed ? Math.round((Date.parse(sold && s.date ? s.date : today()) - Date.parse(s.listed)) / 864e5) : null;
+    const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
+    return `<tr class="${sold ? "soldrow" : ""}"><td>${esc(s.item)}${s.notes ? `<div class="sub">${esc(s.notes)}</div>` : ""}</td>
+      <td>${where}${days != null && days >= 0 ? `<div class="sub">${days} day${days === 1 ? "" : "s"}${sold ? " to sell" : " listed"}</div>` : ""}</td>
+      <td class="r">${s.ask ? money(num(s.ask)) : "–"}</td>
+      <td class="r">${sold ? `<b class="pos">${money(num(s.price))}</b>` : `<span class="badge listed">LISTED</span>`}</td>
+      <td class="r">${sold ? "" : `<button class="link" data-sold="${esc(s.id)}">sold!</button> `}<button class="link" data-editsale="${esc(s.id)}">edit</button> <button class="link" data-delsale="${esc(s.id)}">remove</button></tr>`;
+  }).join("");
+}
+
+let EDIT = null, AUTOOPEN = false;  // {unit, id, sold}: the item being edited, shown in that unit's line
+function editItem(id, sold) {
+  const s = LOG.sales.find(x => x.id === id); if (!s) return;
+  EDIT = {unit: s.unit, id, sold}; OPEN.add(s.unit); render();
+  const f = document.querySelector(`[data-iform="${CSS.escape(s.unit)}"]`);
+  if (f) { f.scrollIntoView({behavior: "smooth", block: "center"}); (sold ? f.price : f.item).focus(); }
+}
+document.addEventListener("submit", e => {
+  const f = e.target.closest("[data-iform]"); if (!f) return;
+  e.preventDefault();
+  const row = Object.fromEntries(new FormData(f));
+  row.unit = f.dataset.iform;
+  row.where = row.where.trim(); row.link = row.link.trim();
+  if (!row.where && row.link) row.where = siteName(row.link);
+  row.status = row.price !== "" ? "sold" : "listed";
+  row.listed = row.listed || today();
+  row.date = row.status === "sold" ? row.date || today() : "";
+  row.id = row.id || newId();
+  const i = LOG.sales.findIndex(s => s.id === row.id);
+  if (i >= 0) LOG.sales[i] = {...LOG.sales[i], ...row}; else LOG.sales.push(row);
+  send({action: "logsave", sheet: "Sales", row});
+  EDIT = null; render();
+  const again = document.querySelector(`[data-iform="${CSS.escape(row.unit)}"] [name=item]`); if (again) again.focus();
+});
+
 function resetForm() {
-  const f = $("uform"); f.reset(); f.id.value = ""; f.bought.value = today();
+  const f = $("uform"); f.reset(); f.id.value = ""; f.bought.value = today(); HOURS_TYPED = false; hoursHint();
   $("formtitle").textContent = "Log a unit we won"; $("ucancel").hidden = true;
 }
 
@@ -192,16 +298,24 @@ $("uform").addEventListener("submit", e => {
   resetForm(); render();
 });
 $("ucancel").addEventListener("click", resetForm);
-
-document.addEventListener("submit", e => {
-  const f = e.target.closest("[data-sale]"); if (!f) return;
-  e.preventDefault();
-  const row = {...Object.fromEntries(new FormData(f)), id: newId(), unit: f.dataset.sale};
-  LOG.sales.push(row);
-  send({action: "logsave", sheet: "Sales", row});
-  render();
-  const again = document.querySelector(`[data-sale="${CSS.escape(row.unit)}"] [name=item]`); if (again) again.focus();
+document.addEventListener("change", e => {
+  const box = e.target.closest("[data-ifilt]"); if (!box || !e.target.dataset.f) return;
+  const id = box.dataset.ifilt; FILT[id] = {...filt(id), [e.target.dataset.f]: e.target.value}; LS.set("ll_ifilt", FILT); render();
 });
+
+// Start/end time fills in hours (time on site x 2 of you) until someone types hours themselves.
+let HOURS_TYPED = false;
+function hoursHint() {
+  const f = $("uform"), h = span(f.start.value, f.end.value);
+  $("hhint").textContent = h ? `Clean-out took ${+h.toFixed(2)} hrs, so ${+(h * 2).toFixed(2)} hrs for both of you. Add sorting and listing time to Hours as you go.` : "";
+  return h;
+}
+$("uform").addEventListener("input", e => {
+  const f = $("uform");
+  if (e.target.name === "hours") HOURS_TYPED = e.target.value !== "";
+  if (e.target.name === "start" || e.target.name === "end") { const h = hoursHint(); if (h && !HOURS_TYPED) f.hours.value = +(h * 2).toFixed(2); }
+});
+
 
 document.addEventListener("click", e => {
   const d = e.target.closest("[data-toggle]");
@@ -209,7 +323,8 @@ document.addEventListener("click", e => {
   const ed = e.target.closest("[data-edit]");
   if (ed) {
     const u = LOG.units.find(u => u.id === ed.dataset.edit), f = $("uform");
-    for (const k of ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "hours", "link", "notes"]) f[k].value = u[k] || "";
+    for (const k of ["id", "bought", "facility", "city", "size", "paid", "fees", "dump", "miles", "trips", "start", "end", "hours", "link", "notes"]) f[k].value = u[k] || "";
+    HOURS_TYPED = !!u.hours; hoursHint();
     $("formtitle").textContent = "Edit unit"; $("ucancel").hidden = false; f.scrollIntoView({behavior: "smooth"}); return;
   }
   const du = e.target.closest("[data-delunit]");
@@ -219,8 +334,12 @@ document.addEventListener("click", e => {
     LOG.units = LOG.units.filter(u => u.id !== id); LOG.sales = LOG.sales.filter(s => s.unit !== id);
     send({action: "logdel", sheet: "Units", id}); render(); return;
   }
+  if (e.target.closest("[data-icancel]")) { EDIT = null; render(); return; }
+  const ms = e.target.closest("[data-sold]"); if (ms) { editItem(ms.dataset.sold, true); return; }
+  const es = e.target.closest("[data-editsale]"); if (es) { editItem(es.dataset.editsale, false); return; }
   const ds = e.target.closest("[data-delsale]");
-  if (ds) { const id = ds.dataset.delsale; LOG.sales = LOG.sales.filter(s => s.id !== id); send({action: "logdel", sheet: "Sales", id}); render(); return; }
+  if (ds) { if (ds.dataset.sure !== "1") { ds.dataset.sure = "1"; ds.textContent = "tap again to remove"; return; }
+    const id = ds.dataset.delsale; LOG.sales = LOG.sales.filter(s => s.id !== id); send({action: "logdel", sheet: "Sales", id}); render(); return; }
   if (e.target.id === "tjoin") {
     const code = $("tcode").value.trim(), name = $("tname").value;
     if (!code || !name) return;
