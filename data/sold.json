@@ -992,6 +992,33 @@
   "url": "https://bid13.com/node/344892",
   "zip_code": "98382"
  },
+ "bid13:344893": {
+  "address": "511 E. Washington St. , Sequim, WA, 98382",
+  "checked": "2026-12-10T14:45+00:00",
+  "city": "Sequim",
+  "contents": "Furniture, Household, Mattress, Suitcase, Curio Cabinet, Vintage, Lumber, Pottery, Glass Cabinet, Display Cabinet, Sleigh bed, estate lot, wood bed, barrel planter, mystery bags",
+  "current_bid": null,
+  "distance_mi": 67.4,
+  "ended": true,
+  "ends_at": "2026-12-09T22:40:00-08:00",
+  "facility": "Larroc Smart Storage",
+  "final": 25.0,
+  "first_seen": "2026-12-03T14:45+00:00",
+  "image_url": null,
+  "lat": 48.0881,
+  "lon": -123.1198,
+  "photos": [],
+  "source": "bid13",
+  "source_id": "344893",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "Unit 411",
+  "url": "https://bid13.com/node/344893",
+  "zip_code": "98382"
+ },
  "bid13:344894": {
   "address": "511 E. Washington St. , Sequim, WA, 98382",
   "checked": "2026-12-10T06:45+00:00",
