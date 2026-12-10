@@ -99,7 +99,6 @@ summary{cursor:pointer}
   <h2 style="margin-top:20px">Our units</h2>
   <div id="units"><p class="muted">Loading…</p></div>
   <p class="muted small">Profit = what sold items brought in after fees − winning bid − fees − dump costs. Per hour = profit ÷ hours. Everything is also saved in the "Units" and "Sales" tabs of the shared Google Sheet, so you can fix things or pull numbers for taxes there.</p>
-<datalist id="wheres"><option>eBay</option><option>Facebook Marketplace</option><option>Facebook group</option><option>OfferUp</option><option>Craigslist</option><option>Mercari</option><option>Garage sale</option><option>Kept it</option><option>Scrap</option></datalist>
 </main>
 <script>
 const $ = id => document.getElementById(id);
@@ -203,7 +202,7 @@ function render() {
         <form class="iline" data-iform="${esc(u.id)}" autocomplete="off">
           <input type="hidden" name="id" value="${v("id")}"><input type="hidden" name="listed" value="${v("listed")}"><input type="hidden" name="date" value="${v("date")}">
           <label class="grow2">${ed.id ? (EDIT.sold ? "What did it net?" : "Edit item") : "Add an item"}<input name="item" required value="${v("item")}" placeholder="e.g. DeWalt 20V drill set"></label>
-          <label>Where<input name="where" list="wheres" value="${v("where")}" placeholder="pick or type"></label>
+          <label>Where<select name="where">${["", ...WHERES, ...(ed.where && !WHERES.includes(ed.where) ? [ed.where] : [])].map(w => `<option value="${esc(w)}" ${w === (ed.where || "") ? "selected" : ""}>${w ? esc(w) : "Pick…"}</option>`).join("")}</select></label>
           <label class="grow2">Link to listing<input name="link" type="url" value="${v("link")}" placeholder="https://…"></label>
           <label>Asking ($)<input name="ask" type="number" min="0" step="0.01" inputmode="decimal" value="${v("ask")}"></label>
           <label>Net sold ($)<input name="price" type="number" min="0" step="0.01" inputmode="decimal" value="${v("price")}" placeholder="after fees" title="What you actually got after eBay/shipping fees. Leave blank while it's still listed."></label>
@@ -216,8 +215,9 @@ function render() {
 }
 
 const ITEMHEAD = `<tr><th>Item for sale</th><th>Where</th><th class="r">Asking</th><th class="r">Net sold</th><th></th></tr>`;
-const SITES = {"ebay": "eBay", "facebook": "Marketplace", "offerup": "OfferUp", "craigslist": "Craigslist", "mercari": "Mercari", "poshmark": "Poshmark", "etsy": "Etsy"};
-const siteName = u => { try { const h = new URL(u).hostname.replace(/^www\./, ""); const k = Object.keys(SITES).find(k => h.includes(k)); return k ? SITES[k] : h; } catch (e) { return "link"; } };
+const WHERES = ["Facebook", "eBay", "OfferUp", "Other"];
+const SITES = {"ebay": "eBay", "facebook": "Facebook", "fb.": "Facebook", "offerup": "OfferUp"};
+const siteName = u => { try { const h = new URL(u).hostname; const k = Object.keys(SITES).find(k => h.includes(k)); return k ? SITES[k] : "Other"; } catch (e) { return "Other"; } };
 function itemRows(list) {
   return [...list].sort((a, b) => (b.date || b.listed || "").localeCompare(a.date || a.listed || "")).map(s => {
     const sold = isSold(s), days = s.listed ? Math.round((Date.parse(sold && s.date ? s.date : today()) - Date.parse(s.listed)) / 864e5) : null;
