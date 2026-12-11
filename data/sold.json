@@ -72665,6 +72665,46 @@
   "url": "https://www.storagetreasures.com/auctions/wa/lakewood/7026550",
   "zip_code": null
  },
+ "storagetreasures:7026639": {
+  "address": null,
+  "bid1": 70.0,
+  "bid1_at": "2026-12-11T15:48+00:00",
+  "bid24": 50.0,
+  "bid24_at": "2026-12-10T16:45+00:00",
+  "bid3": 60.0,
+  "bid3_at": "2026-12-11T07:39+00:00",
+  "bid8": 60.0,
+  "bid8_at": "2026-12-11T07:39+00:00",
+  "checked": "2026-12-11T17:45+00:00",
+  "city": "Renton",
+  "contents": "pressure washer, end table, step stool",
+  "current_bid": 70.0,
+  "distance_mi": 14.4,
+  "ended": true,
+  "ends_at": "2026-12-11T17:10:00+00:00",
+  "facility": "Sunset Highway Self-St...",
+  "final": 70.0,
+  "first_seen": "2026-12-03T00:47+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/3/8/9/7/thumb.jpg",
+  "lat": 47.4792,
+  "lon": -122.1694,
+  "nbids": 7,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/3/8/9/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/3/8/9/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/8/3/8/9/9/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7026639",
+  "state": "WA",
+  "tags": [
+   "washer"
+  ],
+  "tries": 1,
+  "unit_size": "5 x 5",
+  "url": "https://www.storagetreasures.com/auctions/wa/renton/7026639",
+  "zip_code": null
+ },
  "storagetreasures:7026772": {
   "address": null,
   "bid1": 20.0,
