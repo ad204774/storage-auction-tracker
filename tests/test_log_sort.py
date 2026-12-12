@@ -88,6 +88,12 @@ def test_header_sorting_never_saves_or_sends(page):
     click(page, "Net sold")
     assert names(page)[:2] == ["Bravo ladder", "Delta saw"]
 
+    click(page, "Date listed")  # newest listed first
+    assert names(page) == ["Charlie lamp", "Alpha drill", "Delta saw", "Bravo ladder"]
+    assert "Dec 10" in page.locator("[data-u='u1'] table tr:nth-child(2) td:nth-child(3)").inner_text()
+    click(page, "Date listed")
+    assert names(page) == ["Bravo ladder", "Delta saw", "Alpha drill", "Charlie lamp"]
+
     click(page, "Where")
     click(page, "Where")
     click(page, "days")
