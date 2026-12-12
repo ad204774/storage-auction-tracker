@@ -45,7 +45,7 @@ label input,label textarea{width:100%}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0 12px}
 th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:left}
 th{font-size:12px;color:var(--muted);font-weight:600}
-.r{text-align:right;white-space:nowrap}
+.r{text-align:right;white-space:nowrap} .nowrap{white-space:nowrap}
 .warn{background:var(--warn);color:var(--warn-ink);border-radius:8px;padding:8px 12px;margin:12px 0;font-size:14px}
 .status{font-size:13px;color:var(--muted)}
 .tabs{display:flex;gap:6px;margin:8px 0}
@@ -246,6 +246,7 @@ const COLS = {
   item: ["Item for sale", "az", "za", "az"],
   where: ["Where", "where_az", "where_za", "where_az"],
   days: ["days", "days_lo", "days_hi", "days_hi"],
+  listed: ["Date listed", "listed_old", "listed_new", "listed_new"],
   ask: ["Asking", "ask_lo", "ask", "ask"],
   net: ["Net sold", "net_lo", "net", "net"],
 };
@@ -254,7 +255,7 @@ function sortBtn(uid, col, sort) {
   const next = on ? (sort === up ? down : up) : first;
   return `<button type="button" class="sorth${on ? " on" : ""}" data-isort="${esc(uid)}" data-key="${next}" title="Sort by ${label.toLowerCase()}">${label}<span class="ar">${on ? (sort === up ? "▲" : "▼") : "↕"}</span></button>`;
 }
-const itemHead = (uid, sort) => `<tr><th>${sortBtn(uid, "item", sort)}</th><th>${sortBtn(uid, "where", sort)} · ${sortBtn(uid, "days", sort)}</th><th class="r">${sortBtn(uid, "ask", sort)}</th><th class="r">${sortBtn(uid, "net", sort)}</th><th></th></tr>`;
+const itemHead = (uid, sort) => `<tr><th>${sortBtn(uid, "item", sort)}</th><th>${sortBtn(uid, "where", sort)} · ${sortBtn(uid, "days", sort)}</th><th>${sortBtn(uid, "listed", sort)}</th><th class="r">${sortBtn(uid, "ask", sort)}</th><th class="r">${sortBtn(uid, "net", sort)}</th><th></th></tr>`;
 const WHERES = ["Facebook", "eBay", "OfferUp", "Other"];
 const SITES = {"ebay": "eBay", "facebook": "Facebook", "fb.": "Facebook", "offerup": "OfferUp"};
 const siteName = u => { try { const h = new URL(u).hostname; const k = Object.keys(SITES).find(k => h.includes(k)); return k ? SITES[k] : "Other"; } catch (e) { return "Other"; } };
@@ -265,6 +266,10 @@ const whereOf = s => WHERES.includes(s.where) ? s.where : "Other";
 // Sort by a number; items without one (no asking price, not sold yet…) always go to the bottom.
 function blanksLast(get, dir) { return (a, b) => { const x = get(a), y = get(b); return x == null ? (y == null ? 0 : 1) : y == null ? -1 : dir * (x - y); }; }
 const daysOf = s => { if (!s.listed) return null; const d = Math.round((Date.parse(isSold(s) && s.date ? s.date : today()) - Date.parse(s.listed)) / 864e5); return d >= 0 ? d : null; };
+// Date listed = the day the item was added to the log (set automatically then; shown, never changed here).
+const listedDay = s => /^\d{4}-\d{2}-\d{2}/.test(s.listed || "") ? s.listed.slice(0, 10) : "";
+const listedTime = s => { const d = listedDay(s); return d ? Date.parse(d) : null; };
+const shortDate = d => { const [y, m, n] = d.split("-").map(Number); return new Date(y, m - 1, n).toLocaleDateString(undefined, {month: "short", day: "numeric", ...(y !== new Date().getFullYear() ? {year: "numeric"} : {})}); };
 const SORTS = {
   new: ["Newest first", (a, b) => (b.date || b.listed || "").localeCompare(a.date || a.listed || "")],
   old: ["Oldest first", (a, b) => (a.date || a.listed || "").localeCompare(b.date || b.listed || "")],
@@ -275,6 +280,8 @@ const SORTS = {
   where_za: ["Where Z–A", (a, b) => whereOf(b).localeCompare(whereOf(a))],
   days_hi: ["Days listed/to sell, most first", blanksLast(s => daysOf(s), -1)],
   days_lo: ["Days listed/to sell, fewest first", blanksLast(s => daysOf(s), 1)],
+  listed_new: ["Date listed, newest first", blanksLast(s => listedTime(s), -1)],
+  listed_old: ["Date listed, oldest first", blanksLast(s => listedTime(s), 1)],
   ask: ["Asking, high to low", blanksLast(s => s.ask ? num(s.ask) : null, -1)],
   ask_lo: ["Asking, low to high", blanksLast(s => s.ask ? num(s.ask) : null, 1)],
   net: ["Net sold, high to low", blanksLast(s => isSold(s) ? num(s.price) : null, -1)],
@@ -287,6 +294,7 @@ function itemRows(list, sort) {
     const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
     return `<tr class="${sold ? "soldrow" : ""}"><td>${esc(s.item)}${s.notes ? `<div class="sub">${esc(s.notes)}</div>` : ""}</td>
       <td>${where}${days != null && days >= 0 ? `<div class="sub">${days} day${days === 1 ? "" : "s"}${sold ? " to sell" : " listed"}</div>` : ""}</td>
+      <td class="nowrap">${listedDay(s) ? shortDate(listedDay(s)) : `<span class="muted">–</span>`}</td>
       <td class="r">${s.ask ? money(num(s.ask)) : "–"}</td>
       <td class="r">${sold ? `<b class="pos">${money(num(s.price))}</b>` : `<span class="badge listed">LISTED</span>`}</td>
       <td class="r">${sold ? "" : `<button class="link" data-sold="${esc(s.id)}">sold!</button> `}<button class="link" data-editsale="${esc(s.id)}">edit</button> <button class="link" data-delsale="${esc(s.id)}">remove</button></tr>`;
