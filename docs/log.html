@@ -59,7 +59,7 @@ td .sub{font-size:12px;color:var(--muted)} td a{color:var(--accent)}
 .iline .wide{flex:1 1 100%} .iline textarea{width:100%}
 summary{cursor:pointer}
 tr.soldrow td{background:rgba(45,106,79,.2)}
-tr.gnext td{border-bottom:1px dashed var(--line)} tr.gsub td{padding-top:2px}
+tr.gnext td{border-bottom:0} tr.gsub td{padding-top:2px}
 tr.downrow td{background:rgba(178,58,46,.12)} .badge.down{background:var(--bad);color:#fff}
 @media (prefers-color-scheme:dark){tr.soldrow td{background:rgba(111,191,143,.15)}}
 .ifilt{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:6px 0}
@@ -325,7 +325,7 @@ function itemRow(s, i, n, group) {
   const sold = isSold(s), days = daysOf(s), soldAt = group.find(x => x !== s && isSold(x));
   const takeDown = !sold && soldAt, multi = group.length > 1;
   const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
-  const title = i === 0 ? `${esc(s.item)}${multi ? `<div class="sub">listed on ${group.length} sites</div>` : ""}` : `<span class="muted">↳</span>`;
+  const title = i === 0 ? `${esc(s.item)}${multi ? `<div class="sub">listed on ${group.length} sites</div>` : ""}` : "";
   const status = sold ? `<b class="pos">${money(num(s.price))}</b>`
     : takeDown ? `<span class="badge down" title="This item sold on ${esc(whereOf(soldAt))}. Take this listing down, then remove it here or mark it sold.">SOLD ON ${esc(whereOf(soldAt).toUpperCase())} · TAKE DOWN</span>`
     : `<span class="badge listed">LISTED</span>`;

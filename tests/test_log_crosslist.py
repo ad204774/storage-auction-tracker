@@ -40,7 +40,7 @@ def test_cross_listed_items_group_without_changing_rows(page):
     # the bunny title shows once, with its second site on a line underneath
     assert titles.count("Cast Iron Bunny - Hooks") + titles.count("cast iron bunny -  hooks") == 1
     i = next(n for n, t in enumerate(titles) if t.lower().startswith("cast iron bunny"))
-    assert "listed on 2 sites" in r[i][0] and titles[i + 1] == "↳"
+    assert "listed on 2 sites" in r[i][0] and titles[i + 1] == ""  # second site: no title, no arrow
     # Libbys Box sold on eBay, so the Facebook line says to take it down (and is NOT changed to sold)
     down = [x for x in r if "TAKE DOWN" in x[2]]
     assert len(down) == 1 and down[0][1].startswith("Facebook") and "SOLD ON EBAY" in down[0][2]
@@ -51,8 +51,11 @@ def test_cross_listed_items_group_without_changing_rows(page):
     # sorting keeps each item's sites together
     for label in ["Asking", "Asking", "Item for sale", "Date listed", "Net sold"]:
         page.locator("[data-u='u1'] th button.sorth", has_text=label).click()
+        subs = page.eval_on_selector_all(ROWS, "trs => trs.map(tr => tr.classList.contains('gsub'))")
         t = [x[0].split("\n")[0] for x in rows(page)]
-        assert t[t.index("↳") - 1].lower().startswith(("cast iron bunny", "libbys box"))
+        for n, sub in enumerate(subs):  # every site line sits right under its item's titled line
+            if sub:
+                assert t[n] == "" and t[n - 1].lower().startswith(("cast iron bunny", "libbys box"))
 
     # opening "+ site" and cancelling writes nothing
     page.locator("[data-alsolist='b1']").click()
