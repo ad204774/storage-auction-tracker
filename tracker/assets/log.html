@@ -140,12 +140,23 @@ async function load() {
     const r = await fetch(URL_ + "?log=1&key=" + encodeURIComponent(t.key), {cache: "no-store"}).then(r => r.json());
     if (r.ok && r.units) {
       LOGOK = true;
-      const mine = Object.fromEntries(LOG.units.map(u => [u.id, u]));
-      const units = (r.v || 0) >= 2 ? r.units : r.units.map(u => ({...(mine[u.id] || {}), ...u}));  // old script drops new fields: keep this device's
-      const mys = Object.fromEntries(LOG.sales.map(x => [x.id, x]));
-      const sales = (r.v || 0) >= 2 ? (r.sales || []) : (r.sales || []).map(x => ({...(mys[x.id] || {}), ...x}));
-      LOG = {units, sales}; LS.set("ll_log", LOG);
-      MSG = (r.v || 0) < 2 ? "Miles, trips, times and listing details are only saved on this device until the Google Sheet script is updated." : "";
+      if (LOG.units.length || LOG.sales.length) LS.set("ll_backup", {at: new Date().toISOString(), log: LOG});  // last copy before the Sheet's replaces it
+      const seen = new Set(LS.get("ll_seen", [])), old = (r.v || 0) < 2;
+      // Sheet rows win; this device's rows the Sheet has never had (typed before joining, or a save that didn't
+      // reach it) are kept and uploaded. A row the Sheet had before and doesn't now was deleted by the partner.
+      const merge = (remote, local) => {
+        const mine = Object.fromEntries(local.map(x => [x.id, x])), have = new Set(remote.map(x => x.id));
+        const extra = local.filter(x => x.id && !have.has(x.id) && !seen.has(x.id));
+        return [remote.map(x => old ? {...(mine[x.id] || {}), ...x} : x).concat(extra), extra];  // old script drops new fields: keep this device's
+      };
+      const [units, upU] = merge(r.units, LOG.units), [sales, upS] = merge(r.sales || [], LOG.sales);
+      r.units.concat(r.sales || []).forEach(x => seen.add(x.id));
+      LOG = {units, sales}; LS.set("ll_log", LOG); LS.set("ll_seen", [...seen]);
+      MSG = old ? "Miles, trips, times and listing details are only saved on this device until the Google Sheet script is updated." : "";
+      if (upU.length || upS.length) {
+        Promise.all(upU.map(row => send({action: "logsave", sheet: "Units", row})))
+          .then(() => Promise.all(upS.map(row => send({action: "logsave", sheet: "Sales", row}))));
+      }
     }
     else if (r.ok) MSG = "The shared Sheet needs the updated script before the log can be shared (see setup note).";
     else MSG = "That team code didn't work.";
