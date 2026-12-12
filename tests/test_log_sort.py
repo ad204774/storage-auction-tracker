@@ -5,15 +5,8 @@ sends anything: it loads log.html with a fake shared Sheet, clicks every sortabl
 Sort dropdown), and checks that no POST goes to the Sheet and the saved log is byte-for-byte the same.
 """
 import json
-import os
-from pathlib import Path
 
 import pytest
-
-sync_api = pytest.importorskip("playwright.sync_api")
-
-PAGE = Path(__file__).resolve().parent.parent / "tracker" / "assets" / "log.html"
-SITE, SCRIPT = "https://site.test/", "https://script.test/exec"
 
 UNIT = {"id": "u1", "bought": "2026-12-09", "facility": "Test Storage", "paid": "100"}
 SALES = [
@@ -25,34 +18,8 @@ SALES = [
 
 
 @pytest.fixture
-def page():
-    with sync_api.sync_playwright() as p:
-        try:
-            browser = p.chromium.launch(executable_path=os.environ.get("PW_CHROMIUM") or None)
-        except Exception as e:  # no browser installed on this machine
-            pytest.skip(f"chromium not available: {e}")
-        pg = browser.new_page()
-        pg.posts = []
-
-        def handle(route, request):
-            url = request.url
-            if request.method == "POST":
-                pg.posts.append(request.post_data)
-                return route.fulfill(json={"ok": True})
-            if url.startswith(SITE + "log.html"):
-                return route.fulfill(body=PAGE.read_text(), content_type="text/html")
-            if url.startswith(SITE + "auctions.json"):
-                return route.fulfill(json={"notes_url": SCRIPT})
-            if url.startswith(SCRIPT):
-                return route.fulfill(json={"ok": True, "v": 2, "units": [UNIT], "sales": SALES})
-            return route.fulfill(status=404, body="")
-
-        pg.route("**/*", handle)
-        pg.add_init_script("localStorage.setItem('ll_team', JSON.stringify('code')); localStorage.setItem('ll_name', JSON.stringify('Gimp'));")
-        pg.goto(SITE + "log.html")
-        pg.wait_for_selector("text=Bravo ladder")
-        yield pg
-        browser.close()
+def page(log_page):
+    return log_page([UNIT], SALES, "Bravo ladder")
 
 
 def names(pg):
