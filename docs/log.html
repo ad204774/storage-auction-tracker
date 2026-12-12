@@ -62,6 +62,8 @@ tr.soldrow td{background:rgba(45,106,79,.2)}
 @media (prefers-color-scheme:dark){tr.soldrow td{background:rgba(111,191,143,.15)}}
 .ifilt{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:6px 0}
 .ifilt label{flex-direction:row;align-items:center;gap:5px} .ifilt select{padding:4px 6px;font-size:13px}
+th button.sorth{background:none;border:0;padding:2px 0;font:inherit;color:inherit;cursor:pointer;white-space:nowrap}
+th button.sorth:hover,th button.sorth.on{color:var(--ink,#222)} th button.sorth .ar{opacity:.35;font-size:11px;margin-left:2px} th button.sorth.on .ar{opacity:1}
 .ih{font:700 15px/1.3 Georgia,serif;margin:14px 0 4px} .ih span{font:12px -apple-system,Segoe UI,Roboto,sans-serif}
 .ubody .iline{background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:10px;margin-top:6px}
 .uhead .open-hint{font-size:12px}
@@ -221,7 +223,7 @@ function render() {
           <label>Sort<select data-f="sort">${Object.entries(SORTS).map(([k, [l]]) => `<option value="${k}" ${fl.sort === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
           <span class="muted small">${shown.length === t.items.length ? "" : `showing ${shown.length} of ${t.items.length}`}</span>
         </div>` : ""}
-        ${rows ? `<div class="scroll"><table>${ITEMHEAD}${rows}</table></div>` : t.items.length ? `<p class="muted small">No items match these filters.</p>` : ""}
+        ${rows ? `<div class="scroll"><table>${itemHead(u.id, fl.sort)}${rows}</table></div>` : t.items.length ? `<p class="muted small">No items match these filters.</p>` : ""}
         <form class="iline" data-iform="${esc(u.id)}" autocomplete="off">
           <input type="hidden" name="id" value="${v("id")}"><input type="hidden" name="listed" value="${v("listed")}"><input type="hidden" name="date" value="${v("date")}">
           <label class="grow2">${ed.id ? (EDIT.sold ? "What did it net?" : "Edit item") : "Add an item"}<input name="item" required value="${v("item")}" placeholder="e.g. DeWalt 20V drill set"></label>
@@ -237,7 +239,22 @@ function render() {
   }).join("");
 }
 
-const ITEMHEAD = `<tr><th>Item for sale</th><th>Where</th><th class="r">Asking</th><th class="r">Net sold</th><th></th></tr>`;
+// Clickable column headers. Sorting only changes the order on screen (and remembers the choice on this
+// device in ll_ifilt); it never edits, saves or sends any item. tests/test_log_sort.py checks that.
+// Each column: [label, sort key for ▲, sort key for ▼, key used on first click]
+const COLS = {
+  item: ["Item for sale", "az", "za", "az"],
+  where: ["Where", "where_az", "where_za", "where_az"],
+  days: ["days", "days_lo", "days_hi", "days_hi"],
+  ask: ["Asking", "ask_lo", "ask", "ask"],
+  net: ["Net sold", "net_lo", "net", "net"],
+};
+function sortBtn(uid, col, sort) {
+  const [label, up, down, first] = COLS[col], on = sort === up || sort === down;
+  const next = on ? (sort === up ? down : up) : first;
+  return `<button type="button" class="sorth${on ? " on" : ""}" data-isort="${esc(uid)}" data-key="${next}" title="Sort by ${label.toLowerCase()}">${label}<span class="ar">${on ? (sort === up ? "▲" : "▼") : "↕"}</span></button>`;
+}
+const itemHead = (uid, sort) => `<tr><th>${sortBtn(uid, "item", sort)}</th><th>${sortBtn(uid, "where", sort)} · ${sortBtn(uid, "days", sort)}</th><th class="r">${sortBtn(uid, "ask", sort)}</th><th class="r">${sortBtn(uid, "net", sort)}</th><th></th></tr>`;
 const WHERES = ["Facebook", "eBay", "OfferUp", "Other"];
 const SITES = {"ebay": "eBay", "facebook": "Facebook", "fb.": "Facebook", "offerup": "OfferUp"};
 const siteName = u => { try { const h = new URL(u).hostname; const k = Object.keys(SITES).find(k => h.includes(k)); return k ? SITES[k] : "Other"; } catch (e) { return "Other"; } };
@@ -245,18 +262,28 @@ const siteName = u => { try { const h = new URL(u).hostname; const k = Object.ke
 let FILT = LS.get("ll_ifilt", {});
 const filt = id => ({status: "all", where: "", sort: "new", ...(FILT[id] || {})});
 const whereOf = s => WHERES.includes(s.where) ? s.where : "Other";
+// Sort by a number; items without one (no asking price, not sold yet…) always go to the bottom.
+function blanksLast(get, dir) { return (a, b) => { const x = get(a), y = get(b); return x == null ? (y == null ? 0 : 1) : y == null ? -1 : dir * (x - y); }; }
+const daysOf = s => { if (!s.listed) return null; const d = Math.round((Date.parse(isSold(s) && s.date ? s.date : today()) - Date.parse(s.listed)) / 864e5); return d >= 0 ? d : null; };
 const SORTS = {
   new: ["Newest first", (a, b) => (b.date || b.listed || "").localeCompare(a.date || a.listed || "")],
   old: ["Oldest first", (a, b) => (a.date || a.listed || "").localeCompare(b.date || b.listed || "")],
   selling: ["Still selling first", (a, b) => isSold(a) - isSold(b)],
   az: ["Item A–Z", (a, b) => (a.item || "").localeCompare(b.item || "")],
-  ask: ["Asking, high to low", (a, b) => num(b.ask) - num(a.ask)],
-  net: ["Net sold, high to low", (a, b) => num(b.price) * isSold(b) - num(a.price) * isSold(a)],
+  za: ["Item Z–A", (a, b) => (b.item || "").localeCompare(a.item || "")],
+  where_az: ["Where A–Z", (a, b) => whereOf(a).localeCompare(whereOf(b))],
+  where_za: ["Where Z–A", (a, b) => whereOf(b).localeCompare(whereOf(a))],
+  days_hi: ["Days listed/to sell, most first", blanksLast(s => daysOf(s), -1)],
+  days_lo: ["Days listed/to sell, fewest first", blanksLast(s => daysOf(s), 1)],
+  ask: ["Asking, high to low", blanksLast(s => s.ask ? num(s.ask) : null, -1)],
+  ask_lo: ["Asking, low to high", blanksLast(s => s.ask ? num(s.ask) : null, 1)],
+  net: ["Net sold, high to low", blanksLast(s => isSold(s) ? num(s.price) : null, -1)],
+  net_lo: ["Net sold, low to high", blanksLast(s => isSold(s) ? num(s.price) : null, 1)],
 };
 const filterItems = (list, f) => list.filter(s => (f.status === "all" || (f.status === "sold") === isSold(s)) && (!f.where || whereOf(s) === f.where));
 function itemRows(list, sort) {
   return [...list].sort(SORTS.new[1]).sort((SORTS[sort] || SORTS.new)[1]).map(s => {
-    const sold = isSold(s), days = s.listed ? Math.round((Date.parse(sold && s.date ? s.date : today()) - Date.parse(s.listed)) / 864e5) : null;
+    const sold = isSold(s), days = daysOf(s);
     const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
     return `<tr class="${sold ? "soldrow" : ""}"><td>${esc(s.item)}${s.notes ? `<div class="sub">${esc(s.notes)}</div>` : ""}</td>
       <td>${where}${days != null && days >= 0 ? `<div class="sub">${days} day${days === 1 ? "" : "s"}${sold ? " to sell" : " listed"}</div>` : ""}</td>
@@ -329,6 +356,8 @@ $("uform").addEventListener("input", e => {
 
 
 document.addEventListener("click", e => {
+  const hs = e.target.closest("[data-isort]");  // column header: display order only, nothing is saved or sent
+  if (hs) { const id = hs.dataset.isort; FILT[id] = {...filt(id), sort: hs.dataset.key}; LS.set("ll_ifilt", FILT); render(); return; }
   const d = e.target.closest("[data-toggle]");
   if (d && !e.target.closest("a,button")) { const id = d.dataset.toggle; OPEN.has(id) ? OPEN.delete(id) : OPEN.add(id); render(); return; }
   const ed = e.target.closest("[data-edit]");
