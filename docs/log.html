@@ -325,7 +325,7 @@ function itemRow(s, i, n, group) {
   const sold = isSold(s), days = daysOf(s), soldAt = group.find(x => x !== s && isSold(x));
   const takeDown = !sold && soldAt, multi = group.length > 1;
   const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
-  const title = i === 0 ? `${esc(s.item)}${multi ? `<div class="sub">listed on ${group.length} sites</div>` : ""}` : `<span class="muted">↳</span>`;
+  const title = i === 0 ? `${esc(s.item)}${multi ? `<div class="sub">listed on ${group.length} sites</div>` : ""}` : "";
   const status = sold ? `<b class="pos">${money(num(s.price))}</b>`
     : takeDown ? `<span class="badge down" title="This item sold on ${esc(whereOf(soldAt))}. Take this listing down, then remove it here or mark it sold.">SOLD ON ${esc(whereOf(soldAt).toUpperCase())} · TAKE DOWN</span>`
     : `<span class="badge listed">LISTED</span>`;
