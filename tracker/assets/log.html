@@ -59,6 +59,8 @@ td .sub{font-size:12px;color:var(--muted)} td a{color:var(--accent)}
 .iline .wide{flex:1 1 100%} .iline textarea{width:100%}
 summary{cursor:pointer}
 tr.soldrow td{background:rgba(45,106,79,.2)}
+tr.gnext td{border-bottom:1px dashed var(--line)} tr.gsub td{padding-top:2px}
+tr.downrow td{background:rgba(178,58,46,.12)} .badge.down{background:var(--bad);color:#fff}
 @media (prefers-color-scheme:dark){tr.soldrow td{background:rgba(111,191,143,.15)}}
 .ifilt{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin:6px 0}
 .ifilt label{flex-direction:row;align-items:center;gap:5px} .ifilt select{padding:4px 6px;font-size:13px}
@@ -176,9 +178,17 @@ function send(body) {
 
 function totals(u) {
   const items = LOG.sales.filter(s => s.unit === u.id), sales = items.filter(isSold);
-  const sold = sales.reduce((a, s) => a + num(s.price), 0), listed = items.length - sales.length;
-  const cost = num(u.paid) + num(u.fees) + num(u.dump);
-  return {items, sales, listed, listedAsk: items.filter(s => !isSold(s)).reduce((a, s) => a + num(s.ask), 0), sold, cost, profit: sold - cost, hrs: num(u.hours)};
+  const sold = sales.reduce((a, s) => a + num(s.price), 0), cost = num(u.paid) + num(u.fees) + num(u.dump);
+  // An item listed on several sites counts once (at its highest asking price); once one of them sells, the rest are "take down".
+  const gk = groupsOf(items), byG = {};
+  for (const s of items) (byG[gk[s.id]] = byG[gk[s.id]] || []).push(s);
+  let listed = 0, listedAsk = 0, takedown = 0;
+  for (const m of Object.values(byG)) {
+    const open = m.filter(s => !isSold(s)); if (!open.length) continue;
+    if (open.length < m.length) { takedown += open.length; continue; }
+    listed++; listedAsk += Math.max(...open.map(s => num(s.ask)));
+  }
+  return {items, sales, listed, listedAsk, takedown, sold, cost, profit: sold - cost, hrs: num(u.hours)};
 }
 
 function render() {
@@ -199,7 +209,7 @@ function render() {
   if (!units.length) { $("units").innerHTML = `<p class="muted">No units yet. Log the first one above when you win it.</p>`; return; }
   $("units").innerHTML = units.map(u => {
     const t = totals(u);
-    const fl = filt(u.id), shown = filterItems(t.items, fl), rows = itemRows(shown, fl.sort), ed = EDIT && EDIT.unit === u.id ? LOG.sales.find(x => x.id === EDIT.id) || {} : {};
+    const fl = filt(u.id), shown = filterItems(t.items, fl), rows = itemRows(shown, fl.sort, t.items), ed = EDIT && EDIT.unit === u.id ? LOG.sales.find(x => x.id === EDIT.id) || {} : ALSO && ALSO.unit === u.id ? ALSO : {};
     const v = k => esc(ed[k] || "");
     return `<div class="unit ${OPEN.has(u.id) ? "open" : ""}" data-u="${esc(u.id)}">
       <div class="uhead" data-toggle="${esc(u.id)}">
@@ -216,7 +226,7 @@ function render() {
       <div class="ubody">
         <div class="muted small">Bid ${money(num(u.paid))} · fees ${money(num(u.fees))} · dump ${money(num(u.dump))} · ${t.hrs} hrs${u.trips ? ` · ${esc(u.trips)} trip${num(u.trips) === 1 ? "" : "s"}` : ""}${u.miles ? ` · ${esc(u.miles)} mi` : ""}${u.start || u.end ? ` · ${clock(u.start) || "?"}–${clock(u.end) || "?"}` : ""}${u.link ? ` · <a href="${esc(u.link)}" target="_blank" rel="noopener">auction page</a>` : ""}</div>
         ${u.notes ? `<p>${esc(u.notes)}</p>` : ""}
-        <h3 class="ih">Items from this unit <span class="muted small">${t.listed} listed${t.listedAsk ? ` (asking ${money(t.listedAsk)})` : ""} · ${t.sales.length} sold for ${money(t.sold)}</span></h3>
+        <h3 class="ih">Items from this unit <span class="muted small">${t.listed} listed${t.listedAsk ? ` (asking ${money(t.listedAsk)})` : ""} · ${t.sales.length} sold for ${money(t.sold)}${t.takedown ? ` · <b class="neg">${t.takedown} to take down</b>` : ""}</span></h3>
         ${t.items.length ? `<div class="ifilt" data-ifilt="${esc(u.id)}">
           <label>Show<select data-f="status">${[["all", "All"], ["selling", "Still selling"], ["sold", "Sold"]].map(([k, l]) => `<option value="${k}" ${fl.status === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
           <label>Where<select data-f="where"><option value="">All</option>${WHERES.map(w => `<option ${fl.where === w ? "selected" : ""}>${w}</option>`).join("")}</select></label>
@@ -226,12 +236,12 @@ function render() {
         ${rows ? `<div class="scroll"><table>${itemHead(u.id, fl.sort)}${rows}</table></div>` : t.items.length ? `<p class="muted small">No items match these filters.</p>` : ""}
         <form class="iline" data-iform="${esc(u.id)}" autocomplete="off">
           <input type="hidden" name="id" value="${v("id")}"><input type="hidden" name="listed" value="${v("listed")}"><input type="hidden" name="date" value="${v("date")}">
-          <label class="grow2">${ed.id ? (EDIT.sold ? "What did it net?" : "Edit item") : "Add an item"}<input name="item" required value="${v("item")}" placeholder="e.g. DeWalt 20V drill set"></label>
+          <label class="grow2">${ed.id ? (EDIT.sold ? "What did it net?" : "Edit item") : ed === ALSO ? "Also list it on another site" : "Add an item"}<input name="item" required value="${v("item")}" placeholder="e.g. DeWalt 20V drill set"></label>
           <label>Where<select name="where">${["", ...WHERES, ...(ed.where && !WHERES.includes(ed.where) ? [ed.where] : [])].map(w => `<option value="${esc(w)}" ${w === (ed.where || "") ? "selected" : ""}>${w ? esc(w) : "Pick…"}</option>`).join("")}</select></label>
           <label class="grow2">Link to listing<input name="link" type="url" value="${v("link")}" placeholder="https://…"></label>
           <label>Asking ($)<input name="ask" type="number" min="0" step="0.01" inputmode="decimal" value="${v("ask")}"></label>
           <label>Net sold ($)<input name="price" type="number" min="0" step="0.01" inputmode="decimal" value="${v("price")}" placeholder="after fees" title="What you actually got after eBay/shipping fees. Leave blank while it's still listed."></label>
-          <div class="btns"><button class="primary" type="submit">${ed.id ? "Save" : "Add"}</button>${ed.id ? ` <button type="button" data-icancel="1">Cancel</button>` : ""}</div>
+          <div class="btns"><button class="primary" type="submit">${ed.id ? "Save" : "Add"}</button>${ed.id || ed === ALSO ? ` <button type="button" data-icancel="1">Cancel</button>` : ""}</div>
           <details class="wide" ${ed.notes ? "open" : ""}><summary class="small muted">Notes (optional)</summary><textarea name="notes" rows="2" placeholder="condition, buyer, shipping, offers…">${v("notes")}</textarea></details>
         </form>
         <p style="margin-top:10px"><button class="link" data-edit="${esc(u.id)}">Edit unit</button> <button class="link" data-delunit="${esc(u.id)}">Delete unit</button></p>
@@ -288,23 +298,59 @@ const SORTS = {
   net_lo: ["Net sold, low to high", blanksLast(s => isSold(s) ? num(s.price) : null, 1)],
 };
 const filterItems = (list, f) => list.filter(s => (f.status === "all" || (f.status === "sold") === isSold(s)) && (!f.where || whereOf(s) === f.where));
-function itemRows(list, sort) {
-  return [...list].sort(SORTS.new[1]).sort((SORTS[sort] || SORTS.new)[1]).map(s => {
-    const sold = isSold(s), days = daysOf(s);
-    const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
-    return `<tr class="${sold ? "soldrow" : ""}"><td>${esc(s.item)}${s.notes ? `<div class="sub">${esc(s.notes)}</div>` : ""}</td>
+// One item, several sites: rows with the same title in the same unit show as one item with a line per site.
+// This is display only; every row stays exactly as saved. Two rows with the same title on the SAME site are
+// treated as two separate items (e.g. two identical boxes both on eBay).
+const titleKey = s => String(s.item || "").trim().toLowerCase().replace(/\s+/g, " ");
+function groupsOf(items) {  // row id -> group key, worked out from ALL of a unit's rows so filters don't change it
+  const g = {}, sites = {};
+  const ordered = [...items].sort((a, b) => (a.listed || "").localeCompare(b.listed || "") || String(a.id).localeCompare(String(b.id)));
+  for (const s of ordered) {
+    const t = titleKey(s), w = whereOf(s); let n = 0;
+    while (sites[t + "#" + n] && sites[t + "#" + n].has(w)) n++;
+    const k = t + "#" + n; (sites[k] = sites[k] || new Set()).add(w); g[s.id] = k;
+  }
+  return g;
+}
+function itemRows(list, sort, all) {
+  const gk = groupsOf(all || list), members = {};
+  for (const s of all || list) (members[gk[s.id]] = members[gk[s.id]] || []).push(s);
+  const order = [], shown = {};
+  for (const s of [...list].sort(SORTS.new[1]).sort((SORTS[sort] || SORTS.new)[1])) {
+    const k = gk[s.id]; if (!shown[k]) { shown[k] = []; order.push(k); } shown[k].push(s);
+  }
+  return order.map(k => shown[k].map((s, i) => itemRow(s, i, shown[k].length, members[k])).join("")).join("");
+}
+function itemRow(s, i, n, group) {
+  const sold = isSold(s), days = daysOf(s), soldAt = group.find(x => x !== s && isSold(x));
+  const takeDown = !sold && soldAt, multi = group.length > 1;
+  const where = s.link ? `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.where || siteName(s.link))} ↗</a>` : esc(s.where);
+  const title = i === 0 ? `${esc(s.item)}${multi ? `<div class="sub">listed on ${group.length} sites</div>` : ""}` : `<span class="muted">↳</span>`;
+  const status = sold ? `<b class="pos">${money(num(s.price))}</b>`
+    : takeDown ? `<span class="badge down" title="This item sold on ${esc(whereOf(soldAt))}. Take this listing down, then remove it here or mark it sold.">SOLD ON ${esc(whereOf(soldAt).toUpperCase())} · TAKE DOWN</span>`
+    : `<span class="badge listed">LISTED</span>`;
+  const also = i === 0 && !group.some(isSold) ? `<button class="link" data-alsolist="${esc(s.id)}" title="Add a line for the same item on another site">+ site</button> ` : "";
+  return `<tr class="${sold ? "soldrow" : ""}${takeDown ? " downrow" : ""}${i < n - 1 ? " gnext" : ""}${i ? " gsub" : ""}"><td>${title}${s.notes ? `<div class="sub">${esc(s.notes)}</div>` : ""}</td>
       <td>${where}${days != null && days >= 0 ? `<div class="sub">${days} day${days === 1 ? "" : "s"}${sold ? " to sell" : " listed"}</div>` : ""}</td>
       <td class="nowrap">${listedDay(s) ? shortDate(listedDay(s)) : `<span class="muted">–</span>`}</td>
       <td class="r">${s.ask ? money(num(s.ask)) : "–"}</td>
-      <td class="r">${sold ? `<b class="pos">${money(num(s.price))}</b>` : `<span class="badge listed">LISTED</span>`}</td>
-      <td class="r">${sold ? "" : `<button class="link" data-sold="${esc(s.id)}">sold!</button> `}<button class="link" data-editsale="${esc(s.id)}">edit</button> <button class="link" data-delsale="${esc(s.id)}">remove</button></tr>`;
-  }).join("");
+      <td class="r">${status}</td>
+      <td class="r">${also}${sold ? "" : `<button class="link" data-sold="${esc(s.id)}">sold!</button> `}<button class="link" data-editsale="${esc(s.id)}">edit</button> <button class="link" data-delsale="${esc(s.id)}">remove</button></tr>`;
+}
+
+// "+ site": opens the add form pre-filled with the same title, so the new listing gets its own NEW row.
+let ALSO = null;
+function alsoList(id) {
+  const s = LOG.sales.find(x => x.id === id); if (!s) return;
+  EDIT = null; ALSO = {unit: s.unit, item: s.item, ask: s.ask}; OPEN.add(s.unit); render();
+  const f = document.querySelector(`[data-iform="${CSS.escape(s.unit)}"]`);
+  if (f) { f.scrollIntoView({behavior: "smooth", block: "center"}); f.where.focus(); }
 }
 
 let EDIT = null, AUTOOPEN = false;  // {unit, id, sold}: the item being edited, shown in that unit's line
 function editItem(id, sold) {
   const s = LOG.sales.find(x => x.id === id); if (!s) return;
-  EDIT = {unit: s.unit, id, sold}; OPEN.add(s.unit); render();
+  EDIT = {unit: s.unit, id, sold}; ALSO = null; OPEN.add(s.unit); render();
   const f = document.querySelector(`[data-iform="${CSS.escape(s.unit)}"]`);
   if (f) { f.scrollIntoView({behavior: "smooth", block: "center"}); (sold ? f.price : f.item).focus(); }
 }
@@ -322,7 +368,7 @@ document.addEventListener("submit", e => {
   const i = LOG.sales.findIndex(s => s.id === row.id);
   if (i >= 0) LOG.sales[i] = {...LOG.sales[i], ...row}; else LOG.sales.push(row);
   send({action: "logsave", sheet: "Sales", row});
-  EDIT = null; render();
+  EDIT = null; ALSO = null; render();
   const again = document.querySelector(`[data-iform="${CSS.escape(row.unit)}"] [name=item]`); if (again) again.focus();
 });
 
@@ -382,7 +428,8 @@ document.addEventListener("click", e => {
     LOG.units = LOG.units.filter(u => u.id !== id); LOG.sales = LOG.sales.filter(s => s.unit !== id);
     send({action: "logdel", sheet: "Units", id}); render(); return;
   }
-  if (e.target.closest("[data-icancel]")) { EDIT = null; render(); return; }
+  if (e.target.closest("[data-icancel]")) { EDIT = null; ALSO = null; render(); return; }
+  const al = e.target.closest("[data-alsolist]"); if (al) { alsoList(al.dataset.alsolist); return; }
   const ms = e.target.closest("[data-sold]"); if (ms) { editItem(ms.dataset.sold, true); return; }
   const es = e.target.closest("[data-editsale]"); if (es) { editItem(es.dataset.editsale, false); return; }
   const ds = e.target.closest("[data-delsale]");
