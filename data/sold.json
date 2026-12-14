@@ -1556,6 +1556,33 @@
   "url": "https://bid13.com/node/346176",
   "zip_code": "98264"
  },
+ "bid13:346521": {
+  "address": "3007 Rucker Ave , Everett, WA, 98201",
+  "checked": "2026-12-14T21:45+00:00",
+  "city": "Everett",
+  "contents": "Books, Bins, Pictures, Tools, Stereo, Records, Hats, Film, Americanflags, Serveware, Propellers, Digi Lume",
+  "current_bid": null,
+  "distance_mi": 32.4,
+  "ended": true,
+  "ends_at": "2026-12-14T13:00:00-08:00",
+  "facility": "Express Storage",
+  "final": 310.0,
+  "first_seen": "2026-12-07T17:46+00:00",
+  "image_url": null,
+  "lat": 47.9884,
+  "lon": -122.2006,
+  "photos": [],
+  "source": "bid13",
+  "source_id": "346521",
+  "state": "WA",
+  "tags": [
+   "tools"
+  ],
+  "tries": 1,
+  "unit_size": "Unit 100",
+  "url": "https://bid13.com/node/346521",
+  "zip_code": "98201"
+ },
  "storagetreasures:6836659": {
   "address": null,
   "bid1": 10.0,
@@ -75549,6 +75576,49 @@
   "tries": 1,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/mountlake%20terrace/7030359",
+  "zip_code": null
+ },
+ "storagetreasures:7030748": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-14T19:45+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-13T20:45+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-14T17:45+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-14T10:01+00:00",
+  "checked": "2026-12-14T21:45+00:00",
+  "city": "Seattle",
+  "contents": "Miscellaneous household goods, tools, automotive battery, shelving, cleaning supplies, and debris.",
+  "current_bid": 10.0,
+  "distance_mi": 20.7,
+  "ended": true,
+  "ends_at": "2026-12-14T20:59:00+00:00",
+  "facility": "CubeSmart #3603",
+  "final": 10.0,
+  "first_seen": "2026-12-03T22:45+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/3/thumb.jpg",
+  "lat": 47.5991,
+  "lon": -122.3322,
+  "nbids": 1,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/1/3/9/0/9/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7030748",
+  "state": "WA",
+  "tags": [
+   "tools"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 15",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/7030748",
   "zip_code": null
  },
  "storagetreasures:7030997": {
