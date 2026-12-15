@@ -128,7 +128,7 @@
   "address": null,
   "unit_size": "10 x 15",
   "contents": "totes, tables, couch, tool box, boxes, dvd player, kitchen appliances, weight bar, ring light",
-  "current_bid": 50.0,
+  "current_bid": 80.0,
   "ends_at": "2026-12-15T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/3/9/7/5/7/thumb.jpg",
   "lat": 47.1556,
@@ -163,7 +163,7 @@
   "address": null,
   "unit_size": "5 x 5",
   "contents": "collectable toy, leggos (bamboo, Orchid, camera, gameboy sets), littlest petshop, Wall mirror x2,  j...",
-  "current_bid": 160.0,
+  "current_bid": 170.0,
   "ends_at": "2026-12-15T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/0/0/7/4/5/5/thumb.jpg",
   "lat": 47.1556,
@@ -592,7 +592,7 @@
   "address": null,
   "unit_size": "10 x 15",
   "contents": "Boxes, Totes, Tool Box, Electrical Cord, Backpack, Thermos', Clothing & Shoes, Camp Chair(s), Sleepi...",
-  "current_bid": 60.0,
+  "current_bid": 70.0,
   "ends_at": "2026-12-15T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/9/9/6/1/3/thumb.jpg",
   "lat": 45.6544,
@@ -739,7 +739,7 @@
   "address": null,
   "unit_size": "10 x 25",
   "contents": "Clothing, Boxes, Lawn Mower, Furniture",
-  "current_bid": 30.0,
+  "current_bid": 80.0,
   "ends_at": "2026-12-15T18:45:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/8/0/4/0/8/thumb.jpg",
   "lat": 47.1556,
@@ -849,7 +849,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "Cabinet, Shelving, Totes",
-  "current_bid": 60.0,
+  "current_bid": 100.0,
   "ends_at": "2026-12-15T19:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/8/5/3/1/5/thumb.jpg",
   "lat": 47.1556,
@@ -878,7 +878,7 @@
   "address": null,
   "unit_size": "5 x 7",
   "contents": "Chair, Tote, Furniture",
-  "current_bid": 30.0,
+  "current_bid": 40.0,
   "ends_at": "2026-12-15T19:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/8/5/2/6/6/thumb.jpg",
   "lat": 47.1556,
@@ -2330,7 +2330,7 @@
   "unit_size": "7 x 8",
   "contents": "flag, signs, 2 storage containers, portable speaker, wicker basket",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:15:00+00:00",
+  "ends_at": "2026-12-15T21:14:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/9/0/thumb.jpg",
   "lat": 47.5991,
   "lon": -122.3322,
@@ -2359,7 +2359,7 @@
   "unit_size": "5 x 9",
   "contents": "tools, tires, clothes, shoes, propane tanks, chairs, table, hangers, carts, luggage, boxes, bags, tv",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:15:00+00:00",
+  "ends_at": "2026-12-15T21:14:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/6/6/thumb.jpg",
   "lat": 47.2126,
   "lon": -122.4658,
@@ -2399,7 +2399,7 @@
   "unit_size": "10 x 10",
   "contents": "Tools, locking chests, decorations, boxes, totes, automotive items, yard tools.",
   "current_bid": 100.0,
-  "ends_at": "2026-12-15T21:15:00+00:00",
+  "ends_at": "2026-12-15T21:14:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/5/5/thumb.jpg",
   "lat": 47.3813,
   "lon": -122.2117,
@@ -2431,7 +2431,7 @@
   "unit_size": "10 x 7",
   "contents": "Household Goods, Furnishings, and Garage Essentials",
   "current_bid": 50.0,
-  "ends_at": "2026-12-15T21:15:00+00:00",
+  "ends_at": "2026-12-15T21:14:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/0/0/thumb.jpg",
   "lat": 47.4792,
   "lon": -122.1694,
@@ -2460,7 +2460,7 @@
   "unit_size": "10 x 15",
   "contents": "Boxes, Totes, Golf Clubs, Boards",
   "current_bid": 80.0,
-  "ends_at": "2026-12-15T21:15:00+00:00",
+  "ends_at": "2026-12-15T21:14:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/4/4/0/6/7/thumb.jpg",
   "lat": 47.0327,
   "lon": -122.8884,
@@ -2487,7 +2487,7 @@
   "unit_size": "5 x 10",
   "contents": "Shoes, tools, suitcase,toolbox, bags, mirror, artwork, clothes,fireplace",
   "current_bid": 30.0,
-  "ends_at": "2026-12-15T21:20:00+00:00",
+  "ends_at": "2026-12-15T21:19:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/8/3/thumb.jpg",
   "lat": 47.2126,
   "lon": -122.4658,
@@ -2523,7 +2523,7 @@
   "unit_size": "5 x 6",
   "contents": "LINE ROPE, PORTABLE A/C UNIT, DRESSER, LAMP",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:20:00+00:00",
+  "ends_at": "2026-12-15T21:19:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/2/3/thumb.jpg",
   "lat": 47.5991,
   "lon": -122.3322,
@@ -2553,7 +2553,7 @@
   "unit_size": "5 x 10",
   "contents": "Furniture",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:20:00+00:00",
+  "ends_at": "2026-12-15T21:19:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/7/0/thumb.jpg",
   "lat": 47.4225,
   "lon": -120.3036,
@@ -2582,7 +2582,7 @@
   "unit_size": "5 x 5",
   "contents": "Totes, Suitcases, Bags. Crates, Vase,Toolboxes, Blankets,Home Decor.",
   "current_bid": 40.0,
-  "ends_at": "2026-12-15T21:20:00+00:00",
+  "ends_at": "2026-12-15T21:19:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/0/9/thumb.jpg",
   "lat": 47.4792,
   "lon": -122.1694,
@@ -2613,7 +2613,7 @@
   "unit_size": "10 x 25",
   "contents": "Mini Fridge, Filing Cabinet, roofing fabric, pet kennel, mattress, wood",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:20:00+00:00",
+  "ends_at": "2026-12-15T21:19:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/0/8/1/thumb.jpg",
   "lat": 47.4792,
   "lon": -122.1694,
@@ -2638,7 +2638,7 @@
   "unit_size": "10 x 5",
   "contents": "Boxes, luggage, kitchen appliances, wall art, rug, furniture, sleeping bag and toys",
   "current_bid": 40.0,
-  "ends_at": "2026-12-15T21:20:00+00:00",
+  "ends_at": "2026-12-15T21:19:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/0/3/0/thumb.jpg",
   "lat": 47.4792,
   "lon": -122.1694,
@@ -2674,7 +2674,7 @@
   "unit_size": "10 x 7",
   "contents": "Ikea Cart, Ikea Boxes, and Rug",
   "current_bid": 180.0,
-  "ends_at": "2026-12-15T21:25:00+00:00",
+  "ends_at": "2026-12-15T21:24:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/1/9/thumb.jpg",
   "lat": 47.4792,
   "lon": -122.1694,
@@ -2706,7 +2706,7 @@
   "unit_size": "5 x 5",
   "contents": "Lamp and boxes",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:25:00+00:00",
+  "ends_at": "2026-12-15T21:24:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/0/3/9/thumb.jpg",
   "lat": 47.4792,
   "lon": -122.1694,
@@ -2729,8 +2729,8 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "household goods, clothes, helmet, car jack, purses, tools, dartboard, furniture, christmas/holiday, ...",
-  "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:25:00+00:00",
+  "current_bid": 40.0,
+  "ends_at": "2026-12-15T21:24:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/1/9/6/thumb.jpg",
   "lat": 47.2126,
   "lon": -122.4658,
@@ -2770,7 +2770,7 @@
   "unit_size": "5 x 6",
   "contents": "suitcase, tools, boxes, laptop, backpack, speaker, clothing",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:25:00+00:00",
+  "ends_at": "2026-12-15T21:24:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/2/9/thumb.jpg",
   "lat": 47.5991,
   "lon": -122.3322,
@@ -2803,7 +2803,7 @@
   "unit_size": "5 x 5",
   "contents": "Fan, cleaning supplies, blankets, clothes, boxes, workout equipment.",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:25:00+00:00",
+  "ends_at": "2026-12-15T21:24:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/1/thumb.jpg",
   "lat": 47.3813,
   "lon": -122.2117,
@@ -2831,7 +2831,7 @@
   "unit_size": "6 x 9",
   "contents": "Garage Essentials, motors,boxes,swamp cooler,gas can,chairs,totes, ramps, folding table",
   "current_bid": 140.0,
-  "ends_at": "2026-12-15T21:25:00+00:00",
+  "ends_at": "2026-12-15T21:24:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/4/3/0/thumb.jpg",
   "lat": 46.5931,
   "lon": -120.6093,
@@ -2863,7 +2863,7 @@
   "unit_size": "4 x 4",
   "contents": "tray, work boots, lid",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:30:00+00:00",
+  "ends_at": "2026-12-15T21:29:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/2/0/7/thumb.jpg",
   "lat": 47.2126,
   "lon": -122.4658,
@@ -2888,7 +2888,7 @@
   "unit_size": "5 x 10",
   "contents": "Outdoor items, bags, clothes, tackle box.",
   "current_bid": 10.0,
-  "ends_at": "2026-12-15T21:30:00+00:00",
+  "ends_at": "2026-12-15T21:29:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/4/9/3/7/7/thumb.jpg",
   "lat": 47.3813,
   "lon": -122.2117,
@@ -3926,7 +3926,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "Totes, Boxes, Boots, Bags, Pillow, Appliances, Clothes, Luggage, Misc. items",
-  "current_bid": 30.0,
+  "current_bid": 50.0,
   "ends_at": "2026-12-16T18:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/1/5/9/4/0/thumb.jpg",
   "lat": 47.2126,
@@ -4174,7 +4174,7 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "Shop Vac, Heavy Equipment, Tires",
-  "current_bid": 190.0,
+  "current_bid": 200.0,
   "ends_at": "2026-12-16T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/1/4/6/5/7/1/thumb.jpg",
   "lat": 45.6544,
@@ -4862,7 +4862,7 @@
   "address": null,
   "unit_size": "10 x 5",
   "contents": "Furniture",
-  "current_bid": 10.0,
+  "current_bid": 20.0,
   "ends_at": "2026-12-16T20:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/6/4/1/5/2/thumb.jpg",
   "lat": 47.0426,
@@ -5719,7 +5719,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "Boxes",
-  "current_bid": 30.0,
+  "current_bid": 40.0,
   "ends_at": "2026-12-17T17:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/0/1/2/5/1/thumb.jpg",
   "lat": 47.4448,
@@ -5835,7 +5835,7 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "Nesco 30-cup coffee urn (boxed), 2 boxed glass drink dispenser sets with stands, box of DVDs, artifi...",
-  "current_bid": 50.0,
+  "current_bid": 130.0,
   "ends_at": "2026-12-17T18:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/7/9/1/6/thumb.jpg",
   "lat": 46.5931,
@@ -6908,7 +6908,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "Many Totes, Boxes and Bags of Misc. Collectors Items, (Marvel), Metal shelving rack, Christmas Deco",
-  "current_bid": 3070.0,
+  "current_bid": 3080.0,
   "ends_at": "2026-12-17T21:05:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/8/0/4/7/2/thumb.jpg",
   "lat": 47.9376,
@@ -28379,7 +28379,7 @@
   "address": null,
   "unit_size": "10 x 20",
   "contents": "Toys!, Boxes / Bags / Totes",
-  "current_bid": 10.0,
+  "current_bid": 20.0,
   "ends_at": "2026-12-24T03:10:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/2/0/2/2/8/thumb.jpg",
   "lat": 47.2126,
@@ -29283,7 +29283,17 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/4/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/5/7/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29306,7 +29316,17 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/6/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/6/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/6/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/6/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/6/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/3/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29329,7 +29349,17 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/7/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/8/2/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29353,7 +29383,18 @@
    "tools",
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/2/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/3/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/3/1/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29430,7 +29471,16 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/4/9/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/0/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29604,7 +29654,13 @@
   "distance_mi": 40.7,
   "first_seen": "2026-12-15T01:48+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/1/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/1/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/1/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/1/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29682,7 +29738,13 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/4/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/4/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/4/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/4/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/4/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29705,7 +29767,18 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/5/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/5/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/5/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/5/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/5/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29794,7 +29867,16 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/5/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/5/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/5/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/5/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/5/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/5/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/6/1/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29817,7 +29899,13 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/9/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/9/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/9/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/9/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/9/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29840,7 +29928,15 @@
   "tags": [
    "tools"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/5/8/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29863,7 +29959,15 @@
   "tags": [
    "electronics"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/3/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/3/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/3/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/3/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/3/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/3/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/4/0/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29886,7 +29990,16 @@
   "tags": [
    "tools"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/0/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/1/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -29940,7 +30053,15 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/0/9/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30018,7 +30139,15 @@
   "distance_mi": 40.7,
   "first_seen": "2026-12-15T01:48+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/6/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/6/7/6/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30039,7 +30168,14 @@
   "distance_mi": 36.5,
   "first_seen": "2026-12-15T01:48+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/7/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/7/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/7/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/8/2/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30060,7 +30196,15 @@
   "distance_mi": 36.5,
   "first_seen": "2026-12-15T01:48+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/2/7/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30171,7 +30315,18 @@
   "tags": [
    "tools"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/4/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/4/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/5/7/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30196,7 +30351,16 @@
    "compressor",
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/8/1/9/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30219,7 +30383,17 @@
   "tags": [
    "electronics"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/0/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/5/7/1/4/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30270,7 +30444,16 @@
   "tags": [
    "furniture"
   ],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/1/8/8/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -30317,7 +30500,13 @@
   "distance_mi": 36.5,
   "first_seen": "2026-12-15T01:48+00:00",
   "tags": [],
-  "photos": []
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/1/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/1/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/1/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/1/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/4/6/2/1/4/giant.jpg"
+  ]
  },
  {
   "source": "storagetreasures",
@@ -33329,7 +33518,7 @@
   "unit_size": "10 x 10",
   "contents": "Unit appears to have tires, wheel ramps, broom, bags, boxes, mattress, kid car.",
   "current_bid": 10.0,
-  "ends_at": "2027-01-11T20:59:00+00:00",
+  "ends_at": "2027-01-11T21:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/0/9/6/6/6/thumb.jpg",
   "lat": 47.2126,
   "lon": -122.4658,
@@ -33358,7 +33547,7 @@
   "unit_size": "5 x 5",
   "contents": "Unit appears to have clothes, clothes rack, mirror, bag and bin.",
   "current_bid": 10.0,
-  "ends_at": "2027-01-11T20:59:00+00:00",
+  "ends_at": "2027-01-11T21:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/1/0/3/7/8/thumb.jpg",
   "lat": 47.2126,
   "lon": -122.4658,
@@ -33384,7 +33573,7 @@
   "unit_size": "10 x 20",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Tools, Toys",
   "current_bid": 10.0,
-  "ends_at": "2027-01-26T18:49:00+00:00",
+  "ends_at": "2027-01-26T18:50:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/9/6/5/4/7/thumb.jpg",
   "lat": 45.7907,
   "lon": -122.5318,
