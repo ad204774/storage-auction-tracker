@@ -131,6 +131,23 @@ function logHead_(sh) {
   return n ? sh.getRange(1, 1, 1, n).getValues()[0].map(String) : [];
 }
 
+// One line per row removed on the site: when, who, which tab, the main details, and the whole row
+// (as text) so it can be pasted back. The site never reads this tab; it's only for looking things up.
+function logRemoved_(tab, cols, vals, by) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName("Removed");
+  if (!sh) {
+    sh = ss.insertSheet("Removed");
+    sh.getRange("A:Z").setNumberFormat("@");
+    sh.appendRow(["removed", "by", "tab", "item or unit", "sold for", "asking", "where", "status", "date sold", "link", "whole row"]);
+    sh.setFrozenRows(1);
+  }
+  const o = {};
+  cols.forEach((c, k) => { if (c) o[c] = vals[k] instanceof Date ? vals[k].toISOString() : String(vals[k] ?? ""); });
+  sh.appendRow([Utilities.formatDate(new Date(), Session.getScriptTimeZone(), "yyyy-MM-dd h:mm a"), String(by || ""), tab, o.item || o.facility || "", o.price || o.paid || "",
+                o.ask || "", o.where || o.city || "", o.status || "", o.date || o.bought || "", o.link || "", JSON.stringify(o)]);
+}
+
 function logRows_(name) {
   const sh = logSheet_(name), cols = logHead_(sh), tz = Session.getScriptTimeZone();
   return sh.getDataRange().getValues().slice(1).filter(r => r[0]).map(r => {
@@ -163,11 +180,15 @@ function logWrite_(b) {
     const ids = last > 0 ? sh.getRange(1, 1, last, 1).getValues().map(r => String(r[0])) : [];
     const i = ids.indexOf(String(b.row && b.row.id || b.id));
     if (b.action === "logdel") {
-      if (i > 0) sh.deleteRow(i + 1);
+      // Removed rows are copied to the "Removed" tab first, so nothing is ever lost for good.
+      if (i > 0) { logRemoved_(b.sheet, cols, sh.getRange(i + 1, 1, 1, cols.length).getValues()[0], b.by); sh.deleteRow(i + 1); }
       if (b.sheet === "Units") {  // a unit's sales go with it
-        const s = logSheet_("Sales"), sl = s.getLastRow();
+        const s = logSheet_("Sales"), sl = s.getLastRow(), scols = logHead_(s);
         const units = sl > 0 ? s.getRange(1, 2, sl, 1).getValues().map(r => String(r[0])) : [];
-        for (let j = units.length - 1; j > 0; j--) if (units[j] === String(b.id)) s.deleteRow(j + 1);
+        for (let j = units.length - 1; j > 0; j--) if (units[j] === String(b.id)) {
+          logRemoved_("Sales", scols, s.getRange(j + 1, 1, 1, scols.length).getValues()[0], b.by);
+          s.deleteRow(j + 1);
+        }
       }
       return {ok: true};
     }
