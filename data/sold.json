@@ -1425,7 +1425,7 @@
  },
  "bid13:345707": {
   "address": "1480 ne Fairgrounds rd, Bremerton, WA, 98311",
-  "checked": "2026-12-15T20:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Bremerton",
   "contents": "Boxes, Bins",
   "current_bid": null,
@@ -1442,7 +1442,7 @@
   "source_id": "345707",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "Unit 320",
   "url": "https://bid13.com/node/345707",
   "zip_code": "98311"
@@ -72183,7 +72183,7 @@
   "bid3_at": "2026-12-10T19:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T19:46+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Seattle",
   "contents": "bags and totes, boxes, clothing and shoes, car parts, toys and games, chairs and stools two gaming c...",
   "current_bid": 10.0,
@@ -72211,7 +72211,7 @@
   "tags": [
    "gaming"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 12",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7018756",
   "zip_code": null
@@ -72775,7 +72775,7 @@
   "bid3_at": "2026-12-02T00:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-02T00:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Bellingham",
   "contents": "Chairs - Bags - refrigerator",
   "current_bid": 10.0,
@@ -72798,7 +72798,7 @@
   "tags": [
    "refrigerator"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/bellingham/7020784",
   "zip_code": null
@@ -73003,7 +73003,7 @@
   "bid3_at": "2026-12-05T22:20+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-05T22:20+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Bellingham",
   "contents": "Bags - Night stand - Chairs",
   "current_bid": 10.0,
@@ -73024,7 +73024,7 @@
   "source_id": "7021029",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/bellingham/7021029",
   "zip_code": null
@@ -73892,7 +73892,7 @@
   "bid3_at": "2026-12-10T00:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T00:46+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Seattle",
   "contents": "bags/totes, cooler, blankets, clothing shoes",
   "current_bid": 10.0,
@@ -73914,7 +73914,7 @@
   "source_id": "7022201",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "7 x 9",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7022201",
   "zip_code": null
@@ -73968,7 +73968,7 @@
   "bid3_at": "2026-12-10T21:49+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T21:49+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Seattle",
   "contents": "baby crib, totes and bags, boxes, shelves, rug, scooter, kids trampoline, blankets, toys and games",
   "current_bid": 10.0,
@@ -73991,7 +73991,7 @@
   "source_id": "7022227",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7022227",
   "zip_code": null
@@ -74557,7 +74557,7 @@
   "bid3_at": "2026-12-02T21:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-02T21:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Seattle",
   "contents": "units appears to contain boxes, golf clubs, wall art, fur coat, leather coat, luggage",
   "current_bid": 10.0,
@@ -74582,7 +74582,7 @@
   "source_id": "7024025",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "7 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7024025",
   "zip_code": null
@@ -78498,7 +78498,7 @@
   "bid3_at": "2026-12-06T04:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-06T04:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Renton",
   "contents": "Lamp. bags, boxes, furniture, boxes",
   "current_bid": 10.0,
@@ -78526,7 +78526,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/7035560",
   "zip_code": null
@@ -78673,7 +78673,7 @@
   "bid3_at": "2026-12-06T04:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-06T04:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Renton",
   "contents": "Boxes, Cabinets, animal crates, TV,Bags,Clothing,Cleaning Supplies",
   "current_bid": 10.0,
@@ -78707,7 +78707,7 @@
   "tags": [
    "tv"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 25",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/7035564",
   "zip_code": null
@@ -78722,7 +78722,7 @@
   "bid3_at": "2026-12-07T16:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-07T16:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Renton",
   "contents": "Household Goods,Household Cleaning products, Table, Dresser,Garage Essentials, Shelving stands, tote...",
   "current_bid": 10.0,
@@ -78755,7 +78755,7 @@
   "tags": [
    "dresser"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "7 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/7035565",
   "zip_code": null
@@ -79973,7 +79973,7 @@
   "bid3_at": "2026-12-07T04:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-07T04:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Seattle",
   "contents": "tools and tool bags, folding chair, gas can, cooler, suitcase, storage containers, small generator",
   "current_bid": 10.0,
@@ -80002,7 +80002,7 @@
    "tools",
    "generator"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7035594",
   "zip_code": null
@@ -80226,7 +80226,7 @@
   "bid3_at": "2026-12-07T04:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-07T04:45+00:00",
-  "checked": "2026-12-15T23:45+00:00",
+  "checked": "2026-12-16T00:46+00:00",
   "city": "Kent",
   "contents": "Christmas decor, boxes, totes, suitcases, decor, camping equipment",
   "current_bid": 10.0,
@@ -80252,7 +80252,7 @@
   "tags": [
    "camping"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/kent/7035600",
   "zip_code": null
