@@ -72183,7 +72183,7 @@
   "bid3_at": "2026-12-10T19:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T19:46+00:00",
-  "checked": "2026-12-16T00:46+00:00",
+  "checked": "2026-12-16T01:46+00:00",
   "city": "Seattle",
   "contents": "bags and totes, boxes, clothing and shoes, car parts, toys and games, chairs and stools two gaming c...",
   "current_bid": 10.0,
@@ -72211,7 +72211,7 @@
   "tags": [
    "gaming"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 12",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7018756",
   "zip_code": null
@@ -78673,7 +78673,7 @@
   "bid3_at": "2026-12-06T04:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-06T04:45+00:00",
-  "checked": "2026-12-16T00:46+00:00",
+  "checked": "2026-12-16T01:46+00:00",
   "city": "Renton",
   "contents": "Boxes, Cabinets, animal crates, TV,Bags,Clothing,Cleaning Supplies",
   "current_bid": 10.0,
@@ -78707,7 +78707,7 @@
   "tags": [
    "tv"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 25",
   "url": "https://www.storagetreasures.com/auctions/wa/renton/7035564",
   "zip_code": null
