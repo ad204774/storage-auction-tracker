@@ -122,7 +122,7 @@
   "address": null,
   "unit_size": "10 x 10",
   "contents": "BOXES, BAGS, TOTES, WEIGHT BENCH",
-  "current_bid": 70.0,
+  "current_bid": 80.0,
   "ends_at": "2026-12-18T18:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/4/6/4/2/6/0/thumb.jpg",
   "lat": 47.3148,
@@ -644,7 +644,7 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "household goods",
-  "current_bid": 40.0,
+  "current_bid": 50.0,
   "ends_at": "2026-12-18T20:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/9/5/3/4/2/thumb.jpg",
   "lat": 47.5991,
@@ -2471,7 +2471,7 @@
   "unit_size": "5 x 15",
   "contents": "Bicycles, Boxes / Bags / Totes",
   "current_bid": 70.0,
-  "ends_at": "2026-12-20T18:09:00+00:00",
+  "ends_at": "2026-12-20T18:10:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/8/8/1/2/6/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2500,7 +2500,7 @@
   "unit_size": "5 x 5",
   "contents": "Carpet shampooer, Appliances, Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Fur...",
   "current_bid": 20.0,
-  "ends_at": "2026-12-20T18:14:00+00:00",
+  "ends_at": "2026-12-20T18:15:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/3/2/0/0/0/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2531,7 +2531,7 @@
   "unit_size": "10 x 20",
   "contents": "Appliances, Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Toys",
   "current_bid": 20.0,
-  "ends_at": "2026-12-20T18:14:00+00:00",
+  "ends_at": "2026-12-20T18:15:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/2/5/5/3/0/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2565,7 +2565,7 @@
   "unit_size": "5 x 10",
   "contents": "Mountain bikes, Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:19:00+00:00",
+  "ends_at": "2026-12-20T18:20:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/2/5/5/4/8/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2597,7 +2597,7 @@
   "unit_size": "5 x 5",
   "contents": "eScooters, Bedding / Clothing, Boxes / Bags / Totes, Tools, Toys",
   "current_bid": 80.0,
-  "ends_at": "2026-12-20T18:19:00+00:00",
+  "ends_at": "2026-12-20T18:20:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/4/0/4/6/7/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2628,7 +2628,7 @@
   "unit_size": "10 x 15",
   "contents": "Tool chest, Boxes / Bags / Totes",
   "current_bid": 180.0,
-  "ends_at": "2026-12-20T18:24:00+00:00",
+  "ends_at": "2026-12-20T18:25:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/2/9/2/5/9/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2657,7 +2657,7 @@
   "unit_size": "10 x 20",
   "contents": "Portable ac unit, Appliances, Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Fur...",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:24:00+00:00",
+  "ends_at": "2026-12-20T18:25:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/4/0/4/7/4/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2691,7 +2691,7 @@
   "unit_size": "10 x 10",
   "contents": "Appliances, Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:29:00+00:00",
+  "ends_at": "2026-12-20T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/3/3/3/7/4/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2723,7 +2723,7 @@
   "unit_size": "10 x 30",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:29:00+00:00",
+  "ends_at": "2026-12-20T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/2/9/2/8/6/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2754,7 +2754,7 @@
   "unit_size": "5 x 10",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Tools",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:29:00+00:00",
+  "ends_at": "2026-12-20T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/4/0/4/8/4/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2787,7 +2787,7 @@
   "unit_size": "5 x 5",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes",
   "current_bid": 30.0,
-  "ends_at": "2026-12-20T18:34:00+00:00",
+  "ends_at": "2026-12-20T18:35:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/3/3/3/9/2/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2816,7 +2816,7 @@
   "unit_size": "10 x 20",
   "contents": "EVERYTHING BUT THE VEHICLE!!!, Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:34:00+00:00",
+  "ends_at": "2026-12-20T18:35:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/4/0/4/9/1/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -2848,7 +2848,7 @@
   "unit_size": "5 x 10",
   "contents": "Huffy mountain bike, Bedding / Clothing, Books / Files / Cabinets, Boxes / Bags / Totes, Furniture, ...",
   "current_bid": 10.0,
-  "ends_at": "2026-12-20T18:34:00+00:00",
+  "ends_at": "2026-12-20T18:35:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/3/2/9/3/1/6/thumb.jpg",
   "lat": 45.6544,
   "lon": -122.6201,
@@ -7837,7 +7837,7 @@
   "lat": 47.1597,
   "lon": -122.5173,
   "distance_mi": 40.7,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "furniture"
   ],
@@ -7870,7 +7870,7 @@
   "lat": 47.1597,
   "lon": -122.5173,
   "distance_mi": 40.7,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "furniture",
    "electronics"
@@ -27859,7 +27859,7 @@
   "lat": 47.1597,
   "lon": -122.5173,
   "distance_mi": 40.7,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "furniture"
   ],
@@ -27890,7 +27890,7 @@
   "lat": 47.1597,
   "lon": -122.5173,
   "distance_mi": 40.7,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "electronics"
   ],
@@ -27921,7 +27921,7 @@
   "lat": 47.1597,
   "lon": -122.5173,
   "distance_mi": 40.7,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/6/1/1/7/giant.jpg",
@@ -33458,13 +33458,41 @@
   "lat": 47.6592,
   "lon": -122.1038,
   "distance_mi": 11.8,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "tools"
   ],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/6/1/8/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/6/1/9/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7092248",
+  "url": "https://www.storagetreasures.com/auctions/wa/redmond/7092248",
+  "facility": "Red Way Self-Storage",
+  "city": "Redmond",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 10",
+  "contents": "10 plus plastic totes\n20 plus cardboard boxes\n3 folding chairs\n1 plastic shelving unit\n1 Polk audio ...",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-29T18:28:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/2/5/thumb.jpg",
+  "lat": 47.6592,
+  "lon": -122.1038,
+  "distance_mi": 11.8,
+  "first_seen": "2026-12-17T23:49+00:00",
+  "tags": [],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/2/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/2/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/2/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/2/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/3/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/3/1/giant.jpg"
   ]
  },
  {
@@ -34864,7 +34892,7 @@
   "lat": 47.0426,
   "lon": -122.7755,
   "distance_mi": 55.2,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/5/9/8/2/giant.jpg",
@@ -34897,7 +34925,7 @@
   "lat": 47.0426,
   "lon": -122.7755,
   "distance_mi": 55.2,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/6/2/0/giant.jpg",
@@ -36635,7 +36663,7 @@
   "lat": 47.2666,
   "lon": -122.2435,
   "distance_mi": 26.6,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/6/3/0/2/giant.jpg",
@@ -36669,7 +36697,7 @@
   "lat": 47.2126,
   "lon": -122.4658,
   "distance_mi": 36.5,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "compressor"
   ],
@@ -37227,7 +37255,7 @@
   "lat": 47.2126,
   "lon": -122.4658,
   "distance_mi": 36.5,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/6/9/5/3/giant.jpg",
@@ -37254,7 +37282,7 @@
   "lat": 47.2666,
   "lon": -122.2435,
   "distance_mi": 26.6,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/6/0/6/giant.jpg",
@@ -37570,7 +37598,7 @@
   "lat": 47.6059,
   "lon": -122.1698,
   "distance_mi": 13.3,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/5/8/6/4/giant.jpg"
@@ -37627,7 +37655,7 @@
   "lat": 47.2126,
   "lon": -122.4658,
   "distance_mi": 36.5,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [
    "furniture",
    "antique"
@@ -37644,6 +37672,46 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/5/9/2/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/5/9/3/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/5/9/4/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7092260",
+  "url": "https://www.storagetreasures.com/auctions/wa/pacific/7092260",
+  "facility": "ABC Mini Storage - Pac...",
+  "city": "Pacific",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 10",
+  "contents": "Unit Appears to Contain:  dresser with end tables, bed frame and mattresses, fan, vacuum, luggage, t...",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-29T22:30:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/1/thumb.jpg",
+  "lat": 47.2666,
+  "lon": -122.2435,
+  "distance_mi": 26.6,
+  "first_seen": "2026-12-17T23:49+00:00",
+  "tags": [
+   "dresser"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/8/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/9/6/giant.jpg"
   ]
  },
  {
@@ -37754,7 +37822,7 @@
   "lat": 47.2126,
   "lon": -122.4658,
   "distance_mi": 36.5,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/6/3/7/giant.jpg",
@@ -37991,7 +38059,7 @@
   "lat": 47.2126,
   "lon": -122.4658,
   "distance_mi": 36.5,
-  "first_seen": "2026-12-17T23:43+00:00",
+  "first_seen": "2026-12-17T23:49+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/6/9/1/giant.jpg",
@@ -38160,6 +38228,38 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/1/7/8/3/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/1/7/8/4/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/1/7/8/5/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7092256",
+  "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7092256",
+  "facility": "Summit Heated Self Sto...",
+  "city": "Tacoma",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "10 x 10",
+  "contents": "Unit Appears to Contain: Weights, Vacuum, Sofa, Chair, Toys, Fan, Boxes, Misc. Wooden Furniture,",
+  "current_bid": 10.0,
+  "ends_at": "2026-12-29T23:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/5/9/thumb.jpg",
+  "lat": 47.2126,
+  "lon": -122.4658,
+  "distance_mi": 36.5,
+  "first_seen": "2026-12-17T23:49+00:00",
+  "tags": [
+   "furniture"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/5/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/6/7/7/6/6/giant.jpg"
   ]
  },
  {
