@@ -83568,7 +83568,7 @@
   "bid3_at": "2026-12-10T05:07+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T05:07+00:00",
-  "checked": "2026-12-17T22:47+00:00",
+  "checked": "2026-12-17T23:42+00:00",
   "city": "Puyallup",
   "contents": "Clothing, wall art, collectible toys, office chair, dresser, lawn equipment, desk, end table, shoes,...",
   "current_bid": 10.0,
@@ -83603,7 +83603,7 @@
    "dresser",
    "collectible"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/puyallup/7039895",
   "zip_code": null
@@ -83618,7 +83618,7 @@
   "bid3_at": "2026-12-12T04:46+00:00",
   "bid8": 30.0,
   "bid8_at": "2026-12-12T04:46+00:00",
-  "checked": "2026-12-17T22:47+00:00",
+  "checked": "2026-12-17T23:42+00:00",
   "city": "Tacoma",
   "contents": "tires, car parts, car seats, floor jack, random mechanical equipment, boxes, totes",
   "current_bid": 30.0,
@@ -83644,7 +83644,7 @@
   "source_id": "7039896",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 30",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7039896",
   "zip_code": null
@@ -83659,7 +83659,7 @@
   "bid3_at": "2026-12-09T04:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-09T04:45+00:00",
-  "checked": "2026-12-17T22:47+00:00",
+  "checked": "2026-12-17T23:42+00:00",
   "city": "Tacoma",
   "contents": "snow shovel, boxes, garbage bags, suitcases, fold up table, totes, tv",
   "current_bid": 10.0,
@@ -83686,7 +83686,7 @@
   "tags": [
    "tv"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7039897",
   "zip_code": null
