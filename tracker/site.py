@@ -346,6 +346,11 @@ function parseQuery(q) {
 function matches(groups, text) {
   return groups.every(g => { const hit = g.terms.some(t => text.includes(t)); return g.neg ? !hit : hit; });
 }
+// Text a search looks through. Includes the listing number and link, so pasting
+// "7088841" or the whole StorageTreasures URL finds that auction.
+function hay(a, note) {
+  return [a.txt, a.fac, a.city, a.size, note, a.id, a.url].join(" ").toLowerCase();
+}
 function highlight(s, groups) {
   let out = esc(s);
   const terms = groups.filter(g => !g.neg).flatMap(g => g.terms).filter(t => t.length > 1);
@@ -476,7 +481,7 @@ function render(force) {
     if (!done && a.done && !(watchonly && NOTES.get(a.id).star)) continue;
     a.dist = miles(center.lat, center.lon, a.lat, a.lon);
     if (NOTES.get(a.id).skip && !showskip) { if (a.dist <= r) nSkipped++; continue; }
-    if (watchonly) { if (NOTES.get(a.id).star && (!groups.length || matches(groups, [a.txt, a.fac, a.city, a.size, NOTES.get(a.id).note].join(" ").toLowerCase()))) list.push(a); continue; }
+    if (watchonly) { if (NOTES.get(a.id).star && (!groups.length || matches(groups, hay(a, NOTES.get(a.id).note)))) list.push(a); continue; }
     if (a.dist > r) continue;
     if (src && a.src !== src) continue;
     if (newonly && !a.new) continue;
@@ -490,7 +495,7 @@ function render(force) {
     if (size === "m" && !(a.sqft && a.sqft > 50 && a.sqft <= 150)) continue;
     if (size === "l" && !(a.sqft && a.sqft > 150)) continue;
     if (tags.size && ![...tags].some(t => a.tags.includes(t))) continue;
-    if (groups.length && !matches(groups, [a.txt, a.fac, a.city, a.size, NOTES.get(a.id).note].join(" ").toLowerCase())) continue;
+    if (groups.length && !matches(groups, hay(a, NOTES.get(a.id).note))) continue;
     list.push(a);
   }
   if (watchonly) {
@@ -498,7 +503,7 @@ function render(force) {
       if (!n.star || liveIds.has(id) || !n.snap || (n.skip && !showskip)) continue;
       const a = {...n.snap, id, tags: [], new: false, ended: true};
       a.dist = miles(center.lat, center.lon, a.lat, a.lon);
-      if (!groups.length || matches(groups, [a.txt, a.fac, a.city, a.size, n.note].join(" ").toLowerCase())) list.push(a);
+      if (!groups.length || matches(groups, hay(a, n.note))) list.push(a);
     }
   }
   render.byId = new Map(list.map(a => [a.id, a]));
