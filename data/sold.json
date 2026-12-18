@@ -84018,7 +84018,7 @@
   "bid3_at": "2026-12-07T19:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-07T19:46+00:00",
-  "checked": "2026-12-18T12:46+00:00",
+  "checked": "2026-12-18T14:47+00:00",
   "city": "Seattle",
   "contents": "household goods",
   "current_bid": 10.0,
@@ -84041,7 +84041,7 @@
   "source_id": "7041931",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7041931",
   "zip_code": null
