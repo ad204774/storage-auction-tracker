@@ -193,7 +193,10 @@ mark{background:#ffe08a;color:#000;border-radius:2px}
 .more{text-align:center;margin:14px}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:10;padding:16px}
 #lb.open{display:flex}
-#lb img{max-width:100%;max-height:78vh;border-radius:8px}
+#lb .zoom{max-width:100%;max-height:78vh;border-radius:8px;overflow:hidden;cursor:zoom-in;touch-action:none}
+#lb .zoom.on{cursor:grab}#lb .zoom.drag{cursor:grabbing}
+#lb img{display:block;max-width:100%;max-height:78vh;transform-origin:0 0;user-select:none;-webkit-user-drag:none}
+#lb .zhint{color:#aaa;font-size:12px;margin-top:2px}
 #lb .cap{color:#fff;margin-top:10px;text-align:center;max-width:800px}
 #lb a{color:#9cc2ff}
 #lb .x{position:absolute;top:10px;right:14px;color:#fff;font-size:30px;background:none;border:0}
@@ -305,9 +308,10 @@ td.sz{white-space:nowrap}
 <div id="lb" role="dialog" aria-modal="true">
   <button class="x" aria-label="Close">×</button>
   <button class="nav prev" aria-label="Previous photo">‹</button>
-  <img alt="">
+  <div class="zoom"><img alt="" draggable="false"></div>
   <button class="nav next" aria-label="Next photo">›</button>
   <div class="num"></div>
+  <div class="zhint">Scroll or pinch to zoom · drag to look around · double-click to reset</div>
   <div class="cap"></div>
 </div>
 
@@ -569,8 +573,60 @@ function showPic() {
   lbAt = (lbAt + n) % n;
   im.onerror = function () { this.onerror = null; if (lbAt === 0) this.src = lbThumb; };
   im.src = lbPics[lbAt];
+  zoomReset();
   lb.querySelectorAll(".nav").forEach(b => b.hidden = n < 2);
   lb.querySelector(".num").textContent = n > 1 ? `Photo ${lbAt + 1} of ${n}` : "";
+}
+
+// Zoom in the photo viewer: mouse wheel / roller ball zooms toward the pointer, drag pans,
+// double-click (or double-tap) toggles 1x/2.5x, two-finger pinch zooms on phones.
+let zs = 1, zx = 0, zy = 0;
+function zoomApply() {
+  const box = $("lb").querySelector(".zoom"), im = box.querySelector("img");
+  const w = im.offsetWidth, h = im.offsetHeight;
+  zs = Math.min(8, Math.max(1, zs));
+  zx = Math.min(0, Math.max(w - w * zs, zx));  // keep the photo filling its frame
+  zy = Math.min(0, Math.max(h - h * zs, zy));
+  if (zs === 1) zx = zy = 0;
+  im.style.transform = `translate(${zx}px,${zy}px) scale(${zs})`;
+  box.classList.toggle("on", zs > 1);
+}
+function zoomReset() { zs = 1; zx = zy = 0; zoomApply(); }
+function zoomAt(f, cx, cy) {  // cx, cy: point in the frame that stays put
+  const ns = Math.min(8, Math.max(1, zs * f)), k = ns / zs;
+  zx = cx - (cx - zx) * k; zy = cy - (cy - zy) * k; zs = ns; zoomApply();
+}
+function zoomSetup() {
+  const box = $("lb").querySelector(".zoom");
+  const rel = (x, y) => { const r = box.getBoundingClientRect(); return [x - r.left, y - r.top]; };
+  box.addEventListener("wheel", e => {
+    e.preventDefault();
+    const d = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;
+    zoomAt(Math.exp(-d * 0.0015), ...rel(e.clientX, e.clientY));
+  }, {passive: false});
+  box.addEventListener("dblclick", e => { if (zs > 1) zoomReset(); else zoomAt(2.5, ...rel(e.clientX, e.clientY)); });
+  const pts = new Map(); let pinch = null, tap = 0;
+  box.addEventListener("pointerdown", e => {
+    pts.set(e.pointerId, [e.clientX, e.clientY]); box.setPointerCapture(e.pointerId);
+    if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); }
+    if (e.pointerType === "touch" && pts.size === 1) {  // double-tap
+      const now = Date.now();
+      if (now - tap < 300) { if (zs > 1) zoomReset(); else zoomAt(2.5, ...rel(e.clientX, e.clientY)); tap = 0; } else tap = now;
+    }
+    if (zs > 1) box.classList.add("drag");
+  });
+  box.addEventListener("pointermove", e => {
+    const was = pts.get(e.pointerId); if (!was) return;
+    const now = [e.clientX, e.clientY]; pts.set(e.pointerId, now);
+    if (pts.size === 2) {
+      const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      if (pinch) zoomAt(d / pinch, ...rel((a[0] + b[0]) / 2, (a[1] + b[1]) / 2));
+      pinch = d;
+    } else if (zs > 1) { zx += now[0] - was[0]; zy += now[1] - was[1]; zoomApply(); }
+  });
+  const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; if (!pts.size) box.classList.remove("drag"); };
+  box.addEventListener("pointerup", up); box.addEventListener("pointercancel", up);
+  addEventListener("resize", zoomReset);
 }
 
 function toast(msg, undo) {
@@ -803,6 +859,7 @@ function setup() {
   });
 
   const close = () => lb.classList.remove("open");
+  zoomSetup();
   lb.addEventListener("click", e => {
     if (e.target.classList.contains("prev")) { lbAt--; showPic(); return; }
     if (e.target.classList.contains("next")) { lbAt++; showPic(); return; }
@@ -813,11 +870,14 @@ function setup() {
     if (!lb.classList.contains("open")) return;
     if (e.key === "ArrowLeft") { lbAt--; showPic(); }
     if (e.key === "ArrowRight") { lbAt++; showPic(); }
+    if (e.key === "+" || e.key === "=") { const im = lb.querySelector(".zoom img"); zoomAt(1.4, im.offsetWidth / 2, im.offsetHeight / 2); }
+    if (e.key === "-") { const im = lb.querySelector(".zoom img"); zoomAt(1 / 1.4, im.offsetWidth / 2, im.offsetHeight / 2); }
+    if (e.key === "0") zoomReset();
   });
   let tx = null;  // swipe on phones
-  lb.addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, {passive: true});
+  lb.addEventListener("touchstart", e => { tx = (e.touches.length === 1 && zs === 1) ? e.touches[0].clientX : null; }, {passive: true});
   lb.addEventListener("touchend", e => {
-    if (tx === null) return;
+    if (tx === null || zs > 1) return;
     const dx = e.changedTouches[0].clientX - tx; tx = null;
     if (Math.abs(dx) > 40) { lbAt += dx < 0 ? 1 : -1; showPic(); }
   });
