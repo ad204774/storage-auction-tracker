@@ -93,4 +93,12 @@ jobs:
           git checkout -- docs/index.html   # the page itself only changes with code commits
           git add data docs
           git diff --cached --quiet || git commit -m "Digest $(date -u +%Y-%m-%d)"
-          git pull --rebase --quiet -X theirs && git push   # if two runs overlap, the newest data wins
+          # If two runs overlap, the newest data wins. Another push (like the morning photo check)
+          # can land in the seconds between pull and push, so try a few times before giving up.
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase --quiet -X theirs && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt was rejected; retrying in $((attempt * 10))s"
+            sleep $((attempt * 10))
+          done
+          exit 1
