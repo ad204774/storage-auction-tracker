@@ -258,6 +258,11 @@ function parseQuery(q) {
 function matches(groups, text) {
   return groups.every(g => { const hit = g.terms.some(t => text.includes(t)); return g.neg ? !hit : hit; });
 }
+// Text a search looks through. Includes the listing number and link, so pasting
+// "7088841" or the whole StorageTreasures URL finds that auction.
+function hay(a, note) {
+  return [a.txt, a.fac, a.city, a.size, note, a.id, a.url].join(" ").toLowerCase();
+}
 function highlight(s, groups) {
   let out = esc(s);
   const terms = groups.filter(g => !g.neg).flatMap(g => g.terms).filter(t => t.length > 1);
@@ -388,7 +393,7 @@ function render(force) {
     if (!done && a.done && !(watchonly && NOTES.get(a.id).star)) continue;
     a.dist = miles(center.lat, center.lon, a.lat, a.lon);
     if (NOTES.get(a.id).skip && !showskip) { if (a.dist <= r) nSkipped++; continue; }
-    if (watchonly) { if (NOTES.get(a.id).star && (!groups.length || matches(groups, [a.txt, a.fac, a.city, a.size, NOTES.get(a.id).note].join(" ").toLowerCase()))) list.push(a); continue; }
+    if (watchonly) { if (NOTES.get(a.id).star && (!groups.length || matches(groups, hay(a, NOTES.get(a.id).note)))) list.push(a); continue; }
     if (a.dist > r) continue;
     if (src && a.src !== src) continue;
     if (newonly && !a.new) continue;
@@ -402,7 +407,7 @@ function render(force) {
     if (size === "m" && !(a.sqft && a.sqft > 50 && a.sqft <= 150)) continue;
     if (size === "l" && !(a.sqft && a.sqft > 150)) continue;
     if (tags.size && ![...tags].some(t => a.tags.includes(t))) continue;
-    if (groups.length && !matches(groups, [a.txt, a.fac, a.city, a.size, NOTES.get(a.id).note].join(" ").toLowerCase())) continue;
+    if (groups.length && !matches(groups, hay(a, NOTES.get(a.id).note))) continue;
     list.push(a);
   }
   if (watchonly) {
@@ -410,7 +415,7 @@ function render(force) {
       if (!n.star || liveIds.has(id) || !n.snap || (n.skip && !showskip)) continue;
       const a = {...n.snap, id, tags: [], new: false, ended: true};
       a.dist = miles(center.lat, center.lon, a.lat, a.lon);
-      if (!groups.length || matches(groups, [a.txt, a.fac, a.city, a.size, n.note].join(" ").toLowerCase())) list.push(a);
+      if (!groups.length || matches(groups, hay(a, n.note))) list.push(a);
     }
   }
   render.byId = new Map(list.map(a => [a.id, a]));
@@ -667,16 +672,27 @@ function setup() {
         sd.textContent = "Sending…";
         fetch(D.notes_url, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"},
           body: JSON.stringify({key: t.key, action: "send", id: a.id, by: t.name, star: !!n.star, note: n.note || "", snap: {...(n.snap || {}), fac: a.fac, city: a.city, size: a.size, bid: a.bid, txt: a.txt, url: a.url, end: a.end}})})
-          .then(r => r.json()).then(r => { if (!r.ok) throw 0; sd.textContent = "✓ Sent to " + mate; toast(`Emailed ${a.fac} to ${mate}.`, null); })
-          .catch(() => { sd.textContent = "📤 Send to " + mate; toast("Couldn't send. Try again in a minute.", null); });
+          .then(r => r.json()).then(r => {
+            if (!r.ok) throw 0;
+            sd.textContent = "📤 Send to " + mate;
+            // Only say "emailed" when the script says it emailed. An older script, or one with no
+            // email address for the partner, answers without sent: true, so copy it instead.
+            if (r.sent === true) { sd.textContent = "✓ Sent to " + mate; toast(`Emailed ${a.fac} to ${mate}.`, null); }
+            else share(r.sent === false ? `No email went out: the shared notes script doesn't have ${mate}'s email address yet. `
+                                         : "No email went out: the shared notes script needs updating. ");
+          })
+          .catch(() => { sd.textContent = "📤 Send to " + mate; share("Couldn't reach the email service. "); });
         return;
       }
-      const phone = matchMedia("(pointer: coarse)").matches;
-      if (phone && navigator.share) navigator.share({title: "Storage auction: " + a.fac, text, url: a.url}).catch(() => {});
-      else navigator.clipboard.writeText(text + "\n\n" + a.url)
-        .then(() => toast("Copied! Paste it into a text, email or chat.", null))
-        .catch(() => { location.href = "mailto:?subject=" + encodeURIComponent("Storage auction: " + a.fac) + "&body=" + encodeURIComponent(text + "\n\n" + a.url); });
+      share(D.notes_url ? "Tip: join the team at the top of the page and Send will email your partner. " : "");
       return;
+      function share(why) {
+        const phone = matchMedia("(pointer: coarse)").matches;
+        if (phone && navigator.share) { if (why) toast(why, null); navigator.share({title: "Storage auction: " + a.fac, text, url: a.url}).catch(() => {}); }
+        else navigator.clipboard.writeText(text + "\n\n" + a.url)
+          .then(() => toast(why + "Copied it instead: paste into a text, email or chat.", null))
+          .catch(() => { location.href = "mailto:?subject=" + encodeURIComponent("Storage auction: " + a.fac) + "&body=" + encodeURIComponent(text + "\n\n" + a.url); });
+      }
     }
     const sv = e.target.closest("[data-save]");
     if (sv) { const a = render.byId.get(sv.dataset.save); NOTES.save(a, {note: sv.closest(".noteedit").querySelector("textarea").value.trim()}); render(true); return; }
