@@ -10267,7 +10267,7 @@
   "lat": 47.1556,
   "lon": -122.2998,
   "distance_mi": 34.4,
-  "first_seen": "2026-12-18T23:47+00:00",
+  "first_seen": "2026-12-18T23:53+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/9/4/4/9/2/giant.jpg",
@@ -10331,7 +10331,7 @@
   "lat": 47.1556,
   "lon": -122.2998,
   "distance_mi": 34.4,
-  "first_seen": "2026-12-18T23:47+00:00",
+  "first_seen": "2026-12-18T23:53+00:00",
   "tags": [
    "furniture"
   ],
@@ -10492,7 +10492,7 @@
   "lat": 47.1556,
   "lon": -122.2998,
   "distance_mi": 34.4,
-  "first_seen": "2026-12-18T23:47+00:00",
+  "first_seen": "2026-12-18T23:53+00:00",
   "tags": [
    "tools",
    "furniture"
@@ -10752,7 +10752,7 @@
   "lat": 47.1556,
   "lon": -122.2998,
   "distance_mi": 34.4,
-  "first_seen": "2026-12-18T23:47+00:00",
+  "first_seen": "2026-12-18T23:53+00:00",
   "tags": [
    "furniture"
   ],
@@ -10950,7 +10950,7 @@
   "lat": 47.1556,
   "lon": -122.2998,
   "distance_mi": 34.4,
-  "first_seen": "2026-12-18T23:47+00:00",
+  "first_seen": "2026-12-18T23:53+00:00",
   "tags": [
    "furniture"
   ],
@@ -34048,7 +34048,7 @@
   "lat": 47.0732,
   "lon": -122.3943,
   "distance_mi": 41.6,
-  "first_seen": "2026-12-18T23:47+00:00",
+  "first_seen": "2026-12-18T23:53+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/9/6/1/3/1/giant.jpg",
@@ -34287,7 +34287,7 @@
   "address": null,
   "unit_size": "7 x 10",
   "contents": "Bins, Bags, Purses, Stuffed Toys, Shoes, Clothing, Movies, Storage bin",
-  "current_bid": 50.0,
+  "current_bid": 70.0,
   "ends_at": "2026-12-29T22:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/1/4/1/4/6/thumb.jpg",
   "lat": 48.0811,
