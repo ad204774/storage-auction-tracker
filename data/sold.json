@@ -1553,7 +1553,7 @@
  },
  "bid13:345752": {
   "address": "2121 S Orchard St, Tacoma, WA, 98466",
-  "checked": "2026-12-18T19:04+00:00",
+  "checked": "2026-12-18T19:47+00:00",
   "city": "Tacoma",
   "contents": "Boxes, Bins, Vacuum, Trunks, Surfboard, Ottoman, Gun, Rifle, Speaker box, Tents, Legos, Crab pot, feezer, military crates",
   "current_bid": null,
@@ -1570,7 +1570,7 @@
   "source_id": "345752",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "Unit 101073",
   "url": "https://bid13.com/node/345752",
   "zip_code": "98466"
@@ -87206,7 +87206,7 @@
   "bid3_at": "2026-12-11T23:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T23:45+00:00",
-  "checked": "2026-12-18T19:04+00:00",
+  "checked": "2026-12-18T19:47+00:00",
   "city": "Lake Stevens",
   "contents": "TV, computer monitor, trunk, electric scooter, shelves, shoes, motorcycle helmet, misc",
   "current_bid": 10.0,
@@ -87232,7 +87232,7 @@
    "computer",
    "motorcycle"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/lake%20stevens/7054738",
   "zip_code": null
@@ -90112,7 +90112,7 @@
   "bid3_at": "2026-12-12T22:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-12T22:45+00:00",
-  "checked": "2026-12-18T19:04+00:00",
+  "checked": "2026-12-18T19:47+00:00",
   "city": "Federal Way",
   "contents": "ART SUPPLIES, BOXES, BAGS, TOTES , GENERAL HOUSEHOLD ITEMS, ART SUPPLIES.",
   "current_bid": 10.0,
@@ -90136,7 +90136,7 @@
   "source_id": "7064743",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/federal%20way/7064743",
   "zip_code": null
