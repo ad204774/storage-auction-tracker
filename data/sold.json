@@ -90335,5 +90335,46 @@
   "unit_size": "10 x 12",
   "url": "https://www.storagetreasures.com/auctions/wa/covington/7078389",
   "zip_code": null
+ },
+ "storagetreasures:7081622": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-17T22:48+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-16T23:47+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-17T20:47+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-17T15:48+00:00",
+  "checked": "2026-12-18T00:47+00:00",
+  "city": "Kent",
+  "contents": "Piano, cube shelving, tables, furniture, dresser, mattresses",
+  "current_bid": 10.0,
+  "distance_mi": 19.8,
+  "ended": true,
+  "ends_at": "2026-12-18T00:07:00+00:00",
+  "facility": "Public Storage 08179 -...",
+  "final": 0.0,
+  "first_seen": "2026-12-16T00:46+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/5/5/6/4/thumb.jpg",
+  "lat": 47.3813,
+  "lon": -122.2117,
+  "nbids": 0,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/5/5/6/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/5/5/6/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/5/5/6/6/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7081622",
+  "state": "WA",
+  "tags": [
+   "furniture",
+   "dresser"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 15",
+  "url": "https://www.storagetreasures.com/auctions/wa/kent/7081622",
+  "zip_code": null
  }
 }
