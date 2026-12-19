@@ -25438,6 +25438,22 @@
    ],
    "verdict": "maybe"
   },
+  "storagetreasures:7083324": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark at back; mostly toys and household boxes.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Large aluminum hard case",
+     "photo": 6,
+     "why": "gray case with latches"
+    }
+   ],
+   "headline": "Dryer, hard case, kids toys, tiffany-style lamp, Chewy boxes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7083338": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -25454,6 +25470,24 @@
    "finds": [],
    "headline": "Gray sofa, golf bag with clubs, flat-screen TV, microwave, Ninja-style blender, bags",
    "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083342": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy; beer cases likely empty.",
+   "finds": [],
+   "headline": "Gray sectional, Dell monitor, weight plates, Cuisinart box, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083345": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Household jumble.",
+   "finds": [],
+   "headline": "Totes, books, tires, gold mirror, ring light, kids' stuff",
+   "photo_quality": "good",
    "verdict": "skip"
   },
   "storagetreasures:7083388": {
@@ -25494,6 +25528,106 @@
    ],
    "verdict": "maybe"
   },
+  "storagetreasures:7083392": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low-value household; old beige PC.",
+   "finds": [],
+   "headline": "Upright vacuum, old PC tower, quilts, shop lights, battery charger",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083397": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Nearly empty unit.",
+   "finds": [],
+   "headline": "Plastic drawers, waffle maker, fake plant, room divider",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083401": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Only the front is visible; lots of boxes behind.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "DeWalt tool bag and red tool bag",
+     "photo": 7,
+     "why": "yellow/black bag readable"
+    },
+    {
+     "confidence": "medium",
+     "item": "Bottle/floor jack",
+     "photo": 7,
+     "why": "near door"
+    },
+    {
+     "confidence": "low",
+     "item": "Small engine machine (generator or pressure washer) behind hand truck",
+     "photo": 6,
+     "why": "frame and tank partly visible"
+    },
+    {
+     "confidence": "high",
+     "item": "Red hand truck",
+     "photo": 8,
+     "why": "clear"
+    }
+   ],
+   "headline": "DeWalt bag, jack, hand truck, motor oil, possible generator",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7083405": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Only floor-level glimpses; nesting debris suggests rodents.",
+   "finds": [],
+   "headline": "Door won't open: wood chair, shipping box, bags, debris",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083408": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Only 4 low photos under a half-open door; can't see most of the unit.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Box hand-labeled '...Records' (possibly vinyl)",
+     "photo": 3,
+     "why": "marker on Solgen box"
+    },
+    {
+     "confidence": "medium",
+     "item": "Boxes labeled 'Books'",
+     "photo": 3,
+     "why": "marker on box"
+    }
+   ],
+   "headline": "Door partly open: boxes marked 'Books' and '...Records', mattress",
+   "photo_quality": "poor",
+   "resale": [
+    50,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7083412": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Freezer is the only real item.",
+   "finds": [],
+   "headline": "Small chest freezer, coolers, gas can, boots, couch",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7083415": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -25502,6 +25636,47 @@
    "headline": "Messy 5x10 of torn boxes, diapers, Bath & Body Works boxes, totes, bags",
    "photo_quality": "good",
    "verdict": "skip"
+  },
+  "storagetreasures:7083417": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy, low value.",
+   "finds": [],
+   "headline": "Bistro table, vacuum, moving boxes, shoes, trash",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083422": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "ATV is NOT included. 10x30 is a lot of hauling; back half hard to see; suede couch worn.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "3+ large mud-terrain truck tires",
+     "photo": 2,
+     "why": "stacked by door"
+    },
+    {
+     "confidence": "low",
+     "item": "Power saw (miter/table) and Ryobi-green tools",
+     "photo": 6,
+     "why": "silver/red saw in middle"
+    },
+    {
+     "confidence": "medium",
+     "item": "Metal garage shelving uprights, stacked tool totes at back",
+     "photo": 5,
+     "why": "back wall"
+    }
+   ],
+   "headline": "Mud-terrain tires, garage shelving, saw and yard tools (ATV excluded)",
+   "photo_quality": "partial",
+   "resale": [
+    300,
+    800
+   ],
+   "verdict": "maybe"
   },
   "storagetreasures:7083424": {
    "at": "2026-12-18T15:48+00:00",
@@ -25590,6 +25765,138 @@
    "headline": "Kids clothes, diapers, a dozen Nike shoe boxes, luggage, white dresser",
    "photo_quality": "good",
    "verdict": "skip"
+  },
+  "storagetreasures:7083445": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "The red motorcycle is NOT included. Very packed; back of unit not visible.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "3-4 bicycles, at least one e-bike/fat-tire",
+     "photo": 5,
+     "why": "handlebars and battery pack visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Tool kit in hard case",
+     "photo": 8,
+     "why": "open case near door"
+    },
+    {
+     "confidence": "low",
+     "item": "Weight plates, hard cases on shelf, audio/electronic gear",
+     "photo": 7,
+     "why": "back shelf"
+    },
+    {
+     "confidence": "low",
+     "item": "Wooden rolling cabinet with glass front",
+     "photo": 1,
+     "why": "large crate by door"
+    }
+   ],
+   "headline": "Several bikes incl. e-bike, weight plates, tool kit case (motorcycle excluded)",
+   "photo_quality": "partial",
+   "resale": [
+    300,
+    800
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7083452": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly clothes.",
+   "finds": [],
+   "headline": "Elephant canvas art, microwave, clothes boxes, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083454": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Close-ups of bags only.",
+   "finds": [],
+   "headline": "Door won't fully open: duffel bag, trash bags, a box",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:7083456": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Copier is heavy and low value; rest is baskets and office junk.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Casio digital piano on stand (CDP-S series)",
+     "photo": 10,
+     "why": "model text on panel"
+    },
+    {
+     "confidence": "medium",
+     "item": "Second keyboard/MIDI controller",
+     "photo": 7,
+     "why": "keys visible"
+    },
+    {
+     "confidence": "high",
+     "item": "JVC car stereo in box",
+     "photo": 8,
+     "why": "box readable"
+    },
+    {
+     "confidence": "high",
+     "item": "Ricoh office copier/printer",
+     "photo": 4,
+     "why": "clear"
+    }
+   ],
+   "headline": "Casio digital piano, 2nd keyboard, Ricoh copier, JVC car stereo",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    450
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7083458": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Discs are low value each; lots of bags.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Large tub of DVDs and Blu-rays (50+)",
+     "photo": 2,
+     "why": "clear"
+    },
+    {
+     "confidence": "low",
+     "item": "Orange buckets with hand tools",
+     "photo": 6,
+     "why": "back of unit"
+    },
+    {
+     "confidence": "high",
+     "item": "Portable AC/dehumidifier",
+     "photo": 3,
+     "why": "by door"
+    },
+    {
+     "confidence": "low",
+     "item": "Boxed building/toy set in tote",
+     "photo": 10,
+     "why": "box art visible"
+    }
+   ],
+   "headline": "Bucket of DVDs/Blu-rays, portable AC, buckets of tools, toy box",
+   "photo_quality": "good",
+   "resale": [
+    100,
+    300
+   ],
+   "verdict": "maybe"
   },
   "storagetreasures:7083765": {
    "at": "2026-12-18T15:48+00:00",
@@ -25822,6 +26129,44 @@
    "headline": "Pile of clothes, bags, a Northwest Coast style blanket, sneakers",
    "photo_quality": "good",
    "verdict": "skip"
+  },
+  "storagetreasures:7085259": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Two motorcycle helmets",
+     "photo": 1,
+     "why": "clear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Hoverboard",
+     "photo": 2,
+     "why": "white board under boxes"
+    },
+    {
+     "confidence": "medium",
+     "item": "Butterball/Masterbuilt turkey fryer box, toaster oven, popcorn cart",
+     "photo": 2,
+     "why": "labels visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Old wooden trunk and leather bags",
+     "photo": 1,
+     "why": "left side"
+    }
+   ],
+   "headline": "2 motorcycle helmets, hoverboard, turkey fryer, toaster oven, trunk",
+   "photo_quality": "good",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
   },
   "storagetreasures:7085294": {
    "at": "2026-12-17T15:49+00:00",
@@ -26666,6 +27011,24 @@
    "photo_quality": "partial",
    "verdict": "skip"
   },
+  "storagetreasures:7085527": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Big household move; labels suggest personal stuff. Lots of hauling.",
+   "finds": [],
+   "headline": "Dozens of labeled moving boxes (Christmas, blankets), carpet cleaner",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7085586": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Clothes only.",
+   "finds": [],
+   "headline": "Stuffed bags of clothes and shoes, Canon toner box",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7085600": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -26710,6 +27073,38 @@
    ],
    "verdict": "look"
   },
+  "storagetreasures:7085626": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "5x5, mostly bags and clothes; case pack may be reused.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Victorinox luggage/bag",
+     "photo": 4,
+     "why": "logo readable"
+    },
+    {
+     "confidence": "medium",
+     "item": "Halloween retail case pack, 24 pcs",
+     "photo": 2,
+     "why": "carton label"
+    },
+    {
+     "confidence": "medium",
+     "item": "Air fryer",
+     "photo": 4,
+     "why": "black unit at back"
+    }
+   ],
+   "headline": "Victorinox luggage, Halloween case pack (24 pcs), air fryer, totes",
+   "photo_quality": "partial",
+   "resale": [
+    75,
+    250
+   ],
+   "verdict": "maybe"
+  },
   "storagetreasures:7085635": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -26747,6 +27142,53 @@
     800
    ],
    "verdict": "look"
+  },
+  "storagetreasures:7085674": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Could be Husky look-alikes; contents of cases unknown. Mostly empty unit otherwise.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Stack of red modular tool boxes/organizers (look like Milwaukee Packout)",
+     "photo": 2,
+     "why": "red bodies, clear organizer lids"
+    },
+    {
+     "confidence": "medium",
+     "item": "Red hard power-tool case",
+     "photo": 2,
+     "why": "beside the stack"
+    },
+    {
+     "confidence": "high",
+     "item": "Snowboard with bindings",
+     "photo": 3,
+     "why": "clear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Tool bag and yard tools",
+     "photo": 1,
+     "why": "right side"
+    }
+   ],
+   "headline": "Red stacking tool organizers (Packout-style), hard tool case, snowboard",
+   "photo_quality": "good",
+   "resale": [
+    250,
+    650
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7085714": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value, sparse.",
+   "finds": [],
+   "headline": "Lateral file cabinet, shop vac, microwave, water dispenser, hand truck",
+   "photo_quality": "good",
+   "verdict": "skip"
   },
   "storagetreasures:7085746": {
    "at": "2026-12-17T15:49+00:00",
@@ -27053,6 +27495,38 @@
    "resale": [
     250,
     600
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7085782": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Rest is baby gear and totes.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Electric kick scooter",
+     "photo": 2,
+     "why": "folded scooter with deck"
+    },
+    {
+     "confidence": "high",
+     "item": "White chest freezer",
+     "photo": 1,
+     "why": "clear"
+    },
+    {
+     "confidence": "high",
+     "item": "Kids' ride-on pickup truck",
+     "photo": 1,
+     "why": "on top of freezer"
+    }
+   ],
+   "headline": "Chest freezer, electric scooter, kids ride-on truck, crib, luggage",
+   "photo_quality": "good",
+   "resale": [
+    150,
+    350
    ],
    "verdict": "maybe"
   },
@@ -27662,6 +28136,38 @@
    "photo_quality": "good",
    "verdict": "skip"
   },
+  "storagetreasures:7085867": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Several black bags of unknown contents.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "About 8 fishing rods with reels",
+     "photo": 9,
+     "why": "leaning by the door"
+    },
+    {
+     "confidence": "medium",
+     "item": "Hiking backpacks, sleeping bags, rolling cooler",
+     "photo": 6,
+     "why": "visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Intex pillow-top airbed box, Zermatt box",
+     "photo": 8,
+     "why": "labels readable"
+    }
+   ],
+   "headline": "Camping gear: ~8 fishing rods, backpacks, sleeping bags, cooler",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
+  },
   "storagetreasures:7085869": {
    "at": "2026-12-17T15:49+00:00",
    "by": "daily photo check",
@@ -27705,6 +28211,15 @@
     1600
    ],
    "verdict": "look"
+  },
+  "storagetreasures:7085871": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value.",
+   "finds": [],
+   "headline": "Futon frame, mattress, old suitcase, sealed box",
+   "photo_quality": "good",
+   "verdict": "skip"
   },
   "storagetreasures:7085873": {
    "at": "2026-12-17T15:49+00:00",
@@ -27775,6 +28290,15 @@
     500
    ],
    "verdict": "maybe"
+  },
+  "storagetreasures:7085879": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Household odds and ends.",
+   "finds": [],
+   "headline": "Water dispenser, vintage hood hair dryer, glass shelf, totes, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
   },
   "storagetreasures:7085881": {
    "at": "2026-12-17T15:49+00:00",
@@ -27901,6 +28425,200 @@
    ],
    "verdict": "maybe"
   },
+  "storagetreasures:7086047": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy household; lockbox probably empty.",
+   "finds": [],
+   "headline": "Bags, H&M boxes, vacuum, small lockbox, side table",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086049": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Narrow view; furniture is plain.",
+   "finds": [],
+   "headline": "Rolled area rug, maple bed/dresser parts, heater, TV console box",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086052": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Decor resells slowly; Funko values vary a lot by character.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Many new framed wall art pieces with store tags still on",
+     "photo": 7,
+     "why": "retail corner tags"
+    },
+    {
+     "confidence": "medium",
+     "item": "Funko Pop and other boxed vinyl figures (10+)",
+     "photo": 2,
+     "why": "window boxes in pile"
+    },
+    {
+     "confidence": "high",
+     "item": "Two new rolled rugs with price labels",
+     "photo": 5,
+     "why": "wrapped, tagged"
+    },
+    {
+     "confidence": "medium",
+     "item": "Hello Kitty, Pokemon plush/collectibles; brass peacock lamp",
+     "photo": 6,
+     "why": "back shelf"
+    }
+   ],
+   "headline": "New tagged wall art, Funko Pops and boxed collectibles, new rugs",
+   "photo_quality": "good",
+   "resale": [
+    300,
+    800
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7086057": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Small and ordinary.",
+   "finds": [],
+   "headline": "Moving boxes, Ozark Trail wagon, humidifier, Target bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086063": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Machine is heavy and hard to identify from photos; tool chest drawers may be empty.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Gray cast-iron belt-driven machine on stand (looks like a metal lathe or large bench machine)",
+     "photo": 5,
+     "why": "pulleys, cast housing, tool box under it"
+    },
+    {
+     "confidence": "high",
+     "item": "Red top+bottom roller tool chest",
+     "photo": 6,
+     "why": "clear"
+    },
+    {
+     "confidence": "high",
+     "item": "Aluminum extension ladder",
+     "photo": 4,
+     "why": "clear"
+    },
+    {
+     "confidence": "high",
+     "item": "Convertible aluminum hand truck (Harper style)",
+     "photo": 1,
+     "why": "clear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Old wooden tool box, gas can, shop vac",
+     "photo": 2,
+     "why": "under machine / bins"
+    }
+   ],
+   "headline": "Old metal-working machine (lathe?), red tool chest, ladder, hand truck",
+   "photo_quality": "good",
+   "resale": [
+    500,
+    1500
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7086066": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Shoe boxes could be empty or worn pairs; already bid $480, so expect it to go high.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Milwaukee Packout rolling tool box stack (3-4 pieces)",
+     "photo": 9,
+     "why": "red Packout modules, Milwaukee logo on case"
+    },
+    {
+     "confidence": "high",
+     "item": "Large Milwaukee/red hard tool cases",
+     "photo": 2,
+     "why": "front left"
+    },
+    {
+     "confidence": "medium",
+     "item": "Dozens of Nike and Jordan sneaker boxes, some Alpinestars boxes",
+     "photo": 5,
+     "why": "logos readable; may be a sneaker collection"
+    },
+    {
+     "confidence": "medium",
+     "item": "Ping golf bag with clubs, car stereo head units, air hose reel",
+     "photo": 3,
+     "why": "visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Jupiter 5000W power inverter box, Raceline wheel box, LG microwave box",
+     "photo": 4,
+     "why": "labels readable"
+    }
+   ],
+   "headline": "Milwaukee Packout stack + cases, dozens of Nike/Jordan shoe boxes",
+   "photo_quality": "good",
+   "resale": [
+    1200,
+    3500
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7086073": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly clothes and shoes; jerseys may be replicas.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Several sports jerseys (baseball)",
+     "photo": 9,
+     "why": "pinstripe and team jerseys hanging"
+    },
+    {
+     "confidence": "medium",
+     "item": "HP computer/monitor box",
+     "photo": 2,
+     "why": "label"
+    },
+    {
+     "confidence": "low",
+     "item": "Guitar-shaped case and heart-shaped case",
+     "photo": 3,
+     "why": "black case near hand truck"
+    }
+   ],
+   "headline": "Hanging clothes incl. baseball jerseys, HP box, tires, propane tank",
+   "photo_quality": "good",
+   "resale": [
+    100,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7086078": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value; boxes marked 'Save for Kate' suggest personal items.",
+   "finds": [],
+   "headline": "Big mirror, milk crates, plush toys, board games, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7086081": {
    "at": "2026-12-17T15:49+00:00",
    "by": "daily photo check",
@@ -27948,6 +28666,44 @@
    ],
    "verdict": "maybe"
   },
+  "storagetreasures:7086087": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly sealed moving boxes and bagged clothes.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Brass arc floor lamp",
+     "photo": 6,
+     "why": "clear, looks decent"
+    },
+    {
+     "confidence": "medium",
+     "item": "Mid-century-style wood side table/desk",
+     "photo": 2,
+     "why": "tapered legs"
+    },
+    {
+     "confidence": "medium",
+     "item": "Fishing rod and reel",
+     "photo": 9,
+     "why": "on boxes"
+    },
+    {
+     "confidence": "medium",
+     "item": "Pittsburgh spring compressor box",
+     "photo": 6,
+     "why": "label"
+    }
+   ],
+   "headline": "Brass arc floor lamp, mid-century side table, wine rack, fishing rod",
+   "photo_quality": "good",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
+  },
   "storagetreasures:7086093": {
    "at": "2026-12-17T15:49+00:00",
    "by": "daily photo check",
@@ -27980,6 +28736,15 @@
    ],
    "verdict": "maybe"
   },
+  "storagetreasures:7086094": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Very little here.",
+   "finds": [],
+   "headline": "Nearly empty: standing desk, Adidas bag, folding mattress, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7086099": {
    "at": "2026-12-17T15:49+00:00",
    "by": "daily photo check",
@@ -28005,6 +28770,83 @@
     300
    ],
    "verdict": "maybe"
+  },
+  "storagetreasures:7086100": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Personal/sentimental items, low resale.",
+   "finds": [],
+   "headline": "Gray totes marked 'Wedding', vacuum, purse, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086103": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Tiny 5x4, mostly clothes.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Portable Bluetooth speaker (JBL Xtreme style)",
+     "photo": 5,
+     "why": "cylindrical speaker"
+    }
+   ],
+   "headline": "Clothes, JBL-style speaker, Dr. Martens box, toiletries",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086107": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Almost nothing.",
+   "finds": [],
+   "headline": "Kids table and stool, black bags, a couple boxes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086110": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value.",
+   "finds": [],
+   "headline": "Subwoofer box, car battery, broken-down boxes, mattress topper",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086113": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Clothes only.",
+   "finds": [],
+   "headline": "Large suitcase, laundry baskets of clothes, tote",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086118": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value.",
+   "finds": [],
+   "headline": "Dresser, folding bed frame, luggage, cooler, tote",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086122": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Small and ordinary.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Large party/PA speaker on wheels",
+     "photo": 2,
+     "why": "black tower speaker"
+    }
+   ],
+   "headline": "Camp chair, party speaker, suitcases, clothes bags",
+   "photo_quality": "good",
+   "verdict": "skip"
   },
   "storagetreasures:7086137": {
    "at": "2026-12-17T15:49+00:00",
@@ -28182,6 +29024,15 @@
    "photo_quality": "good",
    "verdict": "skip"
   },
+  "storagetreasures:7086380": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Sealed household boxes, nothing visible.",
+   "finds": [],
+   "headline": "Stacked U-Haul moving boxes, bags, laundry basket, rain boots",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7086382": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -28189,6 +29040,229 @@
    "finds": [],
    "headline": "Jammed 5x10: big off-road tires, Polk speaker, framed skyline print, carpet cleaner",
    "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086397": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Peloton screen not visible, may be missing; check it before counting value.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Peloton exercise bike",
+     "photo": 5,
+     "why": "logo on frame"
+    },
+    {
+     "confidence": "high",
+     "item": "Electric typewriter",
+     "photo": 6,
+     "why": "on crate"
+    },
+    {
+     "confidence": "medium",
+     "item": "Ski/snowboard bag",
+     "photo": 2,
+     "why": "long padded bag"
+    },
+    {
+     "confidence": "low",
+     "item": "Vizio TV (boxed or in frame), toaster oven",
+     "photo": 9,
+     "why": "box text"
+    }
+   ],
+   "headline": "Peloton bike, vintage electric typewriter, Vizio TV box, ski bag",
+   "photo_quality": "good",
+   "resale": [
+    350,
+    800
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7086400": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Totes are closed; golf bag looks basic.",
+   "finds": [],
+   "headline": "Black/yellow totes, chairs, golf bag, straw hat, laundry basket",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086403": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Household; nothing branded of note.",
+   "finds": [],
+   "headline": "Upholstered bench, dehumidifier, mattress, chest freezer, boxes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086415": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Rest is household odds and ends; small unit.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Stihl chainsaw (orange/white)",
+     "photo": 2,
+     "why": "brand styling clear"
+    },
+    {
+     "confidence": "high",
+     "item": "Convertible aluminum hand truck (Harper/Magliner style) and red hand truck",
+     "photo": 1,
+     "why": "clear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Bicycle",
+     "photo": 3,
+     "why": "behind hand trucks"
+    },
+    {
+     "confidence": "high",
+     "item": "Yard tools, hard hat",
+     "photo": 6,
+     "why": "left wall"
+    }
+   ],
+   "headline": "Stihl chainsaw, convertible hand truck, bike, yard tools",
+   "photo_quality": "good",
+   "resale": [
+    250,
+    550
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7086421": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed; only the front is visible.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Bike with hydraulic disc brakes, possibly an e-bike",
+     "photo": 5,
+     "why": "disc rotor and thick tire visible"
+    },
+    {
+     "confidence": "low",
+     "item": "DeWalt box/bag",
+     "photo": 3,
+     "why": "yellow DeWalt label behind tote"
+    },
+    {
+     "confidence": "medium",
+     "item": "Hard-shell rolling suitcase, Crock-Pot box, wagon",
+     "photo": 1,
+     "why": "visible"
+    }
+   ],
+   "headline": "Disc-brake bike (maybe e-bike), DeWalt item, Crock-Pot box, luggage",
+   "photo_quality": "partial",
+   "resale": [
+    100,
+    450
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7086425": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Nearly empty; grow tower is a small plus.",
+   "finds": [],
+   "headline": "Hydroponic grow tower, two acrylic bar stools, wrapped mattress",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086429": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Dusty and well used; may be mostly hand tools. Small 5x5, easy to clear.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Milwaukee red tool bag with tools inside",
+     "photo": 3,
+     "why": "logo-style red/black bag"
+    },
+    {
+     "confidence": "high",
+     "item": "Several Makita teal tool bags and a Makita battery/charger",
+     "photo": 6,
+     "why": "teal Makita branding"
+    },
+    {
+     "confidence": "high",
+     "item": "Heavy-duty orange extension cords, long levels, drywall/tile hand tools",
+     "photo": 1,
+     "why": "visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Warrior (Harbor Freight) tool box, ratchet straps, mixing buckets",
+     "photo": 6,
+     "why": "label readable"
+    }
+   ],
+   "headline": "Contractor tools: Milwaukee & Makita bags, Makita battery, cords, levels",
+   "photo_quality": "good",
+   "resale": [
+    300,
+    750
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7086435": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Nearly empty.",
+   "finds": [],
+   "headline": "Two suitcases and a pile of clothes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7086442": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Media is low value; cartons may be reused.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Portable air conditioner",
+     "photo": 1,
+     "why": "white unit, front left"
+    },
+    {
+     "confidence": "medium",
+     "item": "Clear totes of DVDs/CDs or books",
+     "photo": 4,
+     "why": "spines visible in bins"
+    },
+    {
+     "confidence": "low",
+     "item": "Retail case-pack cartons (item numbers, 'Made in China')",
+     "photo": 2,
+     "why": "carton labels"
+    }
+   ],
+   "headline": "Portable AC, bins of DVDs/media, case-pack boxes, trash can",
+   "photo_quality": "partial",
+   "resale": [
+    100,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7086447": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Clothes only.",
+   "finds": [],
+   "headline": "Laundry hampers of clothes, pillows, bag",
+   "photo_quality": "good",
    "verdict": "skip"
   },
   "storagetreasures:7086488": {
@@ -28320,6 +29394,38 @@
    ],
    "verdict": "look"
   },
+  "storagetreasures:7086617": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed with office chairs and totes; back not visible.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Red tool chest top box on gray rolling cabinet",
+     "photo": 5,
+     "why": "clear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Power tools on shelf (orange circular saw/jigsaw)",
+     "photo": 5,
+     "why": "top right shelf"
+    },
+    {
+     "confidence": "medium",
+     "item": "Aluminum step ladder, live-edge wood slab",
+     "photo": 4,
+     "why": "visible"
+    }
+   ],
+   "headline": "Red top tool chest on gray rolling cabinet, power tools on shelf, ladder",
+   "photo_quality": "partial",
+   "resale": [
+    200,
+    500
+   ],
+   "verdict": "maybe"
+  },
   "storagetreasures:7087159": {
    "at": "2026-12-17T15:49+00:00",
    "by": "daily photo check",
@@ -28430,6 +29536,103 @@
     220
    ],
    "verdict": "maybe"
+  },
+  "storagetreasures:7087595": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Household odds and ends.",
+   "finds": [],
+   "headline": "Razor scooter, totes, cooler, shelving, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7087599": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Very packed 10x15 with heavy junk; big cleanout. Back half not visible.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Silver/black power miter or chop saw on shelf",
+     "photo": 3,
+     "why": "saw housing visible"
+    },
+    {
+     "confidence": "high",
+     "item": "Acoustic guitar",
+     "photo": 3,
+     "why": "on top of shelving"
+    },
+    {
+     "confidence": "high",
+     "item": "Large burl/driftwood pieces and live-edge slab (crafters pay for these)",
+     "photo": 2,
+     "why": "front of unit"
+    },
+    {
+     "confidence": "medium",
+     "item": "Glass jar filled with coins",
+     "photo": 4,
+     "why": "jar on shelf"
+    },
+    {
+     "confidence": "medium",
+     "item": "Optimus speaker box, air fryer oven, microwave, motorcycle handlebars/parts, rope/rigging",
+     "photo": 6,
+     "why": "visible"
+    }
+   ],
+   "headline": "Miter/chop saw, acoustic guitar, burl wood slabs, jar of coins, Optimus speakers",
+   "photo_quality": "partial",
+   "resale": [
+    400,
+    1100
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7087603": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Speakers are loose and unbranded at this distance; rest is bags and diapers.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "8+ loose car audio speakers/woofers",
+     "photo": 7,
+     "why": "in open box"
+    },
+    {
+     "confidence": "low",
+     "item": "Laptop or flat electronics case",
+     "photo": 7,
+     "why": "black slim device"
+    }
+   ],
+   "headline": "Box of loose car audio speakers (8+), laptop, luggage, backpacks",
+   "photo_quality": "partial",
+   "resale": [
+    75,
+    250
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7087606": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly bagged clothes.",
+   "finds": [],
+   "headline": "Black trash bags of clothes, shoes, purse, bench",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7087607": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value household.",
+   "finds": [],
+   "headline": "Framed art, dried flowers, toaster oven, toys, bedding",
+   "photo_quality": "good",
+   "verdict": "skip"
   },
   "storagetreasures:7088379": {
    "at": "2026-12-17T15:49+00:00",
@@ -28864,6 +30067,28 @@
    ],
    "verdict": "look"
   },
+  "storagetreasures:7088842": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark, cluttered; lots of trash bags.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Laptop (HP/Dell-style) on a box",
+     "photo": 9,
+     "why": "silver laptop lid"
+    },
+    {
+     "confidence": "medium",
+     "item": "Tactical/military-style backpack",
+     "photo": 10,
+     "why": "tan MOLLE pack"
+    }
+   ],
+   "headline": "Brahma work boots box, tactical backpack, laptop, bags, boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
   "storagetreasures:7088844": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -28993,6 +30218,103 @@
    "photo_quality": "partial",
    "verdict": "skip"
   },
+  "storagetreasures:7092060": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "PC part and phone boxes are very often empty; if the GPU is real it's worth $600+, if not the unit is mostly cartons and stools.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Nvidia GeForce RTX 4080 graphics card box (PNY/MSI style)",
+     "photo": 2,
+     "why": "'GEFORCE RTX 4080' readable"
+    },
+    {
+     "confidence": "medium",
+     "item": "MSI Z890 Edge WiFi motherboard box",
+     "photo": 2,
+     "why": "MSI box with model text"
+    },
+    {
+     "confidence": "medium",
+     "item": "iPhone boxes (one on floor, one on cartons)",
+     "photo": 4,
+     "why": "Apple box art"
+    },
+    {
+     "confidence": "high",
+     "item": "Titan-style leg extension / gym attachment",
+     "photo": 3,
+     "why": "large black machine"
+    },
+    {
+     "confidence": "medium",
+     "item": "Wrought-iron bar stools, chargers and cables in box",
+     "photo": 5,
+     "why": "visible"
+    }
+   ],
+   "headline": "RTX 4080 graphics card box, MSI motherboard box, iPhone boxes, gym machine",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    1200
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7092061": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly holiday decor; low per-item value.",
+   "finds": [],
+   "headline": "Christmas decor totes, ornaments, recliner, baskets",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7092062": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Already at $520 bid. Designer items could be fakes; many shoes look worn.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Dozens of sneaker boxes (Nike, Jordan, Yeezy-style boxes), some pairs on top",
+     "photo": 9,
+     "why": "boxes stacked, Jordan box visible"
+    },
+    {
+     "confidence": "high",
+     "item": "Versace sneakers and Dolce & Gabbana shoe box",
+     "photo": 2,
+     "why": "brand names readable"
+    },
+    {
+     "confidence": "medium",
+     "item": "Moncler hoodie/jacket",
+     "photo": 8,
+     "why": "logo on black garment"
+    },
+    {
+     "confidence": "high",
+     "item": "15+ hard-shell suitcases",
+     "photo": 1,
+     "why": "lined up along wall"
+    },
+    {
+     "confidence": "medium",
+     "item": "UPS-labeled cartons and 10+ heavy-duty totes",
+     "photo": 7,
+     "why": "possibly resale inventory"
+    }
+   ],
+   "headline": "Sneaker & luggage stash: Jordans, Nike Air, Versace, Moncler, 15+ suitcases",
+   "photo_quality": "good",
+   "resale": [
+    1500,
+    4000
+   ],
+   "verdict": "look"
+  },
   "storagetreasures:7092674": {
    "at": "2026-12-18T15:48+00:00",
    "by": "daily photo check",
@@ -29083,6 +30405,565 @@
     350
    ],
    "verdict": "maybe"
+  },
+  "storagetreasures:7093461": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Brand unknown; furniture is bulky and slow to sell.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Dresser/console with faux-shagreen drawer fronts and brass pulls, plastic-wrapped",
+     "photo": 6,
+     "why": "designer-style piece"
+    },
+    {
+     "confidence": "medium",
+     "item": "Gray fabric sofa pieces, wrapped",
+     "photo": 2,
+     "why": "looks clean"
+    },
+    {
+     "confidence": "medium",
+     "item": "Large wrapped mirror and gray leather office chair",
+     "photo": 5,
+     "why": "visible"
+    }
+   ],
+   "headline": "Wrapped furniture: shagreen-front dresser, gray sofa, mirror",
+   "photo_quality": "good",
+   "resale": [
+    300,
+    900
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7093636": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Dark; working condition unknown; heavy, needs a truck and helpers. Commercial gear sells slower but well.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Stainless refrigerated prep table(s)",
+     "photo": 7,
+     "why": "two stainless units on casters with compressor vents"
+    },
+    {
+     "confidence": "high",
+     "item": "Stainless 3-compartment sink with pre-rinse faucet",
+     "photo": 9,
+     "why": "clear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Glass-door display cooler/merchandiser",
+     "photo": 6,
+     "why": "wood-sided cabinet with sliding glass doors"
+    },
+    {
+     "confidence": "medium",
+     "item": "Long refrigerated bar/prep unit and upright white freezer",
+     "photo": 9,
+     "why": "back of unit"
+    },
+    {
+     "confidence": "low",
+     "item": "Many sealed case-pack boxes (2000 pcs) and lidded pails",
+     "photo": 1,
+     "why": "likely restaurant supplies"
+    }
+   ],
+   "headline": "Restaurant gear: stainless prep tables, 3-bay sink, glass-door cooler",
+   "photo_quality": "partial",
+   "resale": [
+    1000,
+    3000
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7093879": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Rest is household totes; tackle contents unknown.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Several fishing rods",
+     "photo": 9,
+     "why": "rod tips and reels by door"
+    },
+    {
+     "confidence": "medium",
+     "item": "Two vintage tackle boxes",
+     "photo": 4,
+     "why": "stacked on top of totes"
+    },
+    {
+     "confidence": "high",
+     "item": "RC car (\"Fighter\" body) in a tote",
+     "photo": 8,
+     "why": "visible in bin"
+    },
+    {
+     "confidence": "medium",
+     "item": "Hyper Tough jump starter box",
+     "photo": 5,
+     "why": "label readable"
+    }
+   ],
+   "headline": "Fishing rods, tackle boxes, RC car, jump starter, totes",
+   "photo_quality": "good",
+   "resale": [
+    100,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7094288": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Household boxes, bagged bedding.",
+   "finds": [],
+   "headline": "Lamp, office chair, plush toys, moving boxes, bedding",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7094289": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Tight, blurry shots; charger and battery condition unknown.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Fat-tire electric bike with frame battery",
+     "photo": 1,
+     "why": "battery pack and motor visible"
+    },
+    {
+     "confidence": "high",
+     "item": "Ridgid wet/dry shop vac",
+     "photo": 7,
+     "why": "logo readable"
+    },
+    {
+     "confidence": "low",
+     "item": "Second bike/e-bike with rear rack behind",
+     "photo": 7,
+     "why": "partly visible"
+    }
+   ],
+   "headline": "Fat-tire e-bike with battery, Ridgid shop vac, second bike",
+   "photo_quality": "partial",
+   "resale": [
+    400,
+    900
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7094292": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Small, mostly packed boxes and kid gear.",
+   "finds": [],
+   "headline": "Home Depot boxes, kids ride-on toy car, car seat, stroller",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7094296": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "TV is the only notable item; rest is bags and household.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Large flat-screen TV (back side)",
+     "photo": 1,
+     "why": "leaning at door"
+    }
+   ],
+   "headline": "Large flat TV, leather sofa cushions, bags, bookshelf",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7094299": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly empty unit; only washer listed with dryer, dryer not seen.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Front-load style washer (white)",
+     "photo": 1,
+     "why": "hoses attached"
+    },
+    {
+     "confidence": "medium",
+     "item": "Red hard tool case",
+     "photo": 4,
+     "why": "on shelf"
+    },
+    {
+     "confidence": "low",
+     "item": "Motorized tool (floor polisher/sander head?) on shelf",
+     "photo": 4,
+     "why": "round motor housing with handle"
+    }
+   ],
+   "headline": "Washer, red tool case, floor machine/motor tool, shelving",
+   "photo_quality": "good",
+   "resale": [
+    150,
+    400
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7094302": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Clothes only.",
+   "finds": [],
+   "headline": "Laundry baskets of clothes, tote bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7094309": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Tool chest drawers may be empty.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Large stainless rolling workbench tool chest with butcher-block top (Husky/Craftsman style)",
+     "photo": 6,
+     "why": "clear, multiple drawers, power strip"
+    },
+    {
+     "confidence": "low",
+     "item": "Blue rolling tool cabinet (brand badge on top, possibly Snap-on/Mac)",
+     "photo": 4,
+     "why": "blue cabinet"
+    },
+    {
+     "confidence": "medium",
+     "item": "Aftermarket alloy wheel + 3 steel wheels",
+     "photo": 1,
+     "why": "stacked in corner"
+    },
+    {
+     "confidence": "medium",
+     "item": "Steam cleaner kit box, portable AC/dehumidifier",
+     "photo": 2,
+     "why": "boxes/units visible"
+    }
+   ],
+   "headline": "Big rolling tool chest w/ wood top, blue tool cabinet, wheels",
+   "photo_quality": "good",
+   "resale": [
+    500,
+    1200
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7094312": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low-value household and a used smoker.",
+   "finds": [],
+   "headline": "Char-Griller offset smoker, mirror, framed tapa cloth, shelves",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7094316": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "No paddles visible; rest is baby gear and a crate. Small and easy to clear.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Green/white sit-in kayak",
+     "photo": 6,
+     "why": "clear, looks intact"
+    },
+    {
+     "confidence": "high",
+     "item": "Yellow/white sit-in kayak",
+     "photo": 5,
+     "why": "behind the green one"
+    }
+   ],
+   "headline": "Two sit-in kayaks (Pelican-style), baby swing, pet crate",
+   "photo_quality": "good",
+   "resale": [
+    250,
+    500
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7094319": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Speakers may be cheap or blown; lots of household boxes. 10x20 = big haul.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Pair of large dual-woofer PA speaker cabinets",
+     "photo": 9,
+     "why": "tall cabinets at back"
+    },
+    {
+     "confidence": "high",
+     "item": "Mountain bike with front suspension",
+     "photo": 2,
+     "why": "clear"
+    },
+    {
+     "confidence": "high",
+     "item": "Coolers, big stock pots, water dispenser",
+     "photo": 1,
+     "why": "visible"
+    }
+   ],
+   "headline": "Big PA speaker cabinets, mountain bike, coolers, stock pots",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    550
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7094326": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Furniture shows wear; recliner mechanism exposed/broken.",
+   "finds": [],
+   "headline": "Worn sofas and loveseats (red leather, tufted gray), broken recliner",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7094330": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mattress and many sealed household boxes; contents unknown.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Black/yellow rolling tool box (Stanley-style)",
+     "photo": 1,
+     "why": "under table, center"
+    },
+    {
+     "confidence": "high",
+     "item": "Golf clubs in a blue bag",
+     "photo": 4,
+     "why": "irons visible by door"
+    },
+    {
+     "confidence": "medium",
+     "item": "Wooden console table, Hamilton Beach box, vintage leather suitcase",
+     "photo": 3,
+     "why": "visible"
+    }
+   ],
+   "headline": "Rolling tool box, golf clubs, console table, vacuum, boxes",
+   "photo_quality": "good",
+   "resale": [
+    100,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7095933": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy, lots of trash bags; one game box (photo 2) only.",
+   "finds": [],
+   "headline": "Bags, boxes, space heater, painted canvases, PC game box",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7095936": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed; nothing branded or valuable visible.",
+   "finds": [],
+   "headline": "Mini fridge, rocking horse, kitchen chairs, totes, clothes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7095942": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly bagged clothes and household boxes.",
+   "finds": [],
+   "headline": "Moving boxes, mattress, clothes bags, hutch, bed frame",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7095947": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Small unit of clothing totes.",
+   "finds": [],
+   "headline": "Clothes totes, bags, trash can, hair dryer",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7096060": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Ridgid/Ryobi could be empty cases; tire condition unknown.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Craftsman pancake air compressor",
+     "photo": 5,
+     "why": "red tank clearly visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Ryobi rolling case and Ridgid box/case",
+     "photo": 1,
+     "why": "brand names readable"
+    },
+    {
+     "confidence": "medium",
+     "item": "Guitar in hard/gig case",
+     "photo": 2,
+     "why": "case shape, behind boxes"
+    },
+    {
+     "confidence": "medium",
+     "item": "Set of 4 low-profile tires (some may be on rims)",
+     "photo": 7,
+     "why": "stacked by William & Mary crate"
+    },
+    {
+     "confidence": "medium",
+     "item": "Robot vacuum, power drill in milk crate, vintage wooden sled",
+     "photo": 3,
+     "why": "visible on crate/shelf"
+    }
+   ],
+   "headline": "Craftsman compressor, Ridgid & Ryobi gear, guitar, robot vac, tires",
+   "photo_quality": "good",
+   "resale": [
+    300,
+    700
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7096441": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Only 2 photos; back of unit is dark.",
+   "finds": [],
+   "headline": "BBQ grill/smoker, hand truck, Costco boxes, chairs, misc",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7096460": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Low value household.",
+   "finds": [],
+   "headline": "Totes of fabric/clothes, nightstand, bags, cardboard",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7096464": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Photos blurry; e-bike chargers/keys unknown. Strong unit if bikes run.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "White/orange fat-tire e-bike with battery",
+     "photo": 5,
+     "why": "clear, looks newer"
+    },
+    {
+     "confidence": "medium",
+     "item": "2 more e-bikes/bikes (one fat-tire), plus a bike rack",
+     "photo": 4,
+     "why": "behind boxes"
+    },
+    {
+     "confidence": "high",
+     "item": "Milwaukee M18 red tool/battery and Stanley rolling tool boxes",
+     "photo": 2,
+     "why": "red Milwaukee tool on yellow Stanley box"
+    },
+    {
+     "confidence": "medium",
+     "item": "Arctic Air / 'First Alert' boxed items, Ridgid-style orange tool bag",
+     "photo": 3,
+     "why": "labels partly readable"
+    },
+    {
+     "confidence": "low",
+     "item": "Wall of 6 heavy-duty totes (contents unknown)",
+     "photo": 6,
+     "why": "right wall"
+    }
+   ],
+   "headline": "3+ e-bikes (fat-tire), Milwaukee M18 tools, Stanley tool boxes",
+   "photo_quality": "partial",
+   "resale": [
+    1200,
+    3000
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7096473": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Lots of trash bags of unknown contents.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Simplehuman sensor trash can",
+     "photo": 2,
+     "why": "stainless with sensor"
+    },
+    {
+     "confidence": "medium",
+     "item": "Essex (Kodiak?) wagon/cart bag with tags",
+     "photo": 2,
+     "why": "tags attached"
+    },
+    {
+     "confidence": "medium",
+     "item": "Folding wagon, dark wood dresser, many faux orchid arrangements",
+     "photo": 8,
+     "why": "visible"
+    }
+   ],
+   "headline": "Essex folding wagon, Simplehuman trash can, dresser, artificial plants",
+   "photo_quality": "good",
+   "resale": [
+    150,
+    350
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7096485": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Nearly empty.",
+   "finds": [],
+   "headline": "A few backpacks, flannel shirt, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7096500": {
+   "at": "2026-12-19T15:47+00:00",
+   "by": "daily photo check",
+   "concerns": "Messy; red paint spill on floor. Low value.",
+   "finds": [],
+   "headline": "Car seats/interior parts, skateboard, BMX bike, HDX totes, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
   }
  }
 }
