@@ -88285,7 +88285,7 @@
   "bid3_at": "2026-12-11T18:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T18:45+00:00",
-  "checked": "2026-12-18T23:52+00:00",
+  "checked": "2026-12-19T00:47+00:00",
   "city": "Redmond",
   "contents": "Luggage, Baby Furniture, Fan, Decor, Clothes, Books",
   "current_bid": 10.0,
@@ -88309,7 +88309,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/redmond/7056957",
   "zip_code": null
@@ -92171,6 +92171,49 @@
   "tries": 1,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/kent/7081622",
+  "zip_code": null
+ },
+ "storagetreasures:7081743": {
+  "address": null,
+  "bid1": 80.0,
+  "bid1_at": "2026-12-18T22:47+00:00",
+  "bid24": 20.0,
+  "bid24_at": "2026-12-17T23:49+00:00",
+  "bid3": 80.0,
+  "bid3_at": "2026-12-18T20:47+00:00",
+  "bid8": 30.0,
+  "bid8_at": "2026-12-18T14:47+00:00",
+  "checked": "2026-12-19T00:47+00:00",
+  "city": "Lakewood",
+  "contents": "Furniture,pictures,boxes, clothing , shoes",
+  "current_bid": 80.0,
+  "distance_mi": 40.7,
+  "ended": true,
+  "ends_at": "2026-12-19T00:12:00+00:00",
+  "facility": "Public Storage 24405 -...",
+  "final": 160.0,
+  "first_seen": "2026-12-16T00:46+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/1/thumb.jpg",
+  "lat": 47.1597,
+  "lon": -122.5173,
+  "nbids": 18,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/8/6/6/0/6/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7081743",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/lakewood/7081743",
   "zip_code": null
  },
  "storagetreasures:7085923": {
