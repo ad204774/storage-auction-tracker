@@ -87505,7 +87505,7 @@
   "bid3_at": "2026-12-08T16:50+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-08T16:50+00:00",
-  "checked": "2026-12-20T23:38+00:00",
+  "checked": "2026-12-20T23:47+00:00",
   "city": "Vancouver",
   "contents": "Baby items, nerf guns, Appliances, Furniture, Toys",
   "current_bid": 10.0,
@@ -87531,7 +87531,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 7",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7039174",
   "zip_code": null
