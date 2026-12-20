@@ -76020,7 +76020,7 @@
   "bid3_at": "2026-12-02T23:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-02T23:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Portable ac unit, kirby vacuum, Appliances, Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -76044,7 +76044,7 @@
   "source_id": "7024519",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7024519",
   "zip_code": null
@@ -76238,7 +76238,7 @@
   "bid3_at": "2026-12-06T18:45+00:00",
   "bid8": 20.0,
   "bid8_at": "2026-12-06T18:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Camas",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Tools",
   "current_bid": 20.0,
@@ -76267,7 +76267,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "7 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/camas/7024531",
   "zip_code": null
@@ -77455,7 +77455,7 @@
   "bid3_at": "2026-12-11T22:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T22:46+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Appliances, Bedding / Clothing, Books / Files / Cabinets, Boxes / Bags / Totes, Electronics / Comput",
   "current_bid": 10.0,
@@ -77484,7 +77484,7 @@
   "tags": [
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7026582",
   "zip_code": null
@@ -87495,6 +87495,92 @@
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7039171",
   "zip_code": null
  },
+ "storagetreasures:7039174": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-08T16:50+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-08T16:50+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-08T16:50+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-08T16:50+00:00",
+  "checked": "2026-12-20T22:47+00:00",
+  "city": "Vancouver",
+  "contents": "Baby items, nerf guns, Appliances, Furniture, Toys",
+  "current_bid": 10.0,
+  "distance_mi": 136.7,
+  "ended": false,
+  "ends_at": "2026-12-20T21:30:00+00:00",
+  "facility": "Public Storage 77625 -...",
+  "first_seen": "2026-12-06T19:45+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/5/9/thumb.jpg",
+  "lat": 45.6544,
+  "lon": -122.6201,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/5/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/6/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/6/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/6/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/6/4/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7039174",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 7",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7039174",
+  "zip_code": null
+ },
+ "storagetreasures:7039177": {
+  "address": null,
+  "bid1": 120.0,
+  "bid1_at": "2026-12-18T22:47+00:00",
+  "bid24": 120.0,
+  "bid24_at": "2026-12-18T22:47+00:00",
+  "bid3": 120.0,
+  "bid3_at": "2026-12-18T22:47+00:00",
+  "bid8": 120.0,
+  "bid8_at": "2026-12-18T22:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
+  "city": "Vancouver",
+  "contents": "Snowboard, skateboards, drum set, Bedding / Clothing, Furniture, Tools",
+  "current_bid": 120.0,
+  "distance_mi": 136.7,
+  "ended": false,
+  "ends_at": "2026-12-20T21:35:00+00:00",
+  "facility": "Public Storage 77625 -...",
+  "final": 120.0,
+  "first_seen": "2026-12-06T19:45+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/7/7/thumb.jpg",
+  "lat": 45.6544,
+  "lon": -122.6201,
+  "nbids": 8,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/7/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/7/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/7/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/8/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/8/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/8/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/2/7/5/6/8/3/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7039177",
+  "state": "WA",
+  "tags": [
+   "tools",
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "5 x 5",
+  "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7039177",
+  "zip_code": null
+ },
  "storagetreasures:7039227": {
   "address": null,
   "bid1": 150.0,
@@ -87550,7 +87636,7 @@
   "bid3_at": "2026-12-11T16:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T16:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
@@ -87578,7 +87664,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7039230",
   "zip_code": null
@@ -88595,7 +88681,7 @@
   "bid3_at": "2026-12-08T00:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-08T00:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Kelso",
   "contents": "eScooter, Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Tools",
   "current_bid": 10.0,
@@ -88625,7 +88711,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/kelso/7041807",
   "zip_code": null
@@ -92231,7 +92317,7 @@
   "bid3_at": "2026-12-11T18:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T18:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Appliances, Bedding / Clothing, Electronics / Computers, Furniture, Tools",
   "current_bid": 10.0,
@@ -92263,7 +92349,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7047473",
   "zip_code": null
@@ -92463,7 +92549,7 @@
   "bid3_at": "2026-12-10T21:49+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T21:49+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Furniture, Tools",
   "current_bid": 10.0,
@@ -92491,7 +92577,7 @@
    "tools",
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7047486",
   "zip_code": null
@@ -92863,7 +92949,7 @@
   "bid3_at": "2026-12-11T07:39+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T07:39+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Keyboard,mountain bike, Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
@@ -92892,7 +92978,7 @@
    "furniture",
    "bike"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 7",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7048599",
   "zip_code": null
@@ -93173,7 +93259,7 @@
   "bid3_at": "2026-12-10T14:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T14:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Camas",
   "contents": "Shoe boxes, fishing rods, Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -93201,7 +93287,7 @@
   "tags": [
    "fishing"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/camas/7049421",
   "zip_code": null
@@ -94567,7 +94653,7 @@
   "bid3_at": "2026-12-10T17:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T17:45+00:00",
-  "checked": "2026-12-20T21:47+00:00",
+  "checked": "2026-12-20T22:47+00:00",
   "city": "Vancouver",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers",
   "current_bid": 10.0,
@@ -94593,7 +94679,7 @@
   "tags": [
    "electronics"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/vancouver/7054669",
   "zip_code": null
@@ -99807,6 +99893,48 @@
   "tries": 1,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7091047",
+  "zip_code": null
+ },
+ "storagetreasures:7092674": {
+  "address": null,
+  "bid1": 40.0,
+  "bid1_at": "2026-12-20T19:48+00:00",
+  "bid24": 30.0,
+  "bid24_at": "2026-12-19T20:48+00:00",
+  "bid3": 40.0,
+  "bid3_at": "2026-12-20T17:49+00:00",
+  "bid8": 40.0,
+  "bid8_at": "2026-12-20T12:35+00:00",
+  "checked": "2026-12-20T22:47+00:00",
+  "city": "Kent",
+  "contents": "A large, mixed assortment of men\u2019s apparel (shirts, tees, polos, hoodies, sweatshirts, jeans, and ou...",
+  "current_bid": 60.0,
+  "distance_mi": 19.8,
+  "ended": true,
+  "ends_at": "2026-12-20T21:30:00+00:00",
+  "facility": "Private Seller - BigMa...",
+  "final": 60.0,
+  "first_seen": "2026-12-18T03:46+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/6/1/thumb.jpg",
+  "lat": 47.3813,
+  "lon": -122.2117,
+  "nbids": 7,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/6/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/6/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/6/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/6/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/7/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/0/8/7/2/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7092674",
+  "state": "WA",
+  "tags": [],
+  "tries": 1,
+  "unit_size": "5 x 5",
+  "url": "https://www.storagetreasures.com/auctions/wa/kent/7092674",
   "zip_code": null
  },
  "storagetreasures:7092725": {
