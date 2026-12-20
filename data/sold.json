@@ -79281,7 +79281,7 @@
   "bid3_at": "2026-12-04T20:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-04T20:47+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -79307,7 +79307,7 @@
   "source_id": "7033086",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "5 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033086",
   "zip_code": null
@@ -79448,7 +79448,7 @@
   "bid3_at": "2026-12-11T21:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T21:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
@@ -79476,7 +79476,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033090",
   "zip_code": null
@@ -79585,7 +79585,7 @@
   "bid3_at": "2026-12-15T03:46+00:00",
   "bid8": 30.0,
   "bid8_at": "2026-12-15T03:46+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Safe. Dresser., Boxes / Bags / Totes",
   "current_bid": 30.0,
@@ -79614,7 +79614,7 @@
   "tags": [
    "dresser"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033095",
   "zip_code": null
@@ -79940,7 +79940,7 @@
   "bid3_at": "2026-12-11T18:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T18:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
@@ -79966,7 +79966,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033103",
   "zip_code": null
@@ -80070,7 +80070,7 @@
   "bid3_at": "2026-12-09T17:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-09T17:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Issaquah",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -80094,7 +80094,7 @@
   "source_id": "7033106",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/issaquah/7033106",
   "zip_code": null
@@ -80241,7 +80241,7 @@
   "bid3_at": "2026-12-04T23:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-04T23:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Sammamish",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -80268,7 +80268,7 @@
   "source_id": "7033111",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "8 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/sammamish/7033111",
   "zip_code": null
@@ -80283,7 +80283,7 @@
   "bid3_at": "2026-12-10T20:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-10T20:46+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Kirkland",
   "contents": "Couches., Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -80309,7 +80309,7 @@
   "source_id": "7033113",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 30",
   "url": "https://www.storagetreasures.com/auctions/wa/kirkland/7033113",
   "zip_code": null
@@ -80694,7 +80694,7 @@
   "bid3_at": "2026-12-10T20:46+00:00",
   "bid8": 20.0,
   "bid8_at": "2026-12-10T20:46+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Issaquah",
   "contents": "Appliances, Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Tools, Toy",
   "current_bid": 20.0,
@@ -80725,7 +80725,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/issaquah/7033126",
   "zip_code": null
@@ -80875,7 +80875,7 @@
   "bid3_at": "2026-12-07T20:52+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-07T20:52+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Lots of chairs and table, Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
@@ -80902,7 +80902,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 25",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033252",
   "zip_code": null
@@ -81008,7 +81008,7 @@
   "bid3_at": "2026-12-07T19:46+00:00",
   "bid8": 30.0,
   "bid8_at": "2026-12-07T19:46+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Boxes furniture hidden gem, Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 30.0,
@@ -81034,7 +81034,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033255",
   "zip_code": null
@@ -81142,7 +81142,7 @@
   "bid3_at": "2026-12-10T00:46+00:00",
   "bid8": 20.0,
   "bid8_at": "2026-12-10T00:46+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture, Tools",
   "current_bid": 20.0,
@@ -81172,7 +81172,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033262",
   "zip_code": null
@@ -81232,7 +81232,7 @@
   "bid3_at": "2026-12-09T23:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-09T23:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -81257,7 +81257,7 @@
   "source_id": "7033265",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033265",
   "zip_code": null
@@ -81358,7 +81358,7 @@
   "bid3_at": "2026-12-11T07:39+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T07:39+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -81382,7 +81382,7 @@
   "source_id": "7033269",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033269",
   "zip_code": null
@@ -81397,7 +81397,7 @@
   "bid3_at": "2026-12-11T22:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-11T22:46+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Redmond",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Furniture",
   "current_bid": 10.0,
@@ -81423,7 +81423,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "7 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/redmond/7033273",
   "zip_code": null
@@ -81485,7 +81485,7 @@
   "bid3_at": "2026-12-09T01:45+00:00",
   "bid8": 20.0,
   "bid8_at": "2026-12-09T01:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Bellevue",
   "contents": "Motorcycle helmets. Standup desk, Bedding / Clothing, Furniture",
   "current_bid": 20.0,
@@ -81510,7 +81510,7 @@
    "furniture",
    "motorcycle"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/bellevue/7033275",
   "zip_code": null
@@ -81925,7 +81925,7 @@
   "bid3_at": "2026-12-08T22:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-08T22:47+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Kirkland",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -81952,7 +81952,7 @@
   "source_id": "7033295",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/kirkland/7033295",
   "zip_code": null
@@ -81967,7 +81967,7 @@
   "bid3_at": "2026-12-09T01:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-09T01:45+00:00",
-  "checked": "2026-12-20T04:48+00:00",
+  "checked": "2026-12-20T05:47+00:00",
   "city": "Kirkland",
   "contents": "Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -81992,7 +81992,7 @@
   "source_id": "7033298",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/kirkland/7033298",
   "zip_code": null
