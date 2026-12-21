@@ -28460,38 +28460,6 @@
   "url": "https://www.storagetreasures.com/auctions/wa/mill%20creek/6962943",
   "zip_code": null
  },
- "storagetreasures:6964782": {
-  "address": null,
-  "city": "Puyallup",
-  "contents": "Baseball cards! Antiques! Record player ! Guitar! Glass display case! Collectables, Appliances, Book...",
-  "current_bid": 9010.0,
-  "distance_mi": 34.4,
-  "ends_at": "2026-11-21T07:07:00+00:00",
-  "facility": "Public Storage 08167 -...",
-  "first_seen": "2026-11-20T00:04+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/2/8/thumb.jpg",
-  "lat": 47.1556,
-  "lon": -122.2998,
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/2/8/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/2/9/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/0/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/3/2/4/3/7/giant.jpg"
-  ],
-  "source": "storagetreasures",
-  "source_id": "6964782",
-  "state": "WA",
-  "tags": [],
-  "unit_size": "10 x 21",
-  "url": "https://www.storagetreasures.com/auctions/wa/puyallup/6964782",
-  "zip_code": null
- },
  "storagetreasures:6965016": {
   "address": null,
   "bid1": 20.0,
