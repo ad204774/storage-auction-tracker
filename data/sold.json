@@ -97330,7 +97330,7 @@
   "bid3_at": "2026-12-15T20:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-15T20:47+00:00",
-  "checked": "2026-12-21T05:48+00:00",
+  "checked": "2026-12-21T06:47+00:00",
   "city": "Lynnwood",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture",
   "current_bid": 10.0,
@@ -97359,7 +97359,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/lynnwood/7059609",
   "zip_code": null
@@ -98075,7 +98075,7 @@
   "bid3_at": "2026-12-12T15:45+00:00",
   "bid8": 20.0,
   "bid8_at": "2026-12-12T15:45+00:00",
-  "checked": "2026-12-21T05:48+00:00",
+  "checked": "2026-12-21T06:47+00:00",
   "city": "Seattle",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes",
   "current_bid": 20.0,
@@ -98101,7 +98101,7 @@
   "source_id": "7059688",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7059688",
   "zip_code": null
@@ -98294,7 +98294,7 @@
   "bid3_at": "2026-12-14T05:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-14T05:45+00:00",
-  "checked": "2026-12-21T05:48+00:00",
+  "checked": "2026-12-21T06:47+00:00",
   "city": "Shoreline",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers, Furniture",
   "current_bid": 10.0,
@@ -98325,7 +98325,7 @@
    "furniture",
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/shoreline/7059698",
   "zip_code": null
