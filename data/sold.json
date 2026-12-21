@@ -103691,6 +103691,44 @@
   "url": "https://www.storagetreasures.com/auctions/wa/kent/7092725",
   "zip_code": null
  },
+ "storagetreasures:7093797": {
+  "address": null,
+  "bid1": 30.0,
+  "bid1_at": "2026-12-21T15:48+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-20T16:47+00:00",
+  "bid3": 30.0,
+  "bid3_at": "2026-12-21T06:47+00:00",
+  "bid8": 30.0,
+  "bid8_at": "2026-12-21T06:47+00:00",
+  "checked": "2026-12-21T17:47+00:00",
+  "city": "Lacey",
+  "contents": "Unit appears to contain boxes, totes, artwork, tables, furniture, books, household goods, shelves, a...",
+  "current_bid": 30.0,
+  "distance_mi": 55.2,
+  "ended": true,
+  "ends_at": "2026-12-21T17:26:00+00:00",
+  "facility": "Public Storage 23968 -...",
+  "final": 40.0,
+  "first_seen": "2026-12-18T17:47+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/9/4/3/0/thumb.jpg",
+  "lat": 47.0426,
+  "lon": -122.7755,
+  "nbids": 5,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/9/4/3/0/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7093797",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/lacey/7093797",
+  "zip_code": null
+ },
  "storagetreasures:7096441": {
   "address": null,
   "bid1": 10.0,
