@@ -112303,7 +112303,7 @@
   "bid3_at": "2026-12-16T20:50+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-16T20:50+00:00",
-  "checked": "2026-12-22T22:47+00:00",
+  "checked": "2026-12-22T23:47+00:00",
   "city": "Lakewood",
   "contents": "Portable washer, music CDs, plastic dresser, TV, rugs, suitcases, vacuum, iron board, ect.",
   "current_bid": 10.0,
@@ -112331,7 +112331,7 @@
    "washer",
    "tv"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/lakewood/7068477",
   "zip_code": null
@@ -112346,7 +112346,7 @@
   "bid3_at": "2026-12-15T23:48+00:00",
   "bid8": 110.0,
   "bid8_at": "2026-12-15T23:48+00:00",
-  "checked": "2026-12-22T22:47+00:00",
+  "checked": "2026-12-22T23:47+00:00",
   "city": "Lakewood",
   "contents": "Tool table, wooden chests, printer, boxes, totes, ladder, suitcase, ect.",
   "current_bid": 110.0,
@@ -112370,7 +112370,7 @@
   "source_id": "7068478",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/lakewood/7068478",
   "zip_code": null
