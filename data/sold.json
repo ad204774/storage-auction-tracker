@@ -34216,6 +34216,52 @@
   "url": "https://www.storagetreasures.com/auctions/wa/richland/6961211",
   "zip_code": null
  },
+ "storagetreasures:6961379": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-22T16:47+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-21T17:47+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-22T14:50+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-22T06:50+00:00",
+  "checked": "2026-12-22T20:32+00:00",
+  "city": "Mill Creek",
+  "contents": "Furniture, boxes, household goods, TV, Chairs, vacuum, desk.",
+  "current_bid": 10.0,
+  "distance_mi": 24.4,
+  "ended": true,
+  "ends_at": "2026-12-22T18:00:00+00:00",
+  "facility": "SmartStop - Mill Creek...",
+  "final": 20.0,
+  "first_seen": "2026-11-20T00:04+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/6/8/thumb.jpg",
+  "lat": 47.8524,
+  "lon": -122.2014,
+  "nbids": 2,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/6/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/6/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/7/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/7/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/7/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/0/7/0/7/5/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "6961379",
+  "state": "WA",
+  "tags": [
+   "furniture",
+   "tv"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/mill%20creek/6961379",
+  "zip_code": null
+ },
  "storagetreasures:6961424": {
   "address": null,
   "bid1": 10.0,
@@ -67233,7 +67279,7 @@
   "bid3_at": "2026-12-10T17:45+00:00",
   "bid8": 40.0,
   "bid8_at": "2026-12-10T17:45+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Mill Creek",
   "contents": "Furniture, totes, clothing, artwork, decor, ironing board, portable ac unit or swamp cooler",
   "current_bid": 40.0,
@@ -67261,7 +67307,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 12",
   "url": "https://www.storagetreasures.com/auctions/wa/mill%20creek/7013106",
   "zip_code": null
@@ -94766,7 +94812,7 @@
   "bid3_at": "2026-12-15T00:45+00:00",
   "bid8": 90.0,
   "bid8_at": "2026-12-15T00:45+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Olympia",
   "contents": "Electric Scooters\nToolbox\nGiant Beanbag\nTruck Toolbox",
   "current_bid": 90.0,
@@ -94797,7 +94843,7 @@
   "tags": [
    "toolbox"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/olympia/7049011",
   "zip_code": null
@@ -94895,7 +94941,7 @@
   "bid3_at": "2026-12-13T19:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-13T19:45+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Olympia",
   "contents": "Appliances\nDishes\nFurniture\nToys",
   "current_bid": 10.0,
@@ -94926,7 +94972,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/olympia/7049022",
   "zip_code": null
@@ -95808,7 +95854,7 @@
   "bid3_at": "2026-12-12T00:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-12T00:46+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Puyallup",
   "contents": "Furniture, Lamps,  Boxes, Etc.",
   "current_bid": 10.0,
@@ -95834,7 +95880,7 @@
   "tags": [
    "furniture"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/puyallup/7052939",
   "zip_code": null
@@ -97353,7 +97399,7 @@
   "bid3_at": "2026-12-14T19:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-14T19:45+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Puyallup",
   "contents": "Metal Shelving, Totes, Boxes, Mattress, Dresser and more.",
   "current_bid": 10.0,
@@ -97376,7 +97422,7 @@
   "tags": [
    "dresser"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/puyallup/7054910",
   "zip_code": null
@@ -98411,7 +98457,7 @@
   "bid3_at": "2026-12-14T20:46+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-14T20:46+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Everett",
   "contents": "bike, hunting themed items",
   "current_bid": 10.0,
@@ -98439,7 +98485,7 @@
   "tags": [
    "bike"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/everett/7058057",
   "zip_code": null
@@ -105939,7 +105985,7 @@
   "bid3_at": "2026-12-17T04:46+00:00",
   "bid8": 40.0,
   "bid8_at": "2026-12-17T04:46+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Tacoma",
   "contents": "Vehicle is not p[art of the sale of this unit. Boxes, totes and bag.",
   "current_bid": 40.0,
@@ -105960,7 +106006,7 @@
   "source_id": "7065802",
   "state": "WA",
   "tags": [],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 20",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7065802",
   "zip_code": null
@@ -105975,7 +106021,7 @@
   "bid3_at": "2026-12-16T21:48+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-16T21:48+00:00",
-  "checked": "2026-12-22T19:47+00:00",
+  "checked": "2026-12-22T20:32+00:00",
   "city": "Tacoma",
   "contents": "Fishing poles, nut cracker, China hutch, totes, bookshelf, boxes, tackle box, safe, trunk, paint spr...",
   "current_bid": 10.0,
@@ -106002,7 +106048,7 @@
   "tags": [
    "fishing"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7065803",
   "zip_code": null
@@ -118360,6 +118406,51 @@
   "tries": 1,
   "unit_size": "5 x 5",
   "url": "https://www.storagetreasures.com/auctions/wa/kent/7092674",
+  "zip_code": null
+ },
+ "storagetreasures:7092723": {
+  "address": null,
+  "bid1": 20.0,
+  "bid1_at": "2026-12-22T17:47+00:00",
+  "bid24": 20.0,
+  "bid24_at": "2026-12-21T18:48+00:00",
+  "bid3": 20.0,
+  "bid3_at": "2026-12-22T15:48+00:00",
+  "bid8": 20.0,
+  "bid8_at": "2026-12-22T06:50+00:00",
+  "checked": "2026-12-22T20:32+00:00",
+  "city": "Kent",
+  "contents": "Electronics, burners, surveillance cameras, heaters, equipment; all electronics are in working",
+  "current_bid": 20.0,
+  "distance_mi": 19.8,
+  "ended": true,
+  "ends_at": "2026-12-22T19:30:00+00:00",
+  "facility": "Private Seller - Kapat...",
+  "final": 20.0,
+  "first_seen": "2026-12-18T03:46+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/6/8/thumb.jpg",
+  "lat": 47.3813,
+  "lon": -122.2117,
+  "nbids": 2,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/6/8/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/6/9/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/7/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/7/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/7/2/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/7/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/7/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/7/1/1/7/5/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7092723",
+  "state": "WA",
+  "tags": [
+   "electronics"
+  ],
+  "tries": 1,
+  "unit_size": "5 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/kent/7092723",
   "zip_code": null
  },
  "storagetreasures:7092725": {
