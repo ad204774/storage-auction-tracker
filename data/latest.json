@@ -106,7 +106,7 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "baskets scooter lamp shelving bags totes clothing lock box",
-  "current_bid": 30.0,
+  "current_bid": 50.0,
   "ends_at": "2026-12-23T21:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/3/1/8/7/9/thumb.jpg",
   "lat": 47.2126,
@@ -353,7 +353,7 @@
   "address": null,
   "unit_size": "5 x 10",
   "contents": "Toys! Boxes!, Boxes / Bags / Totes",
-  "current_bid": 20.0,
+  "current_bid": 40.0,
   "ends_at": "2026-12-24T03:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/5/0/3/4/7/2/thumb.jpg",
   "lat": 47.2126,
@@ -3681,7 +3681,7 @@
   "lat": 47.5991,
   "lon": -122.3322,
   "distance_mi": 20.7,
-  "first_seen": "2026-12-23T20:47+00:00",
+  "first_seen": "2026-12-23T20:55+00:00",
   "tags": [
    "camping"
   ],
@@ -11330,7 +11330,7 @@
   "address": null,
   "unit_size": "10 x 45",
   "contents": "Telescoping Spotlight Stands, Flashlight, Boxes",
-  "current_bid": 10.0,
+  "current_bid": 30.0,
   "ends_at": "2026-12-29T22:10:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/6/9/7/0/5/6/thumb.jpg",
   "lat": 47.0732,
@@ -12974,7 +12974,7 @@
   "lat": 47.4706,
   "lon": -122.3403,
   "distance_mi": 22.1,
-  "first_seen": "2026-12-23T20:47+00:00",
+  "first_seen": "2026-12-23T20:55+00:00",
   "tags": [
    "tools"
   ],
@@ -13444,7 +13444,7 @@
   "lat": 47.4706,
   "lon": -122.3403,
   "distance_mi": 22.1,
-  "first_seen": "2026-12-23T20:47+00:00",
+  "first_seen": "2026-12-23T20:55+00:00",
   "tags": [],
   "photos": [
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/7/9/2/3/giant.jpg",
