@@ -120033,5 +120033,37 @@
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/kent/7099687",
   "zip_code": null
+ },
+ "storagetreasures:7108847": {
+  "address": null,
+  "checked": "2026-12-23T00:47+00:00",
+  "city": "Tacoma",
+  "contents": "Boxes, mattress, household items, clothes.",
+  "current_bid": 10.0,
+  "distance_mi": 36.5,
+  "ended": true,
+  "ends_at": "2026-12-22T23:50:00+00:00",
+  "facility": "Public Storage 26924 -...",
+  "final": 0.0,
+  "first_seen": "2026-12-22T23:47+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/8/8/4/0/3/thumb.jpg",
+  "lat": 47.2126,
+  "lon": -122.4658,
+  "nbids": 0,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/8/8/4/0/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/8/8/4/0/4/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/8/8/4/0/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/8/8/4/0/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/8/8/4/0/7/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7108847",
+  "state": "WA",
+  "tags": [],
+  "tries": 1,
+  "unit_size": "10 x 30",
+  "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7108847",
+  "zip_code": null
  }
 }
