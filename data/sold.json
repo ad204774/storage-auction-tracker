@@ -121013,7 +121013,7 @@
   "bid3_at": "2026-12-17T19:49+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-17T19:49+00:00",
-  "checked": "2026-12-24T14:43+00:00",
+  "checked": "2026-12-24T15:43+00:00",
   "city": "Tacoma",
   "contents": "Totes, computers, clothing, shoes, items falling out of door\n, Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -121038,7 +121038,7 @@
   "source_id": "7070922",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7070922",
   "zip_code": null
@@ -139872,7 +139872,7 @@
   "bid3_at": "2026-12-19T00:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-19T00:47+00:00",
-  "checked": "2026-12-24T14:43+00:00",
+  "checked": "2026-12-24T15:43+00:00",
   "city": "Seattle",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers",
   "current_bid": 10.0,
@@ -139899,7 +139899,7 @@
   "tags": [
    "electronics"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "7 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7087010",
   "zip_code": null
@@ -141661,7 +141661,7 @@
   "bid3_at": "2026-12-18T19:05+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-18T19:05+00:00",
-  "checked": "2026-12-24T14:43+00:00",
+  "checked": "2026-12-24T15:43+00:00",
   "city": "Bremerton",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes",
   "current_bid": 10.0,
@@ -141685,7 +141685,7 @@
   "source_id": "7088831",
   "state": "WA",
   "tags": [],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "5 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/bremerton/7088831",
   "zip_code": null
