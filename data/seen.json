@@ -1,27 +1,4 @@
 {
- "bid13:337435": {
-  "address": "1806 4th Ave, yakima, WA, 98902",
-  "city": "Yakima",
-  "contents": "Tools, Misc, Golf clubs, Car seats, Kids toys, Salon Sink Chair, Salon Stand, Barber Items",
-  "current_bid": null,
-  "distance_mi": 92.9,
-  "ends_at": "2026-11-24T12:00:00-08:00",
-  "facility": "Express Storage-Yakima",
-  "first_seen": "2026-11-20T05:36+00:00",
-  "image_url": null,
-  "lat": 46.5934,
-  "lon": -120.5311,
-  "photos": [],
-  "source": "bid13",
-  "source_id": "337435",
-  "state": "WA",
-  "tags": [
-   "tools"
-  ],
-  "unit_size": "Unit 3",
-  "url": "https://bid13.com/node/337435",
-  "zip_code": "98902"
- },
  "bid13:337798": {
   "address": "11809 valley E ave, puyallup, WA, 98372",
   "city": "Puyallup",
@@ -132,52 +109,6 @@
   "unit_size": "Unit 57",
   "url": "https://bid13.com/node/338203",
   "zip_code": "98372"
- },
- "bid13:338208": {
-  "address": "1806 4th Ave, yakima, WA, 98902",
-  "city": "Yakima",
-  "contents": "Boxes, Misc, Full, Vacuums, Wood furniture, T.v's",
-  "current_bid": null,
-  "distance_mi": 92.9,
-  "ends_at": "2026-11-24T12:00:00-08:00",
-  "facility": "Express Storage-Yakima",
-  "first_seen": "2026-11-20T05:36+00:00",
-  "image_url": null,
-  "lat": 46.5934,
-  "lon": -120.5311,
-  "photos": [],
-  "source": "bid13",
-  "source_id": "338208",
-  "state": "WA",
-  "tags": [
-   "furniture"
-  ],
-  "unit_size": "Unit 30",
-  "url": "https://bid13.com/node/338208",
-  "zip_code": "98902"
- },
- "bid13:338423": {
-  "address": "1806 4th Ave, yakima, WA, 98902",
-  "city": "Yakima",
-  "contents": "Boxes, Misc, Full, Wooden furniture, Baby toys",
-  "current_bid": null,
-  "distance_mi": 92.9,
-  "ends_at": "2026-11-24T12:00:00-08:00",
-  "facility": "Express Storage-Yakima",
-  "first_seen": "2026-11-20T05:36+00:00",
-  "image_url": null,
-  "lat": 46.5934,
-  "lon": -120.5311,
-  "photos": [],
-  "source": "bid13",
-  "source_id": "338423",
-  "state": "WA",
-  "tags": [
-   "furniture"
-  ],
-  "unit_size": "Unit 104",
-  "url": "https://bid13.com/node/338423",
-  "zip_code": "98902"
  },
  "bid13:339923": {
   "address": "9324 Old Military Rd NE, Bremerton, WA, 98311",
@@ -22695,52 +22626,6 @@
   "tags": [],
   "unit_size": "10 x 15",
   "url": "https://www.storagetreasures.com/auctions/wa/east%20wenatchee/6977370",
-  "zip_code": null
- },
- "storagetreasures:6977377": {
-  "address": null,
-  "bid1": 40.0,
-  "bid1_at": "2026-11-24T18:49+00:00",
-  "bid24": 10.0,
-  "bid24_at": "2026-11-23T19:48+00:00",
-  "bid3": 10.0,
-  "bid3_at": "2026-11-24T16:47+00:00",
-  "bid8": 10.0,
-  "bid8_at": "2026-11-24T06:55+00:00",
-  "city": "Everett",
-  "contents": "Yard Tools, Wood Ladder, Cot and Chair, Multiple totes and boxes with unknown contents, Fan, Cleanin...",
-  "current_bid": 40.0,
-  "distance_mi": 29.7,
-  "ends_at": "2026-11-24T20:00:00+00:00",
-  "facility": "Everett Downtown Stora...",
-  "first_seen": "2026-11-20T00:04+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/3/2/thumb.jpg",
-  "lat": 47.9376,
-  "lon": -122.2165,
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/3/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/3/3/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/3/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/3/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/4/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/4/2/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/4/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/4/7/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/5/1/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/5/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/5/5/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/5/6/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/6/4/giant.jpg",
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/8/2/5/3/6/5/giant.jpg"
-  ],
-  "source": "storagetreasures",
-  "source_id": "6977377",
-  "state": "WA",
-  "tags": [
-   "tools"
-  ],
-  "unit_size": "10 x 10",
-  "url": "https://www.storagetreasures.com/auctions/wa/everett/6977377",
   "zip_code": null
  },
  "storagetreasures:6977841": {
