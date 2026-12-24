@@ -147938,5 +147938,46 @@
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7109022",
   "zip_code": null
+ },
+ "storagetreasures:7111380": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-23T21:48+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-23T21:48+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-23T21:48+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-23T21:48+00:00",
+  "checked": "2026-12-24T23:43+00:00",
+  "city": "Seattle",
+  "contents": "Hangers, Clothes, boxes, Camping Chairs, Wire Rack, Bags, Totes",
+  "current_bid": 10.0,
+  "distance_mi": 20.7,
+  "ended": false,
+  "ends_at": "2026-12-24T23:09:00+00:00",
+  "facility": "SecureSpace Self Stora...",
+  "final": 0.0,
+  "first_seen": "2026-12-23T20:55+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/7/0/6/3/thumb.jpg",
+  "lat": 47.5991,
+  "lon": -122.3322,
+  "nbids": 0,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/7/0/6/3/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/7/0/6/5/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/7/0/6/7/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/7/0/6/9/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7111380",
+  "state": "WA",
+  "tags": [
+   "camping"
+  ],
+  "tries": 1,
+  "unit_size": "5 x 5",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/7111380",
+  "zip_code": null
  }
 }
