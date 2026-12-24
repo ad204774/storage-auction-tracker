@@ -139872,7 +139872,7 @@
   "bid3_at": "2026-12-19T00:47+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-19T00:47+00:00",
-  "checked": "2026-12-24T15:43+00:00",
+  "checked": "2026-12-24T16:43+00:00",
   "city": "Seattle",
   "contents": "Bedding / Clothing, Boxes / Bags / Totes, Electronics / Computers",
   "current_bid": 10.0,
@@ -139899,7 +139899,7 @@
   "tags": [
    "electronics"
   ],
-  "tries": 2,
+  "tries": 3,
   "unit_size": "7 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7087010",
   "zip_code": null
