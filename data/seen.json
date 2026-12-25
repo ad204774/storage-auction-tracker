@@ -13536,27 +13536,6 @@
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/6962005",
   "zip_code": null
  },
- "storagetreasures:6962009": {
-  "address": null,
-  "city": "Mill Creek",
-  "contents": "Chairs, totes, books, Christmas tree, toys, guitar case, cushions, small stand, bedding, baskets, ma...",
-  "current_bid": 10.0,
-  "distance_mi": 24.4,
-  "ends_at": "2026-11-25T09:05:00+00:00",
-  "facility": "Sound Storage of Mill ...",
-  "first_seen": "2026-11-20T00:04+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/6/7/1/1/9/1/3/thumb.jpg",
-  "lat": 47.8524,
-  "lon": -122.2014,
-  "photos": [],
-  "source": "storagetreasures",
-  "source_id": "6962009",
-  "state": "WA",
-  "tags": [],
-  "unit_size": "10 x 8",
-  "url": "https://www.storagetreasures.com/auctions/wa/mill%20creek/6962009",
-  "zip_code": null
- },
  "storagetreasures:6962605": {
   "address": null,
   "bid1": 160.0,
