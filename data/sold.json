@@ -148164,6 +148164,47 @@
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7109022",
   "zip_code": null
  },
+ "storagetreasures:7110733": {
+  "address": null,
+  "bid1": 10.0,
+  "bid1_at": "2026-12-24T02:46+00:00",
+  "bid24": 10.0,
+  "bid24_at": "2026-12-24T02:46+00:00",
+  "bid3": 10.0,
+  "bid3_at": "2026-12-24T02:46+00:00",
+  "bid8": 10.0,
+  "bid8_at": "2026-12-24T02:46+00:00",
+  "checked": "2026-12-26T16:43+00:00",
+  "city": "Kent",
+  "contents": "Furniture! Clothing !, Bedding / Clothing, Boxes / Bags / Totes, Furniture",
+  "current_bid": 10.0,
+  "distance_mi": 19.8,
+  "ended": true,
+  "ends_at": "2026-12-26T16:08:00+00:00",
+  "facility": "Public Storage 07047 -...",
+  "final": 100.0,
+  "first_seen": "2026-12-23T18:49+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/2/0/4/6/thumb.jpg",
+  "lat": 47.3813,
+  "lon": -122.2117,
+  "nbids": 11,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/2/0/4/6/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/2/0/5/0/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/2/0/5/1/giant.jpg",
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/0/2/0/5/2/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7110733",
+  "state": "WA",
+  "tags": [
+   "furniture"
+  ],
+  "tries": 1,
+  "unit_size": "10 x 15",
+  "url": "https://www.storagetreasures.com/auctions/wa/kent/7110733",
+  "zip_code": null
+ },
  "storagetreasures:7111380": {
   "address": null,
   "bid1": 10.0,
