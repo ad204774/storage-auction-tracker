@@ -101430,7 +101430,7 @@
   "bid3_at": "2026-12-14T23:45+00:00",
   "bid8": 10.0,
   "bid8_at": "2026-12-14T23:45+00:00",
-  "checked": "2026-12-27T18:44+00:00",
+  "checked": "2026-12-27T18:56+00:00",
   "city": "Tacoma",
   "contents": "Electronics, Sound board, music equipment, drums, wall art, VHS tapes, kitchenware, camp chair, bins...",
   "current_bid": 10.0,
@@ -101463,7 +101463,7 @@
   "tags": [
    "electronics"
   ],
-  "tries": 1,
+  "tries": 2,
   "unit_size": "10 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7054751",
   "zip_code": null
