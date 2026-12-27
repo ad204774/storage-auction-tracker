@@ -86,6 +86,28 @@ def build(out_dir: Path, auctions: list[Auction], new: list[Auction], cfg: dict,
         shutil.copy(f, out_dir / f.name)
 
 
+def _load(out_dir: Path) -> dict:
+    try:
+        return json.loads((out_dir / "auctions.json").read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def has_auctions(out_dir: Path) -> bool:
+    return bool(_load(out_dir).get("auctions"))
+
+
+def mark_stale(out_dir: Path, errors: list[str], now: datetime | None = None) -> None:
+    """Keep the published list and its "updated" time, and flag that the latest update found nothing."""
+    data = _load(out_dir)
+    if not data:
+        return
+    now = now or datetime.now(timezone.utc)
+    data["stale"] = now.isoformat(timespec="minutes")
+    data["errors"] = errors
+    (out_dir / "auctions.json").write_text(json.dumps(data, separators=(",", ":")))
+
+
 PAGE = r"""<!doctype html>
 <html lang="en">
 <head>
@@ -228,7 +250,7 @@ td.sz{white-space:nowrap}
 </header></div>
 <main>
   <div class="sub" id="sub">Loading…</div>
-  <div id="warn"></div>
+  <div id="stale"></div><div id="warn"></div>
   <div class="panel">
     <div class="row">
       <label id="q">Search
@@ -656,6 +678,8 @@ function rerender() { shown = PAGE; render(); }
 function asOf() {
   const mins = Math.round((Date.now() - Date.parse(D.updated)) / 6e4);
   $("asof").textContent = "Bids as of " + (mins < 1 ? "just now" : mins < 60 ? mins + " min ago" : Math.round(mins / 60) + " hr ago");
+  const hrs = Math.round(mins / 60);
+  $("stale").innerHTML = D.stale ? `<div class="warn"><b>Old list:</b> the last update couldn't load any auctions, so these listings and bids are from ${hrs < 1 ? mins + " min" : hrs + " hr"} ago. Check the live bid on the auction site before you bid.</div>` : "";
 }
 async function refreshData(manual) {
   const btn = $("refresh");
@@ -683,7 +707,7 @@ function setup() {
   $("sub").textContent = `Updated ${upd}. Updates every hour, 6 AM–10 PM. Sources: StorageTreasures and Bid13.`;
   const w = (D.watched || []).filter(x => x.count > 0);
   if (w.length) $("warn").innerHTML += `<div class="warn" style="background:var(--tag);color:var(--tag-ink)"><b>Also worth a look:</b> ${w.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}: ${x.count} in WA</a>`).join(" · ")} (not in the list below yet)</div>`;
-  if (D.errors.length) $("warn").innerHTML += `<div class="warn"><b>Heads up:</b> some sites didn't load on the last update, so the list may be incomplete. (${D.errors.map(esc).join("; ")})</div>`;
+  if (D.errors.length && !D.stale) $("warn").innerHTML += `<div class="warn"><b>Heads up:</b> some sites didn't load on the last update, so the list may be incomplete. (${D.errors.map(esc).join("; ")})</div>`;
 
   let t;
   $("search").addEventListener("input", () => { clearTimeout(t); t = setTimeout(rerender, 200); });

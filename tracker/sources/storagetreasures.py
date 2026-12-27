@@ -117,18 +117,51 @@ def fetch_photos(page, url: str) -> list[str]:
     return parse_photos(page.content())
 
 
+def _hrefs(page) -> list[str]:
+    return page.eval_on_selector_all("a.auction-tile", "els => els.map(e => e.getAttribute('href'))")
+
+
+def wait_for_tiles(page, more_than: int = 0, still_ms: int = 3_000, timeout_ms: int = 60_000) -> None:
+    """Wait until the list has finished loading.
+
+    The site empties the list while it loads and sometimes loads it twice, taking anywhere from
+    2 to 15+ seconds, so wait for more than `more_than` tiles that then stay the same for `still_ms`.
+    """
+    step, waited, still, last = 500, 0, 0, None
+    while waited < timeout_ms:
+        now = _hrefs(page)
+        still = still + step if len(now) > more_than and now == last else 0
+        if still >= still_ms:
+            return
+        last = now
+        page.wait_for_timeout(step)
+        waited += step
+    raise TimeoutError(f"the auction list didn't finish loading in {timeout_ms // 1000}s ({len(last or [])} tiles showing)")
+
+
+def total_shown(html: str) -> int | None:
+    """The site's own count ("Total Auctions: 423"), to check that we got them all."""
+    m = re.search(r"Total Auctions:\s*([\d,]+)", BeautifulSoup(html, "html.parser").get_text(" "))
+    return int(m.group(1).replace(",", "")) if m else None
+
+
 def fetch(page, state: str = "wa", max_pages: int = 30, delay_ms: int = 3_000) -> list[Auction]:
     """`page` is a Playwright page. Walks every result page for the state."""
     page.goto(f"{BASE}/auctions/{state}", wait_until="domcontentloaded", timeout=60_000)
     page.wait_for_selector("a.auction-tile", timeout=60_000)
 
     dismiss_cookie_banner(page)
+    wait_for_tiles(page)
+    total = total_shown(page.content())
 
     # Show 100 per page so the whole state takes ~15 page loads instead of ~100.
     per_page = page.locator("select:has(option[value='100'])").last
     if per_page.count():
+        before = len(_hrefs(page))
         per_page.select_option("100", timeout=10_000)
         page.wait_for_timeout(delay_ms)
+        # The old, shorter list can linger for a moment, so wait for a longer one if there is more to show.
+        wait_for_tiles(page, more_than=before if total and total > before and before < 100 else 0)
 
     def go(button_id: str) -> bool:
         """Click prev/next; return False if it's disabled (no more pages)."""
@@ -145,6 +178,7 @@ def fetch(page, state: str = "wa", max_pages: int = 30, delay_ms: int = 3_000) -
             timeout=60_000,
         )
         page.wait_for_timeout(delay_ms)
+        wait_for_tiles(page)
         return True
 
     # The site remembers the last page viewed; make sure we start from page 1.
@@ -166,6 +200,13 @@ def fetch(page, state: str = "wa", max_pages: int = 30, delay_ms: int = 3_000) -
             raise
         # Keep what we already collected, but make the problem visible in the digest.
         raise PartialResults(list(seen.values()), f"stopped after page {pages}: {e}") from e
+    if not seen:
+        # Say what was on the page, so the log shows why nothing could be read.
+        hrefs = _hrefs(page)
+        raise RuntimeError(f"no listings readable: {len(hrefs)} tiles, links {hrefs[:3]}, page {page.title()!r} at {page.url}")
+    # Listings close and open while we page through, so allow a small gap.
+    if total and len(seen) < total * 0.9:
+        raise PartialResults(list(seen.values()), f"got {len(seen)} of {total} listings")
     return list(seen.values())
 
 
