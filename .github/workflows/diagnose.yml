@@ -1,0 +1,22 @@
+name: Diagnose list page (temporary, read-only)
+on:
+  push:
+    branches: [claude/project-thread-u3ra3n]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium >/dev/null
+      - run: python -m diag.look
