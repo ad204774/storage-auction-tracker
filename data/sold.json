@@ -166787,5 +166787,41 @@
   "unit_size": "5 x 10",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7125246",
   "zip_code": null
+ },
+ "storagetreasures:7126154": {
+  "address": null,
+  "bid1": 170.0,
+  "bid1_at": "2026-12-31T10:51+00:00",
+  "bid24": 20.0,
+  "bid24_at": "2026-12-30T14:44+00:00",
+  "bid3": 170.0,
+  "bid3_at": "2026-12-31T10:51+00:00",
+  "bid8": 170.0,
+  "bid8_at": "2026-12-31T06:44+00:00",
+  "checked": "2026-12-31T16:44+00:00",
+  "city": "Tacoma",
+  "contents": "Sand blaster",
+  "current_bid": 180.0,
+  "distance_mi": 36.5,
+  "ended": true,
+  "ends_at": "2026-12-31T15:28:00+00:00",
+  "facility": "Public Storage 08159 -...",
+  "final": 180.0,
+  "first_seen": "2026-12-29T23:47+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/1/4/8/3/4/thumb.jpg",
+  "lat": 47.2126,
+  "lon": -122.4658,
+  "nbids": 16,
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/1/4/8/3/4/giant.jpg"
+  ],
+  "source": "storagetreasures",
+  "source_id": "7126154",
+  "state": "WA",
+  "tags": [],
+  "tries": 1,
+  "unit_size": "10 x 10",
+  "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7126154",
+  "zip_code": null
  }
 }
