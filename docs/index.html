@@ -140,7 +140,7 @@ td.sz{white-space:nowrap}
 </header></div>
 <main>
   <div class="sub" id="sub">Loading…</div>
-  <div id="warn"></div>
+  <div id="stale"></div><div id="warn"></div>
   <div class="panel">
     <div class="row">
       <label id="q">Search
@@ -568,6 +568,8 @@ function rerender() { shown = PAGE; render(); }
 function asOf() {
   const mins = Math.round((Date.now() - Date.parse(D.updated)) / 6e4);
   $("asof").textContent = "Bids as of " + (mins < 1 ? "just now" : mins < 60 ? mins + " min ago" : Math.round(mins / 60) + " hr ago");
+  const hrs = Math.round(mins / 60);
+  $("stale").innerHTML = D.stale ? `<div class="warn"><b>Old list:</b> the last update couldn't load any auctions, so these listings and bids are from ${hrs < 1 ? mins + " min" : hrs + " hr"} ago. Check the live bid on the auction site before you bid.</div>` : "";
 }
 async function refreshData(manual) {
   const btn = $("refresh");
@@ -595,7 +597,7 @@ function setup() {
   $("sub").textContent = `Updated ${upd}. Updates every hour, 6 AM–10 PM. Sources: StorageTreasures and Bid13.`;
   const w = (D.watched || []).filter(x => x.count > 0);
   if (w.length) $("warn").innerHTML += `<div class="warn" style="background:var(--tag);color:var(--tag-ink)"><b>Also worth a look:</b> ${w.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}: ${x.count} in WA</a>`).join(" · ")} (not in the list below yet)</div>`;
-  if (D.errors.length) $("warn").innerHTML += `<div class="warn"><b>Heads up:</b> some sites didn't load on the last update, so the list may be incomplete. (${D.errors.map(esc).join("; ")})</div>`;
+  if (D.errors.length && !D.stale) $("warn").innerHTML += `<div class="warn"><b>Heads up:</b> some sites didn't load on the last update, so the list may be incomplete. (${D.errors.map(esc).join("; ")})</div>`;
 
   let t;
   $("search").addEventListener("input", () => { clearTimeout(t); t = setTimeout(rerender, 200); });

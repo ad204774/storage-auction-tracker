@@ -97,6 +97,15 @@ def main(argv: list[str] | None = None) -> int:
             sold = {}
         browser.close()
 
+    # An hourly run that finds nothing on the main source means the scrape failed, not that Washington has
+    # no auctions. Keep the last good list (marked as old) and leave the photo queue for the next run.
+    stale = sources.get("storagetreasures", {}).get("enabled", True) and not any(
+        a.source == "storagetreasures" for a in collected)
+    if stale:
+        print("No StorageTreasures listings this run; keeping the last good list.")
+        site.mark_stale(Path(args.out), errors)
+        return 1 if errors and not site.has_auctions(Path(args.out)) else 0
+
     auctions = dedupe(collected)
     # The website lets you pick any center and radius, so keep everything within site_max_radius.
     max_r = max(cfg.get("site_max_radius", 150), cfg["radius_miles"])
