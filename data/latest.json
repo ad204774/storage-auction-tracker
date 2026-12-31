@@ -1,29 +1,6 @@
 [
  {
   "source": "storagetreasures",
-  "source_id": "7126154",
-  "url": "https://www.storagetreasures.com/auctions/wa/tacoma/7126154",
-  "facility": "Public Storage 08159 -...",
-  "city": "Tacoma",
-  "state": "WA",
-  "zip_code": null,
-  "address": null,
-  "unit_size": "10 x 10",
-  "contents": "Sand blaster",
-  "current_bid": 180.0,
-  "ends_at": "2026-12-31T15:28:00+00:00",
-  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/1/4/8/3/4/thumb.jpg",
-  "lat": 47.2126,
-  "lon": -122.4658,
-  "distance_mi": 36.5,
-  "first_seen": "2026-12-29T23:47+00:00",
-  "tags": [],
-  "photos": [
-   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/1/4/8/3/4/giant.jpg"
-  ]
- },
- {
-  "source": "storagetreasures",
   "source_id": "7126415",
   "url": "https://www.storagetreasures.com/auctions/wa/seattle/7126415",
   "facility": "Public Storage 27020 -...",
@@ -211,7 +188,7 @@
   "address": null,
   "unit_size": "10 x 25",
   "contents": "Toys, Totes, Collectibles, Snowboards, Weed Wacker, Ski Poles, Sewing Items.",
-  "current_bid": 750.0,
+  "current_bid": 1300.0,
   "ends_at": "2026-12-31T19:00:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/1/6/5/5/3/thumb.jpg",
   "lat": 47.7933,
@@ -2108,7 +2085,7 @@
   "address": null,
   "unit_size": "10 x 15",
   "contents": "foldoing table, metal sheves, 17+ totes, 6+ crates,n boxes, purses, basket, step ladder, TV, bakpack...",
-  "current_bid": 320.0,
+  "current_bid": 520.0,
   "ends_at": "2027-01-05T21:05:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/4/2/1/9/7/thumb.jpg",
   "lat": 47.1556,
