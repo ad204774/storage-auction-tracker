@@ -42517,6 +42517,326 @@
     1000
    ],
    "verdict": "look"
+  },
+  "storagetreasures:7127890": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Nearly empty unit. The display counter is scratched, peeling inside and heavy.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Long wood and glass display counter",
+     "photo": 4,
+     "why": "Useful to a shop or card seller; worn"
+    },
+    {
+     "confidence": "medium",
+     "item": "Lime green electric pressure washer",
+     "photo": 3,
+     "why": "Ryobi-style colors, brand not readable"
+    },
+    {
+     "confidence": "high",
+     "item": "Seahawks #11 Nike jersey and other jerseys",
+     "photo": 5,
+     "why": "Small, easy to ship"
+    },
+    {
+     "confidence": "low",
+     "item": "Black hard tool case",
+     "photo": 3,
+     "why": "Contents unknown"
+    }
+   ],
+   "headline": "Long glass-front store display counter, electric pressure washer, Seahawks jersey",
+   "photo_quality": "good",
+   "resale": [
+    125,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7128552": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Box spring is stained.",
+   "finds": [],
+   "headline": "Bed frame, stained box spring, two kids' ride-ons, shoes and trash bag",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7128603": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly clothing, which is slow to sell. Shoe boxes may be reused or empty, and no high-end labels are readable.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Several Nike shoe boxes",
+     "photo": 9,
+     "why": "Could hold resellable shoes; contents not shown"
+    },
+    {
+     "confidence": "medium",
+     "item": "Racks of jackets and tops, at least one with a tag",
+     "photo": 3,
+     "why": "Volume of clean clothing"
+    },
+    {
+     "confidence": "high",
+     "item": "Two white hard-shell suitcases",
+     "photo": 10,
+     "why": "Clean looking"
+    },
+    {
+     "confidence": "low",
+     "item": "Small appliance in a box",
+     "photo": 4,
+     "why": "Printed box on the wire shelf, brand not readable"
+    }
+   ],
+   "headline": "Racks of women's clothes, a stack of Nike shoe boxes, white luggage",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    500
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7128604": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "",
+   "finds": [],
+   "headline": "Nearly empty: office chair, rug, two boxes, cotton candy maker",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7129125": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Large lot of Nova Bar nicotine vapes: needs a state license to sell, and disposal is a hassle. Very cluttered, open bins and trash. Tote contents not visible. Resale guess excludes the vapes.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Red tote handwritten 'Dept 56'",
+     "photo": 6,
+     "why": "May hold Department 56 collectible village pieces; label only, contents unseen"
+    },
+    {
+     "confidence": "medium",
+     "item": "Tall wood dresser with ornate pulls",
+     "photo": 7,
+     "why": "Older style, only partly visible"
+    },
+    {
+     "confidence": "low",
+     "item": "Brass-tone lamp parts",
+     "photo": 7,
+     "why": "Style visible, condition unclear"
+    }
+   ],
+   "headline": "Tote marked \"Dept 56\" (collectible villages?), but cases of vapes can't be resold",
+   "photo_quality": "partial",
+   "resale": [
+    100,
+    400
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7129250": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Only one small collage, so no brands are readable. Contents already dumped and rummaged; lots of trash to haul.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Older hard suitcases, one plaid",
+     "photo": 1,
+     "why": "Vintage look, modest value"
+    },
+    {
+     "confidence": "medium",
+     "item": "Yellow toolbox",
+     "photo": 1,
+     "why": "Contents unknown"
+    },
+    {
+     "confidence": "low",
+     "item": "Green metal case or machine by the shelf",
+     "photo": 1,
+     "why": "Can't identify it at this size"
+    }
+   ],
+   "headline": "Packed, dumped-out 10x20 with old suitcases, toolbox and open boxes",
+   "photo_quality": "poor",
+   "resale": [
+    100,
+    250
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7129358": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "One small collage; clothes and loose items piled up. Stacked boxes at the back are unopened to view.",
+   "finds": [],
+   "headline": "Pink ride-on Barbie car, loose clothes, boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7129384": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "One photo, front of unit only. Tote contents not visible.",
+   "finds": [],
+   "headline": "Chest freezer, crib parts, kids' ride-on truck, totes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7129407": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "One photo; nearly empty unit with a wet or stained floor.",
+   "finds": [],
+   "headline": "Primo water dispenser, shop vac, microwave, file cabinet, hand truck",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7129634": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Cooker is dirty and untested. The rest looks like food-service leftovers and trash.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "LoCo-brand white outdoor cooker on a cart",
+     "photo": 4,
+     "why": "The one item with resale value"
+    }
+   ],
+   "headline": "LoCo outdoor cooking cart, dirty, plus trash bags and cups",
+   "photo_quality": "good",
+   "resale": [
+    75,
+    175
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7129635": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Floor-to-ceiling clothes and bags. Monitor box may be reused.",
+   "finds": [],
+   "headline": "Packed with suitcases, clothes, shopping bags, ViewSonic monitor box",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7129636": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Clothes and trash bags cover half the unit. Cutter and inverter untested; no brand readable on the cutter. Partly used film rolls bring little.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Wide vinyl cutter/plotter on rolling stand",
+     "photo": 9,
+     "why": "The facility guessed 'laminator', but it has a cutter carriage and pinch rollers"
+    },
+    {
+     "confidence": "high",
+     "item": "AlternaSol pure sine power inverter with a large battery and LiFePO4 charger",
+     "photo": 4,
+     "why": "Off-grid/van power setup; wattage partly hidden"
+    },
+    {
+     "confidence": "medium",
+     "item": "Teckwrap vinyl and window film boxes",
+     "photo": 5,
+     "why": "Vehicle wrap/tint supplies; amount left unknown"
+    },
+    {
+     "confidence": "medium",
+     "item": "Gray vehicle seats",
+     "photo": 3,
+     "why": "Vehicle unknown"
+    },
+    {
+     "confidence": "high",
+     "item": "Dell laptop",
+     "photo": 3,
+     "why": "Low value, condition unknown"
+    }
+   ],
+   "headline": "Large vinyl cutter on a stand, wrap and tint film rolls, big power inverter",
+   "photo_quality": "good",
+   "resale": [
+    300,
+    700
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7129760": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Blurry photos; nothing on the tote labels can be read.",
+   "finds": [],
+   "headline": "Wood hutch, painted drop-leaf table, older TV, car seat, totes",
+   "photo_quality": "poor",
+   "verdict": "skip"
+  },
+  "storagetreasures:7129906": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Pressure washer box flap is open, so it may be used or empty. Tool cases could be empty too. Lots of paint buckets, trash cans and brooms to haul.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "BE 3400 PSI gas pressure washer box",
+     "photo": 4,
+     "why": "Clean retail box at the front; flap is open so contents unconfirmed"
+    },
+    {
+     "confidence": "medium",
+     "item": "Red Milwaukee-style tool case with a DeWalt package behind it",
+     "photo": 7,
+     "why": "Power tool case at the back; contents unknown"
+    },
+    {
+     "confidence": "high",
+     "item": "Werner fiberglass stepladder plus an aluminum ladder",
+     "photo": 2,
+     "why": "Easy local sale"
+    },
+    {
+     "confidence": "medium",
+     "item": "Tool storage with red parts bins, orange tool beside it",
+     "photo": 3,
+     "why": "Looks like working job-site gear"
+    },
+    {
+     "confidence": "medium",
+     "item": "Uline rolling poly box truck and adjustable-post boxes",
+     "photo": 5,
+     "why": "Contractor supplies"
+    }
+   ],
+   "headline": "Contractor's unit: boxed gas pressure washer, Milwaukee case, ladders, tool storage",
+   "photo_quality": "good",
+   "resale": [
+    350,
+    800
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7130044": {
+   "at": "2026-12-31T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Mostly bags; contents not visible.",
+   "finds": [],
+   "headline": "Coleman sleeping bag, skateboard, small toolbox, clothes bags",
+   "photo_quality": "partial",
+   "verdict": "skip"
   }
  }
 }
