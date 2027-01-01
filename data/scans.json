@@ -8342,6 +8342,15 @@
    ],
    "verdict": "maybe"
   },
+  "storagetreasures:7034318": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "",
+   "finds": [],
+   "headline": "Futon frame, bean bag, Toshiba microwave, brass floor lamp, bags",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
   "storagetreasures:7034694": {
    "at": "2026-12-08T15:47+00:00",
    "by": "daily photo check",
@@ -42612,6 +42621,112 @@
    "photo_quality": "good",
    "verdict": "skip"
   },
+  "storagetreasures:7128728": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Many garbage bags to sort. The safe is heavy and may be locked with no code. The back half is stacked boxes with unknown contents.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Cabela's safe with electronic keypad",
+     "photo": 8,
+     "why": "Large and clean; needs a code and a plan to move it"
+    },
+    {
+     "confidence": "high",
+     "item": "Litter-Robot automatic litter box",
+     "photo": 1,
+     "why": "Strong used demand if it powers on"
+    },
+    {
+     "confidence": "high",
+     "item": "DeWalt rolling tool bag",
+     "photo": 12,
+     "why": "Looks full, but the tools are not visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Crystal candelabra lamp",
+     "photo": 5,
+     "why": "Hanging prisms look mostly intact"
+    },
+    {
+     "confidence": "medium",
+     "item": "Cuisinart 4-slice toaster box",
+     "photo": 4,
+     "why": "Box only is visible"
+    }
+   ],
+   "headline": "Cabela's keypad safe, Litter-Robot, DeWalt rolling bag, lots of totes",
+   "photo_quality": "good",
+   "resale": [
+    550,
+    1150
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7128830": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "The blower is the only item of note, with no battery or charger confirmed; wood shelf has finish damage and a bag is torn.",
+   "finds": [],
+   "headline": "Greenworks 80V blower, paperbacks, water-worn shelf, bags of clothes",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7128855": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Only a few used toys.",
+   "finds": [],
+   "headline": "Nearly empty: wooden play kitchen, Minnie Mouse chair, toy cart",
+   "photo_quality": "good",
+   "verdict": "skip"
+  },
+  "storagetreasures:7128899": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "The card box is closed and was hand-labeled, so it could be bulk commons or hold something else. Many reused diaper and mailing boxes.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "USPS large box hand-labeled \"Pokemon cards\"",
+     "photo": 3,
+     "why": "Cards are easy to ship and sell; contents not visible"
+    },
+    {
+     "confidence": "high",
+     "item": "Older wood hope chest with matched veneer front",
+     "photo": 10,
+     "why": "Cedar-chest style; some edge wear, maker not visible"
+    },
+    {
+     "confidence": "medium",
+     "item": "Small red and black pressure washer",
+     "photo": 4,
+     "why": "Seller lists a pressure washer; mostly hidden"
+    },
+    {
+     "confidence": "high",
+     "item": "Hand truck with air-filled tires",
+     "photo": 1,
+     "why": "Useful or quick resale"
+    },
+    {
+     "confidence": "low",
+     "item": "More labeled USPS boxes at the back",
+     "photo": 8,
+     "why": "Labels mostly unreadable, at least one looks like household items"
+    }
+   ],
+   "headline": "Box marked \"Pokemon cards\", an older wood cedar-style chest, pressure washer",
+   "photo_quality": "good",
+   "resale": [
+    200,
+    550
+   ],
+   "verdict": "look"
+  },
   "storagetreasures:7129125": {
    "at": "2026-12-31T15:43+00:00",
    "by": "daily photo check",
@@ -42643,6 +42758,59 @@
     400
    ],
    "verdict": "look"
+  },
+  "storagetreasures:7129127": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Mattresses and a worn-looking black sofa take up a lot of room; the back is hard to see.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Portable air conditioner with hose",
+     "photo": 6,
+     "why": "Sells well locally in summer if it works"
+    },
+    {
+     "confidence": "high",
+     "item": "Electric fireplace TV stand",
+     "photo": 1,
+     "why": "Complete with cord; top is dusty"
+    },
+    {
+     "confidence": "high",
+     "item": "Bissell upright carpet cleaner and PowerForce vacuum",
+     "photo": 7,
+     "why": "Common but sellable"
+    },
+    {
+     "confidence": "medium",
+     "item": "Fishing rod with gold and red wraps",
+     "photo": 5,
+     "why": "Brand not readable; check it in person"
+    },
+    {
+     "confidence": "high",
+     "item": "Large flat-screen TV",
+     "photo": 1,
+     "why": "Low value, untested"
+    }
+   ],
+   "headline": "Portable AC, electric fireplace stand, Bissell cleaners, a fishing rod",
+   "photo_quality": "partial",
+   "resale": [
+    170,
+    370
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7129242": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Boxes are reused bakery, Frito-Lay and wine cartons, so the contents are unknown. Several photos have a red tint.",
+   "finds": [],
+   "headline": "Hard-shell luggage, Inse stick vacuum, felt hats, reused food and wine boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
   },
   "storagetreasures:7129250": {
    "at": "2026-12-31T15:43+00:00",
@@ -42837,6 +43005,252 @@
    "headline": "Coleman sleeping bag, skateboard, small toolbox, clothes bags",
    "photo_quality": "partial",
    "verdict": "skip"
+  },
+  "storagetreasures:7132018": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Packed tight; only the neck and back of the headstock of the bass show, so brand and condition are unknown. Lots of clothes and household items.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "4-string electric bass, maple neck with a dark stripe down the back",
+     "photo": 4,
+     "why": "Headstock and neck visible; seller also lists \"Guitars\". Brand not visible"
+    },
+    {
+     "confidence": "low",
+     "item": "Teal hard plastic tool case",
+     "photo": 9,
+     "why": "Makita-like color, no logo visible, could be empty"
+    },
+    {
+     "confidence": "high",
+     "item": "Folding wheelchair",
+     "photo": 1,
+     "why": "Easy local sale"
+    },
+    {
+     "confidence": "high",
+     "item": "Kobalt step ladder",
+     "photo": 6,
+     "why": "Folding, looks usable"
+    },
+    {
+     "confidence": "high",
+     "item": "Spider-Man letter wall art",
+     "photo": 2,
+     "why": "Modern decor, small value"
+    }
+   ],
+   "headline": "Electric bass guitar at the back, plus a wheelchair and Kobalt ladder",
+   "photo_quality": "partial",
+   "resale": [
+    150,
+    350
+   ],
+   "verdict": "look"
+  },
+  "storagetreasures:7132393": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Everything is bulky furniture with visible scratches; water stain on the wall. Nothing hidden, what you see is the whole unit.",
+   "finds": [
+    {
+     "confidence": "medium",
+     "item": "Wood dining table with a set of matching padded chairs",
+     "photo": 3,
+     "why": "Looks solid and usable; top and chair backs show wear"
+    },
+    {
+     "confidence": "high",
+     "item": "Stack of wood-grain folding banquet tables",
+     "photo": 7,
+     "why": "Easy local sale, several in the stack"
+    },
+    {
+     "confidence": "high",
+     "item": "Two-door mirrored accent cabinet",
+     "photo": 4,
+     "why": "Clean except for a scuffed top"
+    },
+    {
+     "confidence": "high",
+     "item": "White and gray writing desk with drawers",
+     "photo": 2,
+     "why": "Scratched top"
+    }
+   ],
+   "headline": "Dining table with chairs, desk, mirrored cabinet, folding tables",
+   "photo_quality": "good",
+   "resale": [
+    180,
+    380
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7132403": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Stained, spotted mattress could mean moisture; washer is untested and has stains on the front.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "GE portable top-load washer",
+     "photo": 2,
+     "why": "Apartment-size washers resell locally if they work"
+    },
+    {
+     "confidence": "medium",
+     "item": "Swivel bassinet on a floor stand, HALO style",
+     "photo": 4,
+     "why": "Popular baby item; brand not readable"
+    },
+    {
+     "confidence": "medium",
+     "item": "Nostalgia electric ice shaver box",
+     "photo": 6,
+     "why": "Small kitchen item, box may be opened"
+    }
+   ],
+   "headline": "GE portable washer and a swivel bassinet, plus luggage and boxes",
+   "photo_quality": "good",
+   "resale": [
+    130,
+    270
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7132415": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Old and worn small items; safe is locked or unknown, no sign of what is inside. Clothes and a mattress fill much of the rest.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Black electronic keypad safe, about knee high",
+     "photo": 2,
+     "why": "Resells if it opens; contents unknown"
+    },
+    {
+     "confidence": "high",
+     "item": "Brother sewing machine",
+     "photo": 3,
+     "why": "Basic model but easy to ship or sell"
+    },
+    {
+     "confidence": "medium",
+     "item": "Small black refrigerator or cooler, seen from the back",
+     "photo": 7,
+     "why": "Refrigerant warning label; type not visible"
+    },
+    {
+     "confidence": "high",
+     "item": "McCulloch electric blower and Silver Beauty 10 amp battery charger",
+     "photo": 9,
+     "why": "Older garage gear, charger is rusty"
+    }
+   ],
+   "headline": "Keypad safe, Brother sewing machine, McCulloch blower, battery charger",
+   "photo_quality": "good",
+   "resale": [
+    140,
+    300
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7132481": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Debris and dirt on the floor; photos are of a tablet screen with glare and the back is dark.",
+   "finds": [],
+   "headline": "TV, loose boards, roaster pot, stroller frame, wall art; messy and dirty",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7132482": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Only one photo; the back is not visible.",
+   "finds": [],
+   "headline": "Baby swing, diapers, metal chairs, small dresser, boxes",
+   "photo_quality": "partial",
+   "verdict": "skip"
+  },
+  "storagetreasures:7132501": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "Both big boxes are re-taped and worn, so they may hold something else. Totes are closed.",
+   "finds": [
+    {
+     "confidence": "low",
+     "item": "Husky 27-inch 4-drawer tool cabinet box",
+     "photo": 5,
+     "why": "Worth it if the cabinet is inside; box is re-taped"
+    },
+    {
+     "confidence": "low",
+     "item": "Lamborghini Urus kids ride-on car box",
+     "photo": 5,
+     "why": "Licensed battery ride-on; box is re-taped"
+    },
+    {
+     "confidence": "medium",
+     "item": "Metal detector",
+     "photo": 4,
+     "why": "Black coil and shaft; seller lists one. Brand not readable"
+    },
+    {
+     "confidence": "high",
+     "item": "About eight black and yellow heavy-duty totes, stacked neatly",
+     "photo": 6,
+     "why": "Neat packing, contents unknown"
+    }
+   ],
+   "headline": "Boxes for a Husky tool cabinet and a Lamborghini ride-on car, plus sturdy totes",
+   "photo_quality": "partial",
+   "resale": [
+    120,
+    400
+   ],
+   "verdict": "maybe"
+  },
+  "storagetreasures:7132515": {
+   "at": "2027-01-01T15:43+00:00",
+   "by": "daily photo check",
+   "concerns": "The tool box is closed, so it may be empty. Mattress and taken-apart furniture fill the back.",
+   "finds": [
+    {
+     "confidence": "high",
+     "item": "Milwaukee Packout rolling tool box",
+     "photo": 3,
+     "why": "Dusty but intact; sells on its own even if empty"
+    },
+    {
+     "confidence": "high",
+     "item": "Blackstone Adventure Ready tabletop griddle",
+     "photo": 7,
+     "why": "Used, some rust or grease on the top"
+    },
+    {
+     "confidence": "medium",
+     "item": "Yellow levels",
+     "photo": 6,
+     "why": "Suggest more tools in the unit"
+    },
+    {
+     "confidence": "low",
+     "item": "Older record or photo book with \"EMERY\" written on it",
+     "photo": 8,
+     "why": "Writing on it cuts the value"
+    }
+   ],
+   "headline": "Milwaukee Packout rolling tool box, Blackstone tabletop griddle",
+   "photo_quality": "good",
+   "resale": [
+    170,
+    380
+   ],
+   "verdict": "look"
   }
  }
 }
