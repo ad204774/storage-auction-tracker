@@ -40,7 +40,7 @@
   "address": null,
   "unit_size": "10 x 15",
   "contents": "Furniture! Tools! Totes! Kitchen wear! dresser! Unopened boxes!",
-  "current_bid": 90.0,
+  "current_bid": 120.0,
   "ends_at": "2027-01-02T16:18:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/3/7/0/8/5/thumb.jpg",
   "lat": 47.4792,
@@ -310,7 +310,7 @@
   "address": null,
   "unit_size": "10 x 10",
   "contents": "Wooden furniture, totoes, suitcase, rock chair, table, radio, couch, vacuum, mattress, boxes, wooden...",
-  "current_bid": 160.0,
+  "current_bid": 170.0,
   "ends_at": "2027-01-04T18:30:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/5/4/8/5/2/thumb.jpg",
   "lat": 47.9376,
@@ -2333,7 +2333,7 @@
   "address": null,
   "unit_size": "5 x 5",
   "contents": "Clothing, bags, skateboard, luggage, blanket",
-  "current_bid": 20.0,
+  "current_bid": 70.0,
   "ends_at": "2027-01-05T21:25:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/8/4/2/2/2/8/thumb.jpg",
   "lat": 47.6059,
@@ -5103,7 +5103,7 @@
   "address": null,
   "unit_size": "5 x 5",
   "contents": "Plastic Storage Totes w/Lids, Clothing Baskets, Clothes, Kids Bicycle.",
-  "current_bid": 10.0,
+  "current_bid": 30.0,
   "ends_at": "2027-01-07T21:05:00+00:00",
   "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/5/5/1/2/6/thumb.jpg",
   "lat": 45.6544,
@@ -7230,6 +7230,32 @@
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/9/0/3/5/0/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/9/0/3/5/1/giant.jpg",
    "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/7/9/0/3/5/2/giant.jpg"
+  ]
+ },
+ {
+  "source": "storagetreasures",
+  "source_id": "7125906",
+  "url": "https://www.storagetreasures.com/auctions/wa/seattle/7125906",
+  "facility": "SecureSpace Self Stora...",
+  "city": "Seattle",
+  "state": "WA",
+  "zip_code": null,
+  "address": null,
+  "unit_size": "5 x 5",
+  "contents": "trombone, computer of some kind possible just a monitor, 10 person tent , no furniture plus bags and...",
+  "current_bid": 10.0,
+  "ends_at": "2027-01-27T18:00:00+00:00",
+  "image_url": "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/1/3/2/0/5/thumb.jpg",
+  "lat": 47.5991,
+  "lon": -122.3322,
+  "distance_mi": 20.7,
+  "first_seen": "2027-01-01T14:44+00:00",
+  "tags": [
+   "furniture",
+   "computer"
+  ],
+  "photos": [
+   "https://media.st-prd-1.aws.storagetreasures.com/data/auctions/images/4/7/9/1/3/2/0/5/giant.jpg"
   ]
  },
  {
